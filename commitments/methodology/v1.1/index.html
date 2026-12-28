@@ -1,0 +1,2446 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <!-- The Compute Commitment Register: Methodology, Version 1.1 (DOI 10.5281/zenodo.25174397). -->
+    <meta charset="UTF-8">
+    <meta name="weo-version" content="1.0.0">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="canonical" href="https://warmthengine.com/commitments/methodology/v1.1/">
+    <meta property="og:url" content="https://warmthengine.com/commitments/methodology/v1.1/">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Compute Commitment Register: Methodology, Version 1.1 | Warmth Engine</title>
+    <meta name="description" content="The Compute Commitment Register records, for any named actor, publicly documented commitments of computing capacity to a stated societal challenge, and records whether the instrument states that the capacity is for AI.">
+    <meta name="keywords" content="compute commitments; compute allocation; societal challenges; challenge taxonomy; institutional risk lists; evidence standard; register methodology; AI for good; public research computing">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="The Compute Commitment Register: Methodology, Version 1.1 | Warmth Engine">
+    <meta property="og:description" content="The Compute Commitment Register records, for any named actor, publicly documented commitments of computing capacity to a stated societal challenge, and records whether the instrument states that the capacity is for AI.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://warmthengine.com/social-card.png?v=20261031">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Warmth Engine · Compute Commitment Register">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="The Compute Commitment Register: Methodology, Version 1.1 | Warmth Engine">
+    <meta name="twitter:description" content="The Compute Commitment Register records, for any named actor, publicly documented commitments of computing capacity to a stated societal challenge, and records whether the instrument states that the capacity is for AI.">
+    <meta name="twitter:image" content="https://warmthengine.com/social-card.png?v=20261031">
+    <meta name="twitter:image:alt" content="Warmth Engine · Compute Commitment Register">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap" rel="stylesheet">
+
+    <!-- Highwire Press Meta Tags — Google Scholar Indexing -->
+    <meta name="citation_title" content="The Compute Commitment Register: Methodology">
+    <meta name="citation_author" content="Warmth Engine">
+    <meta name="citation_author_institution" content="Warmth Engine">
+    <meta name="citation_publication_date" content="2026">
+    <meta name="citation_publisher" content="Warmth Engine">
+    <meta name="citation_language" content="en-GB">
+    <meta name="citation_doi" content="10.5281/zenodo.25174397">
+    <meta name="citation_fulltext_html_url" content="https://warmthengine.com/commitments/methodology/v1.1/">
+    <meta name="citation_keywords" content="compute commitments; compute allocation; societal challenges; challenge taxonomy; institutional risk lists; evidence standard; register methodology; AI for good; public research computing">
+
+    <!-- Dublin Core Fallback -->
+    <meta name="DC.title" content="The Compute Commitment Register: Methodology">
+    <meta name="DC.creator" content="Warmth Engine">
+    <meta name="DC.issued" content="2026-12">
+    <meta name="DC.identifier" content="doi:10.5281/zenodo.25174397">
+    <meta name="DC.type" content="Text">
+    <meta name="DC.format" content="text/html">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ScholarlyArticle",
+      "name": "The Compute Commitment Register",
+      "headline": "The Compute Commitment Register: Methodology",
+      "description": "The Compute Commitment Register records, for any named actor, publicly documented commitments of computing capacity to a stated societal challenge, and records whether the instrument states that the capacity is for AI.",
+      "url": "https://warmthengine.com/commitments/methodology/v1.1/",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.25174397",
+        "url": "https://doi.org/10.5281/zenodo.25174397"
+      },
+      "sameAs": "https://doi.org/10.5281/zenodo.22785950",
+      "datePublished": "2026-12",
+      "version": "1.1",
+      "inLanguage": "en-GB",
+      "keywords": "compute commitments; compute allocation; societal challenges; challenge taxonomy; institutional risk lists; evidence standard; register methodology; AI for good; public research computing",
+      "author": {
+        "@type": "Organization",
+        "name": "Warmth Engine",
+        "url": "https://warmthengine.com",
+        "email": "warmthengine@proton.me"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Warmth Engine",
+        "url": "https://warmthengine.com"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Warmth Engine",
+        "url": "https://warmthengine.com"
+      }
+    }
+    </script>
+
+    <style>
+        :root {
+            --weo-surface-base: #0F172A;
+            --weo-surface-raised: #1E293B;
+            --weo-surface-overlay: #334155;
+            --weo-border-primary: #334155;
+            --weo-border-subtle: #475569;
+            --weo-text-primary: #E2E8F0;
+            --weo-text-secondary: #CBD5E1;
+            --weo-text-tertiary: #94A3B8;
+            --weo-text-muted: #94A3B8;
+            --weo-accent-primary: #3B82F6;
+            --weo-accent-hover: #60A5FA;
+            --weo-accent-teal: #2DD4BF;
+            --weo-bloc-cross: #2DD4BF;
+            --weo-cross-glow: rgba(45, 212, 191, 0.15);
+            --weo-cross-bg: rgba(45, 212, 191, 0.08);
+            --weo-status-positive: #22C55E;
+            --weo-status-positive-bg: rgba(34, 197, 94, 0.12);
+            --weo-status-negative: #F87171;
+            --weo-font-sans: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            --weo-font-mono: 'Geist Mono', 'Fira Code', 'Consolas', monospace;
+            --weo-space-xs: 0.25rem;
+            --weo-space-sm: 0.5rem;
+            --weo-space-md: 1rem;
+            --weo-space-lg: 1.5rem;
+            --weo-space-xl: 2rem;
+            --weo-space-2xl: 3rem;
+            --weo-space-3xl: 4rem;
+            --weo-radius-sm: 4px;
+            --weo-radius-md: 8px;
+            --weo-radius-lg: 12px;
+            --weo-duration-instant: 80ms;
+            --weo-duration-fast: 150ms;
+            --weo-duration-normal: 200ms;
+            --weo-duration-slow: 300ms;
+            --weo-ease-out: cubic-bezier(0.33, 1, 0.68, 1);
+            --weo-ease-in: cubic-bezier(0.32, 0, 0.67, 0);
+            --weo-ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+            --weo-hover-overlay: rgba(255, 255, 255, 0.06);
+            --weo-focus-ring: #60A5FA;
+            --weo-focus-ring-offset: 2px;
+        }
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        *:focus { outline: none; }
+        *:focus-visible { outline: 2px solid var(--weo-focus-ring); outline-offset: var(--weo-focus-ring-offset); border-radius: 4px; }
+        button:focus-visible, a:focus-visible { outline: 2px solid var(--weo-focus-ring); outline-offset: 2px; }
+
+        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+        button:active, .btn:active { transform: scale(0.97); }
+
+        html { font-size: 16px; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+        body {
+            font-family: var(--weo-font-sans);
+            background-color: var(--weo-surface-base);
+            color: var(--weo-text-primary);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: var(--weo-space-2xl) var(--weo-space-lg);
+        }
+
+        /* Navigation */
+        .weo-nav { display: flex; align-items: center; justify-content: space-between; padding: var(--weo-space-md) 0; margin-bottom: var(--weo-space-xl); border-bottom: 1px solid var(--weo-border-primary); }
+        .weo-nav-brand { display: flex; align-items: center; gap: var(--weo-space-sm); text-decoration: none; color: var(--weo-text-primary); font-weight: 580; font-size: 0.875rem; transition: color var(--weo-duration-fast) var(--weo-ease-out); }
+        .weo-nav-brand:hover { color: #2DD4BF; text-decoration: none; }
+        .weo-nav-logo { height: 28px; display: flex; align-items: center; color: #2DD4BF; } .weo-nav-logo svg { display: block; }
+        .weo-nav-links { display: flex; align-items: center; gap: var(--weo-space-xs); }
+        .weo-nav-links a { padding: var(--weo-space-xs) var(--weo-space-sm); color: var(--weo-text-tertiary); text-decoration: none; font-size: 0.8125rem; font-weight: 500; border-radius: var(--weo-radius-sm); transition: all var(--weo-duration-fast) var(--weo-ease-out); }
+        .weo-nav-links a:hover { color: var(--weo-text-primary); background: rgba(59, 130, 246, 0.1); }
+        .weo-nav-links a.active { color: #2DD4BF; background: rgba(45, 212, 191, 0.1); }
+        .weo-nav-toggle { display: none; width: 32px; height: 32px; background: var(--weo-surface-overlay); border: 1px solid var(--weo-border-primary); border-radius: var(--weo-radius-sm); cursor: pointer; flex-direction: column; align-items: center; justify-content: center; gap: 4px; }
+        .weo-nav-toggle span { display: block; width: 16px; height: 2px; background: var(--weo-text-tertiary); border-radius: 1px; }
+        @media (min-width: 768px) {
+            .weo-nav-links { gap: 2px; }
+            .weo-nav-links a { padding: 4px 6px; font-size: 0.75rem; }
+        }
+        @media (min-width: 768px) and (max-width: 899px) {
+            .weo-nav-brand > span:not(.weo-nav-logo) { display: none; }
+        }
+        @media (max-width: 767px) {
+            .weo-nav { position: relative; }
+            .weo-nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; background: rgba(15, 23, 42, 0.97); border: 1px solid rgba(96, 165, 250, 0.2); border-top: 2px solid rgba(96, 165, 250, 0.8); border-radius: var(--weo-radius-md); padding: var(--weo-space-sm); margin-top: var(--weo-space-sm); z-index: 100; box-shadow: 0 4px 24px rgba(0, 0, 0, 0.5); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+            .weo-nav-links.open { display: flex; }
+            .weo-nav-links a { width: 100%; padding: var(--weo-space-sm) var(--weo-space-md); }
+            .weo-nav-toggle { display: flex; min-width: 44px; min-height: 44px; }
+        }
+
+        /* Footer */
+        footer { margin-top: var(--weo-space-2xl); padding-top: var(--weo-space-lg); border-top: 1px solid var(--weo-border-primary); }
+        .footer-text { font-size: 0.75rem; color: var(--weo-text-muted); line-height: 1.6; }
+        .footer-version { text-align: right; font-family: var(--weo-font-mono); font-size: 11px; color: var(--weo-text-muted); margin-bottom: var(--weo-space-sm); }
+        .footer-links { margin-top: 0.5rem; }
+        .footer-links a { color: var(--weo-text-muted); font-size: 0.75rem; }
+        .footer-links a:hover { color: #3B82F6; }
+
+
+        /* Publication container — wider than regular pages */
+        .pub-container {
+            max-width: 1200px;
+        }
+
+        /* Publication header */
+        .weo-pub-header {
+            margin-bottom: 2rem;
+            padding: 2rem;
+            background: var(--weo-surface-raised);
+            border: 1px solid var(--weo-border-primary);
+            border-radius: var(--weo-radius-lg);
+            box-shadow: 0 4px 24px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.03);
+        }
+
+        .weo-pub-title {
+            font-size: 1.75rem;
+            font-weight: 580;
+            color: var(--weo-text-primary);
+            letter-spacing: -0.02em;
+            margin-bottom: 0.75rem;
+        }
+
+        .weo-pub-meta {
+            font-size: 0.875rem;
+            color: var(--weo-text-tertiary);
+            margin-bottom: 1rem;
+        }
+
+        .meta-sep { margin: 0 0.5rem; color: var(--weo-text-muted); }
+
+        .weo-pub-actions {
+            display: flex;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .weo-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            border-radius: var(--weo-radius-md);
+            font-size: 0.875rem;
+            font-weight: 580;
+            text-decoration: none;
+            transition: all 150ms ease;
+        }
+
+        .weo-btn--primary {
+            background: var(--weo-accent-primary);
+            color: #fff;
+        }
+        .weo-btn--primary:hover { background: var(--weo-accent-hover); }
+
+        .weo-btn--secondary {
+            background: var(--weo-surface-overlay);
+            color: var(--weo-text-primary);
+            border: 1px solid var(--weo-border-primary);
+        }
+        .weo-btn--secondary:hover { background: var(--weo-border-primary); }
+
+        .weo-doi-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: var(--weo-font-mono);
+            font-size: 0.8125rem;
+            background: var(--weo-surface-overlay);
+            padding: 0.25rem 0.75rem;
+            border-radius: var(--weo-radius-sm);
+            margin-bottom: 0.75rem;
+        }
+
+        .doi-label {
+            font-weight: 580;
+            color: var(--weo-text-muted);
+            font-size: 0.6875rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+
+        .weo-doi-badge a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+        .weo-doi-badge a:hover { color: #60a5fa; text-decoration: underline; }
+
+        .doi-note {
+            color: var(--weo-text-muted);
+            font-size: 0.75rem;
+            font-family: var(--weo-font-sans);
+        }
+
+        .weo-version-history {
+            font-size: 0.8125rem;
+            color: var(--weo-text-tertiary);
+        }
+        .version-current { color: var(--weo-text-primary); font-weight: 580; }
+        .version-link { color: #60a5fa; text-decoration: none; }
+        .version-link:hover { color: #60a5fa; text-decoration: underline; }
+
+        /* Two-column layout */
+        .weo-pub-layout {
+            display: flex;
+            gap: 2rem;
+            align-items: flex-start;
+        }
+
+        /* Sticky ToC */
+        .weo-toc {
+            position: sticky;
+            top: 80px;
+            max-height: calc(100vh - 100px);
+            overflow-y: auto;
+            width: 260px;
+            flex-shrink: 0;
+            font-size: 0.8125rem;
+            border-right: 1px solid var(--weo-border-primary);
+            padding-right: 1rem;
+        }
+
+        .toc-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.75rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--weo-border-primary);
+        }
+
+        .toc-title {
+            font-size: 0.6875rem;
+            font-weight: 580;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--weo-text-muted);
+        }
+
+        .toc-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--weo-text-muted);
+            cursor: pointer;
+            font-size: 1rem;
+            padding: 0.25rem;
+        }
+
+        .toc-body {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .toc-body ul {
+            list-style: none;
+            padding-left: 0.75rem;
+            margin: 0;
+        }
+
+        .toc-body a {
+            display: block;
+            color: var(--weo-text-tertiary);
+            text-decoration: none;
+            padding: 0.2rem 0.5rem;
+            border-radius: var(--weo-radius-sm);
+            border-left: 2px solid transparent;
+            margin-bottom: 0.1rem;
+            transition: color 150ms ease, border-color 150ms ease;
+            font-size: 0.8rem;
+            line-height: 1.4;
+        }
+
+        .toc-body a:hover { color: var(--weo-text-primary); }
+
+        .toc-body a.active {
+            color: #60a5fa;
+            border-left: 2px solid #60a5fa;
+            padding-left: 0.5rem;
+        }
+
+        /* Methodology body */
+        .weo-methodology-body {
+            flex: 1;
+            min-width: 0;
+            font-family: var(--weo-font-sans);
+            font-weight: 380;
+            font-size: 1rem;
+            line-height: 1.65;
+            color: var(--weo-text-primary);
+            max-width: 52rem;
+        }
+
+        .weo-methodology-body h1 {
+            font-size: 1.75rem;
+            font-weight: 580;
+            margin-top: 3.5rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--weo-border-primary);
+            color: var(--weo-text-primary);
+            letter-spacing: -0.02em;
+        }
+
+        .weo-methodology-body h2 {
+            font-weight: 580;
+            font-size: 1.5rem;
+            margin-top: 3rem;
+            margin-bottom: 0.75rem;
+            color: var(--weo-text-primary);
+        }
+
+        .weo-methodology-body h3 {
+            font-weight: 560;
+            font-size: 1.25rem;
+            margin-top: 2rem;
+            margin-bottom: 0.5rem;
+            color: var(--weo-text-primary);
+        }
+
+        .weo-methodology-body h4 {
+            font-weight: 540;
+            font-size: 1.1rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--weo-text-secondary);
+        }
+
+        .weo-methodology-body p { margin-bottom: 1rem; }
+
+        .weo-methodology-body ul, .weo-methodology-body ol {
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .weo-methodology-body li { margin-bottom: 0.25rem; }
+
+        .weo-methodology-body strong { font-weight: 580; color: var(--weo-text-primary); }
+
+        .weo-methodology-body em { color: var(--weo-text-secondary); }
+
+        .weo-methodology-body a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+        .weo-methodology-body a:hover { color: #60a5fa; text-decoration: underline; }
+
+        .weo-methodology-body table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 1.5rem 0;
+            font-size: 0.875rem;
+            display: block;
+            overflow-x: auto;
+        }
+
+        .weo-methodology-body th {
+            background: var(--weo-surface-raised);
+            font-weight: 580;
+            text-align: left;
+            padding: 0.75rem;
+            border: 1px solid var(--weo-border-primary);
+        }
+
+        .weo-methodology-body td {
+            padding: 0.75rem;
+            border: 1px solid var(--weo-border-primary);
+            vertical-align: top;
+        }
+
+        .weo-methodology-body tr:nth-child(even) td {
+            background: rgba(255,255,255,0.02);
+        }
+
+        .weo-methodology-body code {
+            font-family: var(--weo-font-mono);
+            font-size: 0.875em;
+            background: rgba(255,255,255,0.06);
+            padding: 0.15em 0.35em;
+            border-radius: 4px;
+        }
+
+        .weo-methodology-body pre {
+            background: var(--weo-surface-raised);
+            border: 1px solid var(--weo-border-primary);
+            border-radius: var(--weo-radius-md);
+            padding: 1rem;
+            overflow-x: auto;
+            margin: 1.5rem 0;
+        }
+
+        .weo-methodology-body pre code {
+            background: none;
+            padding: 0;
+            font-size: 0.875rem;
+        }
+
+        .weo-methodology-body blockquote {
+            border-left: 3px solid var(--weo-border-subtle);
+            padding-left: 1rem;
+            color: var(--weo-text-secondary);
+            margin: 1rem 0;
+        }
+
+        .weo-methodology-body hr {
+            border: none;
+            border-top: 1px solid var(--weo-border-primary);
+            margin: 2rem 0;
+        }
+
+        /* Deep-link highlighting — permanent subtle background */
+        html { scroll-behavior: smooth; }
+        [id] { scroll-margin-top: 5ex; }
+
+        :target {
+            background-color: rgba(96, 165, 250, 0.10);
+            border-radius: 4px;
+            padding: 2px 0;
+        }
+
+        /* Span-based anchors: highlight the next sibling element */
+        span[id^="section-"]:target + h1,
+        span[id^="section-"]:target + h2,
+        span[id^="section-"]:target + h3,
+        span[id^="section-"]:target + h4,
+        span[id^="section-"]:target + p,
+        span[id^="section-"]:target + ul,
+        span[id^="section-"]:target + ol,
+        span[id^="section-"]:target + table,
+        span[id^="section-"]:target + div,
+        span[id^="section-"]:target + blockquote {
+            background-color: rgba(96, 165, 250, 0.10);
+            border-radius: 4px;
+        }
+
+        /* Span anchors inside list items: highlight the parent li */
+        li:has(> span[id^="section-"]:target) {
+            background-color: rgba(96, 165, 250, 0.10);
+            border-radius: 4px;
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .weo-pub-layout { flex-direction: column; }
+            .weo-toc {
+                position: static;
+                width: 100%;
+                max-height: 0;
+                overflow: hidden;
+                border-right: none;
+                border-bottom: 1px solid var(--weo-border-primary);
+                padding-right: 0;
+                padding-bottom: 0;
+                transition: max-height 300ms ease;
+            }
+            .weo-toc.toc-open {
+                max-height: 80vh;
+                overflow-y: auto;
+                padding-bottom: 1rem;
+            }
+            .toc-toggle { display: block; }
+            .weo-methodology-body { max-width: 100%; }
+            .weo-pub-title { font-size: 1.375rem; }
+            .pub-container { max-width: 100%; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+        }
+
+        /* Back to top */
+        .weo-back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 40px;
+            height: 40px;
+            background: var(--weo-surface-raised);
+            border: 1px solid var(--weo-border-primary);
+            border-radius: var(--weo-radius-md);
+            color: #94A3B8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 200ms ease, color 150ms ease, border-color 150ms ease;
+            z-index: 100;
+            touch-action: manipulation;
+        }
+        .weo-back-to-top.visible { opacity: 1; pointer-events: auto; }
+        .weo-back-to-top:hover { color: #60a5fa; border-color: #60a5fa; }
+        @media (max-width: 768px) {
+            .weo-back-to-top { width: 36px; height: 36px; }
+            .weo-back-to-top.visible { opacity: 0.5; }
+        }
+        .weo-mobile-top-link {
+            display: block;
+            text-align: center;
+            padding: 1rem;
+            color: #94A3B8;
+            font-size: 0.875rem;
+            text-decoration: none;
+            border-top: 1px solid var(--weo-border-primary);
+            margin-top: 2rem;
+        }
+
+        .weo-methodology-body a { overflow-wrap: anywhere; }
+        /* The badge carries both DOIs; it wraps rather than widening the page. */
+        .weo-doi-badge { flex-wrap: wrap; max-width: 100%; row-gap: 0.25rem; }
+
+        /* Every table scrolls inside its own container; the page body never does. */
+        .table-scroll {
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            margin: 1.5rem 0;
+            max-width: 100%;
+        }
+        /* Marker spans: an empty span highlights the element after it (rules
+           above) or, at the start of a list item, the item; a span that wraps a
+           sentence run highlights itself, line by line. */
+        .weo-methodology-body span[id^="section-"]:target:not(:empty) {
+            background-color: rgba(96, 165, 250, 0.10);
+            -webkit-box-decoration-break: clone;
+            box-decoration-break: clone;
+            padding: 2px 0;
+            border-radius: 4px;
+        }
+
+        .table-scroll-container { position: relative; margin: 1.5rem 0; }
+        .table-scroll-container > .table-scroll { margin: 0; }
+        .table-scroll-indicator {
+            position: absolute; top: 0; bottom: 0; width: 36px;
+            pointer-events: none; opacity: 0; z-index: 10;
+            display: flex; align-items: center; justify-content: center;
+            transition: opacity var(--weo-duration-slow) var(--weo-ease-out);
+        }
+        .table-scroll-indicator.visible { opacity: 1; }
+        .table-scroll-indicator.left { left: 0; background: linear-gradient(to right, rgba(15, 23, 42, 0.95) 0%, transparent 100%); }
+        .table-scroll-indicator.right { right: 0; background: linear-gradient(to left, rgba(15, 23, 42, 0.95) 0%, transparent 100%); }
+        .table-scroll-chevrons { font-size: 16px; color: rgba(148, 163, 184, 0.9); letter-spacing: -3px; animation: table-scroll-pulse 1.5s ease-in-out infinite; }
+        .table-scroll-indicator.left .table-scroll-chevrons { padding-left: 6px; }
+        .table-scroll-indicator.right .table-scroll-chevrons { padding-right: 6px; }
+        .table-scroll-indicator.left .table-scroll-chevrons::before { content: '‹‹‹'; }
+        .table-scroll-indicator.right .table-scroll-chevrons::before { content: '›››'; }
+        @keyframes table-scroll-pulse { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+
+        .weo-methodology-body .table-scroll table {
+            display: table;
+            margin: 0;
+        }
+        .weo-methodology-body .table-scroll--run table { min-width: 960px; }
+        .weo-methodology-body .table-scroll--run td,
+        .weo-methodology-body .table-scroll--run th { min-width: 7rem; }
+
+        /* "On this page": the list is static HTML, so it works without script.
+           Below 769px the header and toggle stay visible and the list collapses. */
+        .toc-body > ul > li > ul { margin-bottom: 0.25rem; }
+        .toc-body ul ul a { font-size: 0.75rem; }
+        @media (max-width: 768px) {
+            .weo-toc {
+                max-height: none;
+                overflow: visible;
+                padding-bottom: 0.75rem;
+                margin-bottom: 1rem;
+            }
+            .weo-toc .toc-header { margin-bottom: 0; border-bottom: none; }
+            .weo-toc .toc-body { display: none; }
+            .weo-toc.toc-open .toc-body {
+                display: block;
+                max-height: 70vh;
+                overflow-y: auto;
+                padding-top: 0.5rem;
+            }
+            .weo-toc.toc-open { max-height: none; }
+        }
+        a { color: var(--weo-accent-hover); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        /* The skip link shows when it is focused. */
+        #skip-link:focus { position: fixed; top: var(--weo-space-sm); left: var(--weo-space-sm); width: auto; height: auto; margin: 0; padding: var(--weo-space-sm) var(--weo-space-md); clip: auto; overflow: visible; white-space: nowrap; background: var(--weo-surface-raised); color: var(--weo-text-primary); border: 1px solid var(--weo-accent-teal); border-radius: var(--weo-radius-sm); font-size: 0.875rem; z-index: 10001; }
+        body { font-variant-numeric: tabular-nums; }
+        #main-content:target { background-color: transparent; }
+        .weo-methodology-body { --doc-measure: 33rem; }
+        .weo-methodology-body > p, .weo-methodology-body > ul, .weo-methodology-body > ol,
+        .weo-methodology-body > h1, .weo-methodology-body > h2, .weo-methodology-body > h3, .weo-methodology-body > h4,
+        .weo-methodology-body > .hd, .weo-methodology-body > hr, .weo-methodology-body > blockquote { max-width: var(--doc-measure); }
+        .hd { display: flex; align-items: flex-start; gap: 8px; }
+        .weo-methodology-body .hd > h2, .weo-methodology-body .hd > h3, .weo-methodology-body .hd > h4, .weo-methodology-body .hd > p { margin: 0; min-width: 0; }
+        .hd-h2 { margin: 3rem 0 0.75rem; }
+        .hd-h3 { margin: 2rem 0 0.5rem; }
+        .hd-h4 { margin: 1.5rem 0 0.5rem; }
+        .hd-p { margin: 0 0 1rem; }
+        .hd-h2 .addr { margin-top: 6px; }
+        .hd-h3 .addr, .hd-h4 .addr, .hd-p .addr { margin-top: 2px; }
+        .addr { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; flex-shrink: 0; padding: 0; border: 1px solid var(--weo-border-primary); border-radius: 4px; background: transparent; color: var(--weo-text-tertiary); font: 580 13px/1 var(--weo-font-mono); cursor: pointer; }
+        .addr:hover, .addr[aria-expanded="true"] { color: #60a5fa; border-color: #60a5fa; }
+        #panel { position: absolute; z-index: 150; left: 0; top: 0; width: 440px; max-width: calc(100vw - 32px); max-height: 70vh; overflow: auto; background: var(--weo-surface-base); border: 1px solid var(--weo-border-subtle); border-radius: 8px; padding: 12px 16px 16px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6); font-size: 14px; line-height: 1.6; color: var(--weo-text-secondary); }
+        #panel[hidden] { display: none; }
+        #panel a { color: #60a5fa; text-decoration: none; overflow-wrap: anywhere; }
+        #panel a:hover { text-decoration: underline; }
+        .panel-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--weo-border-primary); }
+        .panel-title { font-size: 14px; font-weight: 580; color: var(--weo-text-primary); line-height: 1.4; padding-top: 4px; overflow-wrap: anywhere; }
+        .panel-title a { display: inline-block; min-height: 24px; }
+        .panel-x { width: 32px; height: 32px; flex-shrink: 0; border: 1px solid var(--weo-border-primary); border-radius: 4px; background: transparent; color: var(--weo-text-secondary); font-size: 18px; line-height: 1; cursor: pointer; }
+        .panel-x:hover { color: var(--weo-text-primary); border-color: var(--weo-border-subtle); }
+        #panelBody p { margin-bottom: 8px; }
+        #panelBody ul, #panelBody ol { padding-left: 1.25rem; margin-bottom: 8px; }
+        #panelBody p:last-child { margin-bottom: 0; }
+        #panelBody strong { font-weight: 580; color: var(--weo-text-primary); }
+        .cite-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; align-items: start; padding: 8px 0; border-bottom: 1px solid var(--weo-border-primary); }
+        .cite dt { grid-column: 1 / -1; font: 580 11px var(--weo-font-mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--weo-text-tertiary); }
+        .cite dd { font-size: 13px; color: var(--weo-text-secondary); overflow-wrap: anywhere; min-width: 0; }
+        .cite .mono { font-family: var(--weo-font-mono); font-size: 12px; line-height: 1.7; }
+        .cite-lead { color: var(--weo-text-tertiary); }
+        .cite-btn { font-family: inherit; font-size: 12px; font-weight: 500; color: var(--weo-text-secondary); background: transparent; border: 1px solid var(--weo-border-subtle); border-radius: 4px; min-height: 28px; padding: 4px 12px; cursor: pointer; }
+        .cite-btn:hover { color: var(--weo-text-primary); background: var(--weo-surface-overlay); }
+        .cite-status { font-size: 12px; color: var(--weo-accent-teal); min-height: 1.6em; margin-top: 4px; }
+        .weo-methodology-body .table-scroll[tabindex]:focus-visible { outline: 2px solid var(--weo-focus-ring); outline-offset: 2px; }
+        .phone-bar { display: none; }
+        @media (max-width: 640px) {
+            .phone-bar { display: flex; gap: var(--weo-space-sm); position: fixed; left: 0; right: 0; bottom: 0; z-index: 95; padding: var(--weo-space-sm) var(--weo-space-md) max(var(--weo-space-sm), env(safe-area-inset-bottom)); background: var(--weo-surface-base); border-top: 1px solid var(--weo-border-primary); }
+            .pb-btn { flex: 1 1 0; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: var(--weo-space-sm); font-family: inherit; font-size: 0.875rem; font-weight: 500; color: var(--weo-text-secondary); background: transparent; border: 1px solid var(--weo-border-subtle); border-radius: var(--weo-radius-md); cursor: pointer; }
+            html.has-phone-bar body { padding-bottom: 76px; }
+            html.has-phone-bar .weo-toc { display: none; }
+            html.has-phone-bar .weo-back-to-top { bottom: calc(76px + 1rem); }
+            .footer-version { text-align: left; margin-bottom: var(--weo-space-md); }
+        }
+        .sheet-back { position: fixed; inset: 0; z-index: 199; background: rgba(15, 23, 42, 0.6); }
+        .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 200; max-height: 85vh; display: flex; flex-direction: column; overflow: hidden; background: var(--weo-surface-raised); border-top: 1px solid var(--weo-border-subtle); border-radius: var(--weo-radius-lg) var(--weo-radius-lg) 0 0; }
+        .sheet-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: var(--weo-space-md) var(--weo-space-md) 0; }
+        .sheet-body:last-child { padding-bottom: max(var(--weo-space-md), env(safe-area-inset-bottom)); }
+        .sheet:focus { outline: none; }
+        .sheet:focus-visible { outline: 2px solid var(--weo-focus-ring); outline-offset: -2px; }
+        .sheet-links { display: grid; }
+        .sheet-links a { display: flex; align-items: center; min-height: 44px; padding: 0 var(--weo-space-sm); font-size: 0.9375rem; border-bottom: 1px solid var(--weo-border-primary); }
+        .sheet-links a:last-child { border-bottom: none; }
+        .sheet-links a.sheet-sub { padding-left: var(--weo-space-lg); font-size: 0.875rem; }
+        @media (max-width: 640px) {
+            .weo-methodology-body .table-scroll table.stack, .weo-methodology-body table.stack tbody, .weo-methodology-body table.stack tr, .weo-methodology-body table.stack td { display: block; }
+            .weo-methodology-body table.stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+            .weo-methodology-body table.stack tr { border: 1px solid var(--weo-border-primary); border-radius: 8px; margin-bottom: 12px; padding: 4px 0; background: var(--weo-surface-raised); }
+            .weo-methodology-body table.stack td { border: 0; padding: 8px 12px; }
+            .weo-methodology-body table.stack tr:nth-child(even) td { background: none; }
+            .weo-methodology-body table.stack td::before { display: block; font-size: 11px; font-weight: 580; text-transform: uppercase; letter-spacing: 0.06em; color: var(--weo-text-tertiary); margin-bottom: 2px; content: attr(data-label); content: attr(data-label) / ""; }
+        }
+        @media print {
+            :root { --weo-surface-base: #FFFFFF; --weo-surface-raised: #FFFFFF; --weo-surface-overlay: #F1F5F9; --weo-surface-alt: #FFFFFF; --weo-border-primary: #CBD5E1; --weo-border-subtle: #94A3B8; --weo-text-primary: #0F172A; --weo-text-secondary: #1E293B; --weo-text-tertiary: #334155; --weo-text-muted: #475569; --weo-accent-hover: #1D4ED8; --weo-accent-teal: #0F766E; --ccr-icon: #1D4ED8; --ccr-icon-off: #64748B; }
+            body { background: #FFFFFF; color: #0F172A; }
+            .container { max-width: none; padding: 0; }
+            .weo-nav, .ccr-filters, .filters-toggle, .legend-phone, .li-chips, .ch-filter-note, .scroll-cue, .link-button, .dl-btn, .weo-back-to-top, #weo-tooltip-overlay, #skip-link, .weo-info-trigger, button:not(.ch-btn):not(.chl-btn):not(.rec-toggle) { display: none !important; }
+            .card, .publication-card--weo, .tile, .rec-card, .trust-item, .li, .sub-block, .coverage { box-shadow: none !important; background: #FFFFFF !important; }
+            .op-wordmark, .chl-name { color: #0F172A; }
+            .table-wrap { overflow: visible; }
+            .record[open] .li-list > li { display: list-item !important; }
+            .rec-entries > .rec-entry[hidden] { display: block !important; }
+            .li, .term, .evidence-list li { break-inside: avoid; }
+            .evidence-links .archive a::after, .li-archive a::after { content: " " attr(href); overflow-wrap: anywhere; }
+        }
+</style>
+</head>
+<body id="top">
+    <a href="#main-content" class="sr-only" id="skip-link">Skip to main content</a>
+    <div class="container pub-container">
+
+        <nav class="weo-nav">
+          <a href="/" class="weo-nav-brand" aria-label="Warmth Engine">
+            <span class="weo-nav-logo"><svg viewBox="52 116 408 280" width="40.8" height="28" fill="currentColor" aria-hidden="true" focusable="false"><rect x="92" y="156" width="328" height="40" rx="20"/><rect x="92" y="236" width="151" height="40" rx="20"/><rect x="92" y="316" width="232" height="40" rx="20"/><circle cx="392" cy="256" r="28"/></svg></span>
+            <span>Warmth Engine</span>
+          </a>
+          <button class="weo-nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <div class="weo-nav-links" id="navLinks">
+            <a href="/">Map</a>
+            <a href="/atlas.html">Atlas</a>
+            <a href="/events.html">Events</a>
+            <a href="/profiles/">Profiles</a>
+            <a href="/blocs.html">Blocs</a>
+            <a href="/commitments/" class="active">Commitments</a>
+            <a href="/methodology.html">Methodology</a>
+            <a href="/research.html">Research</a>
+            <a href="/about.html">About</a>
+            <a href="/support.html">Support</a>
+          </div>
+        </nav>
+
+        <header class="weo-pub-header">
+            <div class="weo-pub-meta">
+                <span>Warmth Engine</span>
+                <span class="meta-sep">·</span>
+                <span>Version 1.1 — December 2026</span>
+            </div>
+            <div class="weo-pub-actions">
+                <a href="https://zenodo.org/records/25174397" class="weo-btn weo-btn--secondary" target="_blank" rel="noopener noreferrer">
+                    Download the deposit PDF →
+                </a>
+            </div>
+            <div class="weo-doi-badge">
+                <span class="doi-label">DOI</span>
+                <a href="https://doi.org/10.5281/zenodo.25174397" target="_blank" rel="noopener noreferrer">10.5281/zenodo.25174397</a>
+                <span class="doi-note">This version · all versions: <a href="https://doi.org/10.5281/zenodo.22785950" target="_blank" rel="noopener noreferrer">10.5281/zenodo.22785950</a></span>
+            </div>
+        </header>
+
+        <div class="weo-pub-layout">
+            <nav class="weo-toc" aria-label="On this page" id="weo-toc">
+                <div class="toc-header">
+                    <span class="toc-title">On this page</span>
+                    <button class="toc-toggle" id="tocToggle" aria-label="Toggle the list of sections" aria-expanded="false" aria-controls="tocBody">&#9776;</button>
+                </div>
+                <div class="toc-body" id="tocBody">
+<ul>
+<li><a href="#the-compute-commitment-register" data-id="the-compute-commitment-register">The Compute Commitment Register</a></li>
+<li><a href="#methodology" data-id="methodology">Methodology</a></li>
+<li><a href="#citation-and-priority" data-id="citation-and-priority">CITATION AND PRIORITY</a></li>
+<li><a href="#terms-this-paper-introduces" data-id="terms-this-paper-introduces">TERMS THIS PAPER INTRODUCES</a></li>
+<li><a href="#declarations" data-id="declarations">DECLARATIONS</a></li>
+<li><a href="#abstract" data-id="abstract">ABSTRACT</a></li>
+<li><a href="#operationalisation-status" data-id="operationalisation-status">OPERATIONALISATION STATUS</a></li>
+<li><a href="#table-of-contents" data-id="table-of-contents">TABLE OF CONTENTS</a></li>
+<li><a href="#abbreviations" data-id="abbreviations">ABBREVIATIONS</a></li>
+<li><a href="#notation" data-id="notation">NOTATION</a></li>
+<li><a href="#words-with-more-than-one-use" data-id="words-with-more-than-one-use">WORDS WITH MORE THAN ONE USE</a></li>
+<li><a href="#section-i" data-id="section-i">I. PURPOSE AND POSITION</a>
+<ul>
+<li><a href="#section-i-1" data-id="section-i-1">I.1 The question</a></li>
+<li><a href="#section-i-2" data-id="section-i-2">I.2 Position in Warmth Engine</a></li>
+<li><a href="#section-i-3" data-id="section-i-3">I.3 Scope of the measure</a></li>
+</ul></li>
+<li><a href="#section-ii" data-id="section-ii">II. WHAT THE REGISTER RECORDS</a></li>
+<li><a href="#section-iii" data-id="section-iii">III. EVIDENCE STANDARD AND ENTRY GATES</a>
+<ul>
+<li><a href="#section-iii-1" data-id="section-iii-1">III.1 Evidence standard</a></li>
+<li><a href="#section-iii-2" data-id="section-iii-2">III.2 Recording rules</a></li>
+<li><a href="#section-iii-3" data-id="section-iii-3">III.3 Match test</a></li>
+<li><a href="#section-iii-4" data-id="section-iii-4">III.4 Instrument-class gate</a></li>
+<li><a href="#section-iii-5" data-id="section-iii-5">III.5 Quantified-in-instrument gate</a></li>
+</ul></li>
+<li><a href="#section-iv" data-id="section-iv">IV. RECORD RULES</a></li>
+<li><a href="#section-v" data-id="section-v">V. THE CHALLENGE LIST REFERENCE</a>
+<ul>
+<li><a href="#section-v-1" data-id="section-v-1">V.1 Principle</a></li>
+<li><a href="#section-v-2" data-id="section-v-2">V.2 Qualifying definition</a></li>
+<li><a href="#section-v-3" data-id="section-v-3">V.3 The qualifying set</a></li>
+<li><a href="#section-v-4" data-id="section-v-4">V.4 Aggregation rule</a></li>
+<li><a href="#section-v-5" data-id="section-v-5">V.5 The Challenge List Reference</a></li>
+<li><a href="#section-v-6" data-id="section-v-6">V.6 Epoch discipline</a></li>
+</ul></li>
+<li><a href="#section-vi" data-id="section-vi">VI. ASSIGNMENT</a>
+<ul>
+<li><a href="#section-vi-1" data-id="section-vi-1">VI.1 The vocabulary layer</a></li>
+<li><a href="#section-vi-2" data-id="section-vi-2">VI.2 Languages</a></li>
+<li><a href="#section-vi-3" data-id="section-vi-3">VI.3 The expert side</a></li>
+<li><a href="#the-pilot-for-climate-change-in-epoch-e2" data-id="the-pilot-for-climate-change-in-epoch-e2">The pilot for Climate change in Epoch E2</a></li>
+</ul></li>
+<li><a href="#section-vii" data-id="section-vii">VII. MEASURE</a>
+<ul>
+<li><a href="#section-vii-1" data-id="section-vii-1">VII.1 The challenge table</a></li>
+<li><a href="#section-vii-2" data-id="section-vii-2">VII.2 Record status</a></li>
+<li><a href="#section-vii-3" data-id="section-vii-3">VII.3 Actor table and register status</a></li>
+<li><a href="#section-vii-4" data-id="section-vii-4">VII.4 Observations</a></li>
+<li><a href="#section-vii-5" data-id="section-vii-5">VII.5 Coverage acknowledgement</a></li>
+</ul></li>
+<li><a href="#section-viii" data-id="section-viii">VIII. PUBLICATION OF OBSERVATIONS</a></li>
+<li><a href="#section-ix" data-id="section-ix">IX. RELATED WORK</a></li>
+<li><a href="#section-x" data-id="section-x">X. LIMITS</a></li>
+<li><a href="#section-xi" data-id="section-xi">XI. PROVENANCE</a></li>
+<li><a href="#references" data-id="references">REFERENCES</a></li>
+</ul>
+                </div>
+            </nav>
+
+            <main class="weo-methodology-body" id="main-content">
+<h1 id="the-compute-commitment-register">The Compute Commitment Register</h1>
+<h2 id="methodology">Methodology</h2>
+<p>Warmth Engine</p>
+<p>September 2026 | Version 1.1 (December 2026)</p>
+<hr>
+<p id="citation-and-priority">CITATION AND PRIORITY</p>
+<p>This work is the authoritative version published at DOI: <a href="https://doi.org/10.5281/zenodo.22785950" target="_blank" rel="noopener noreferrer">10.5281/zenodo.22785950</a>, which resolves to the latest version.</p>
+<p>Cite as: Warmth Engine (2026). <em>The Compute Commitment Register: Methodology</em>, Version 1.1. Zenodo. <a href="https://doi.org/10.5281/zenodo.25174397" target="_blank" rel="noopener noreferrer">https://doi.org/10.5281/zenodo.25174397</a></p>
+<p>Version 1.1 succeeds Version 1.0, <em>The Compute Commitment Register: Method, Challenge List Reference and Pilot Observations</em> (September 2026). Version 1.1 (December 2026) introduces the rule that one round of an allocation programme is one record (<a href="#section-iv">§IV</a>), a correction route (<a href="#section-iv">§IV</a>), the definition of a candidate (<a href="#section-v-4">§V.4</a>), a revised epoch rule for new editions of institutions' lists (<a href="#section-v-6">§V.6</a>), the test of a purpose against published definitions (<a href="#section-vi">§VI</a>), the vocabulary layer (<a href="#section-vi-1">§VI.1</a>), the language rule (<a href="#section-vi-2">§VI.2</a>), the expert side as a pilot (<a href="#section-vi-3">§VI.3</a>), the challenge table counting actors, records, and line items (<a href="#section-vii-1">§VII.1</a>), version and order stamping of observations with a bridging observation (<a href="#section-vii-4">§VII.4</a>), a licence for the register's data and the rule that its state is published as dated observations (<a href="#section-viii">§VIII</a>), and the purpose-text, publishing-rhythm, trend-item, and printed-word limits (<a href="#section-x">§X</a>).</p>
+<p>The Compute Commitment Register and the Challenge List Reference were first articulated in Version 1.0 of this paper (September 2026). The priority claim attaches to the articulation of these constructs and to the terms that name them, not to the underlying mechanisms. Those mechanisms all pre-date this paper: public disclosure of computing allocations, institutional risk lists, and the aggregation of lists by agreement count. The finding that no instrument of the register's form was located is a dated search result (<a href="#section-ix">§IX</a>).</p>
+<p>The canonical version is the Zenodo publication. Derivative works, summaries, or adaptations should cite this canonical source.</p>
+<p>Author: Warmth Engine | warmthengine@proton.me | warmthengine.com</p>
+<hr>
+<p id="terms-this-paper-introduces">TERMS THIS PAPER INTRODUCES</p>
+<div class="table-scroll-container">
+<div class="table-scroll-indicator left" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll-indicator right" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll">
+<table class="stack" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th role="columnheader">Term</th>
+<th role="columnheader">Definition in this paper</th>
+<th role="columnheader">Section</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell" data-label="Term">Compute Commitment Register</td>
+<td role="cell" data-label="Definition in this paper">A register recording, for any named actor, publicly documented commitments of computing capacity to a stated societal challenge, each verified under an evidence standard. Each record also shows whether the instrument states that the capacity is for AI</td>
+<td role="cell" data-label="Section">II, III</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Term">Challenge List Reference</td>
+<td role="cell" data-label="Definition in this paper">A fixed-order list of societal challenges derived by a threshold rule over the challenge lists of institutions that pass a qualifying definition, published with its run table and epoch record</td>
+<td role="cell" data-label="Section">V</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Term">Challenge table (Version 1.0: document-basis challenge table)</td>
+<td role="cell" data-label="Definition in this paper">Three counts for each challenge, in this order: actors, records, and line items, with an actor or a record that names several challenges counted once under each; line items shown for depth, never as the measure</td>
+<td role="cell" data-label="Section">VII</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<hr>
+<p id="declarations">DECLARATIONS</p>
+<p>Every verification recorded in the register was performed against its source (<a href="#section-iii-1">§III.1</a>). The verification records are held as <a href="#section-xi">§XI</a> states. The work is unfunded. Instruments are located with the assistance of research models, including Anthropic's. Where Anthropic appears as an actor of record (<a href="#section-iv">§IV</a>), Warmth Engine's only relationship with it is as a user of its models.</p>
+<hr>
+<h2 id="abstract">ABSTRACT</h2>
+<p>The Compute Commitment Register records, for any named actor, publicly documented commitments of computing capacity to a stated societal challenge, and records whether the instrument states that the capacity is for AI. Each record is one instrument, such as a budget line or a filing, or one round of an allocation programme. Each record is counted once under every challenge it names, and its declared quantity is shown as published and never converted or summed.</p>
+<p>Records are assigned to the Challenge List Reference. The Reference is derived from institutions whose published challenge lists meet a qualifying definition: a challenge enters when a threshold number of those institutions name it. The Reference's challenges and their order are fixed for an epoch. For Epoch E2, five institutions meet the qualifying definition.</p>
+<p>This paper publishes the register's method, including how the Challenge List Reference is derived, and the results of a prior-art search. The register's records and dated observations are published by Warmth Engine, separately from this paper (<a href="#section-viii">§VIII</a>).</p>
+<p>The register's limits include a disclosure base concentrated in public allocation programmes, a challenge list drawn from four European-authored institutions and the United Nations, and counts that are floors. As of the date of search, no instrument was located that records verified, actor-level commitments of AI compute against a challenge taxonomy. By subject, the nearest instrument that covers more than one programme is an applicant-facing directory of open opportunities. By method, the nearest instrument is a single-country promise tracker.</p>
+<p><strong>Keywords:</strong> compute commitments; compute allocation; societal challenges; challenge taxonomy; institutional risk lists; evidence standard; register methodology; AI for good; public research computing</p>
+<hr>
+<h2 id="operationalisation-status">OPERATIONALISATION STATUS</h2>
+<div class="table-scroll-container">
+<div class="table-scroll-indicator left" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll-indicator right" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll">
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The register's rules</td>
+<td>Stated in this paper and in <a href="https://warmthengine.com/commitments/codebook/v1.1/" target="_blank" rel="noopener">The Compute Commitment Register: Codebook</a>; every published observation carries the version it was computed under</td>
+</tr>
+<tr>
+<td>Challenge List Reference</td>
+<td>Published by Warmth Engine, epoch-stamped; every edition retained</td>
+</tr>
+<tr>
+<td>Register status</td>
+<td>Operational from Epoch E2. The status changed once two conditions were met: the first refresh check (<a href="#section-v-6">§V.6</a>) had run, and the allocation records of the five programmes of <a href="#section-vii-3">§VII.3</a> had been assessed. From Epoch E2, each challenge's record count is also published as a share of all record–challenge pairs (<a href="#section-vii-1">§VII.1</a>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<hr>
+<h2 id="table-of-contents">TABLE OF CONTENTS</h2>
+<div class="table-scroll-container">
+<div class="table-scroll-indicator left" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll-indicator right" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll">
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Title</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I</td>
+<td><a href="#section-i">Purpose and Position</a></td>
+</tr>
+<tr>
+<td>II</td>
+<td><a href="#section-ii">What the Register Records</a></td>
+</tr>
+<tr>
+<td>III</td>
+<td><a href="#section-iii">Evidence Standard and Entry Gates</a></td>
+</tr>
+<tr>
+<td>IV</td>
+<td><a href="#section-iv">Record Rules</a></td>
+</tr>
+<tr>
+<td>V</td>
+<td><a href="#section-v">The Challenge List Reference</a></td>
+</tr>
+<tr>
+<td>VI</td>
+<td><a href="#section-vi">Assignment</a></td>
+</tr>
+<tr>
+<td>VII</td>
+<td><a href="#section-vii">Measure</a></td>
+</tr>
+<tr>
+<td>VIII</td>
+<td><a href="#section-viii">Publication of Observations</a></td>
+</tr>
+<tr>
+<td>IX</td>
+<td><a href="#section-ix">Related Work</a></td>
+</tr>
+<tr>
+<td>X</td>
+<td><a href="#section-x">Limits</a></td>
+</tr>
+<tr>
+<td>XI</td>
+<td><a href="#section-xi">Provenance</a></td>
+</tr>
+<tr>
+<td>—</td>
+<td><a href="#references">References</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<hr>
+<h2 id="abbreviations">ABBREVIATIONS</h2>
+<div class="table-scroll-container">
+<div class="table-scroll-indicator left" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll-indicator right" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll">
+<table>
+<thead>
+<tr>
+<th>Abbreviation</th>
+<th>Full Term</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ABCI</td>
+<td>AI Bridging Cloud Infrastructure (Japan)</td>
+</tr>
+<tr>
+<td>ALCC</td>
+<td>ASCR (Advanced Scientific Computing Research) Leadership Computing Challenge (United States Department of Energy)</td>
+</tr>
+<tr>
+<td>CJK</td>
+<td>Chinese, Japanese, and Korean</td>
+</tr>
+<tr>
+<td>EuroHPC JU</td>
+<td>European High Performance Computing Joint Undertaking</td>
+</tr>
+<tr>
+<td>GEMET</td>
+<td>General Multilingual Environmental Thesaurus</td>
+</tr>
+<tr>
+<td>INCITE</td>
+<td>Innovative and Novel Computational Impact on Theory and Experiment (United States Department of Energy)</td>
+</tr>
+<tr>
+<td>NAIRR</td>
+<td>National Artificial Intelligence Research Resource (United States)</td>
+</tr>
+<tr>
+<td>OECD</td>
+<td>Organisation for Economic Co-operation and Development</td>
+</tr>
+<tr>
+<td>WMO</td>
+<td>World Meteorological Organization</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<hr>
+<h2 id="notation">NOTATION</h2>
+<p>Code-formatted names are the register's own names for what it records. Each is either the name the register gives to an element it holds, such as <code>standard_version</code> (<a href="#section-vii-4">§VII.4</a>), or a value that a rule of this paper defines, such as <code>insufficient_corpus</code> (<a href="#section-vii-3">§VII.3</a>). This paper prints each exactly as the register holds it.</p>
+<hr>
+<h2 id="words-with-more-than-one-use">WORDS WITH MORE THAN ONE USE</h2>
+<p>The table gives each use and the section that sets it out.</p>
+<div class="table-scroll-container">
+<div class="table-scroll-indicator left" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll-indicator right" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll">
+<table class="stack" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th role="columnheader">Word</th>
+<th role="columnheader">Use</th>
+<th role="columnheader">What it is</th>
+<th role="columnheader">Section</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell" data-label="Word">Check</td>
+<td role="cell" data-label="Use">Refresh check</td>
+<td role="cell" data-label="What it is">The re-application, each 1 October, of the qualifying definition and the threshold to the current editions of every list</td>
+<td role="cell" data-label="Section">V.6</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Check</td>
+<td role="cell" data-label="Use">Meaning check</td>
+<td role="cell" data-label="What it is">The test that a term must pass once a passage matches it</td>
+<td role="cell" data-label="Section">VI.3</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Check</td>
+<td role="cell" data-label="Use">Challenge's check</td>
+<td role="cell" data-label="What it is">The run of the matching made before a challenge's expert side is published</td>
+<td role="cell" data-label="Section">VI.3</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Edition</td>
+<td role="cell" data-label="Use">Edition of an institution's challenge list</td>
+<td role="cell" data-label="What it is">One dated publication of the list</td>
+<td role="cell" data-label="Section">V.2</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Edition</td>
+<td role="cell" data-label="Use">Edition of the Challenge List Reference</td>
+<td role="cell" data-label="What it is">One publication of the Reference, epoch-stamped; every edition is retained</td>
+<td role="cell" data-label="Section">V.5</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Edition</td>
+<td role="cell" data-label="Use">Edition of an expert institution's publication</td>
+<td role="cell" data-label="What it is">The publication's latest edition, from which named issues are read</td>
+<td role="cell" data-label="Section">VI.3</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Gate</td>
+<td role="cell" data-label="Use">Entry gate</td>
+<td role="cell" data-label="What it is">Either of the two gates at which a source document is assessed: the instrument-class gate and the quantified-in-instrument gate</td>
+<td role="cell" data-label="Section">III.4, III.5</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Gate</td>
+<td role="cell" data-label="Use">The gate</td>
+<td role="cell" data-label="What it is">The three conditions that must hold before a challenge's expert side is published</td>
+<td role="cell" data-label="Section">VI.3</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Item</td>
+<td role="cell" data-label="Use">Item on an institution's list</td>
+<td role="cell" data-label="What it is">An entry on an institution's challenge list</td>
+<td role="cell" data-label="Section">V.4</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Item</td>
+<td role="cell" data-label="Use">Line item</td>
+<td role="cell" data-label="What it is">One purpose-bearing entry within a record</td>
+<td role="cell" data-label="Section">IV</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Item</td>
+<td role="cell" data-label="Use">Distinct item</td>
+<td role="cell" data-label="What it is">One match that the rules under Overlaps credit to no single named issue</td>
+<td role="cell" data-label="Section">VI.3</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Label</td>
+<td role="cell" data-label="Use">Round label</td>
+<td role="cell" data-label="What it is">The name an actor gives to one set of its awards</td>
+<td role="cell" data-label="Section">IV</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Label</td>
+<td role="cell" data-label="Use">Vocabulary label</td>
+<td role="cell" data-label="What it is">A word or phrase the vocabulary prints as a name for a concept</td>
+<td role="cell" data-label="Section">VI.1</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Label</td>
+<td role="cell" data-label="Use">Label in a figure or table</td>
+<td role="cell" data-label="What it is">The words an expert institution's edition prints there for a risk or impact</td>
+<td role="cell" data-label="Section">VI.3</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Match</td>
+<td role="cell" data-label="Use">Match test</td>
+<td role="cell" data-label="What it is">The three conditions a passage in an instrument must meet</td>
+<td role="cell" data-label="Section">III.3</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Match</td>
+<td role="cell" data-label="Use">An item matches a candidate</td>
+<td role="cell" data-label="What it is">The item's headline noun names the same hazard, condition, or deprivation</td>
+<td role="cell" data-label="Section">V.4</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Match</td>
+<td role="cell" data-label="Use">Logged as matching no candidate</td>
+<td role="cell" data-label="What it is">Said of a purpose that is assigned under no candidate</td>
+<td role="cell" data-label="Section">VI</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Match</td>
+<td role="cell" data-label="Use">Direct match</td>
+<td role="cell" data-label="What it is">A vocabulary concept with a label that equals an anchor</td>
+<td role="cell" data-label="Section">VI.1</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Match</td>
+<td role="cell" data-label="Use">Carries a match</td>
+<td role="cell" data-label="What it is">Said of a word or a term on which a match can rest. In the vocabulary layer, a match is a label that equals an anchor or a passage that prints a label</td>
+<td role="cell" data-label="Section">VI.1, VI.3</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Match</td>
+<td role="cell" data-label="Use">A passage matches a term</td>
+<td role="cell" data-label="What it is">A run of whole words in the passage equals the term</td>
+<td role="cell" data-label="Section">VI.3</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Match</td>
+<td role="cell" data-label="Use">A line item is matched against a named issue</td>
+<td role="cell" data-label="What it is">Its passage matches one of the issue's terms, and that term passes the meaning check. An abbreviation-shaped term carries a match only on a further condition</td>
+<td role="cell" data-label="Section">VI.3</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Match</td>
+<td role="cell" data-label="Use">One match</td>
+<td role="cell" data-label="What it is">A match as it is counted. Matched phrases that overlap count together as one match. A single phrase that matches a term of more than one named issue also counts as one match</td>
+<td role="cell" data-label="Section">VI.3</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Published</td>
+<td role="cell" data-label="Use">Published challenge</td>
+<td role="cell" data-label="What it is">A challenge that more than half of the qualifying institutions name</td>
+<td role="cell" data-label="Section">V.4</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Term</td>
+<td role="cell" data-label="Use">Defined term</td>
+<td role="cell" data-label="What it is">A word or phrase that this paper defines</td>
+<td role="cell" data-label="Section">VI.1, VI.3</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Word">Term</td>
+<td role="cell" data-label="Use">Term of a named issue</td>
+<td role="cell" data-label="What it is">The expert institution's own printed words for the named issue</td>
+<td role="cell" data-label="Section">VI.3</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Elsewhere, "published" means made public, as in "published definition".</p>
+<hr>
+<h2 id="section-i">I. PURPOSE AND POSITION</h2>
+<h3 id="section-i-1">I.1 The question</h3>
+<p>Governments, agencies, research programmes, and corporations state commitments of computing capacity to climate, health, food security, and other societal challenges. A societal challenge, as this paper uses the term, is a hazard, condition, or deprivation named on the published challenge list of an institution that meets the qualifying definition (<a href="#section-v-2">§V.2</a>). The run table of the Challenge List Reference holds every such challenge as a candidate (<a href="#section-v-5">§V.5</a>). Money directed to challenges is tracked by development-finance and climate-finance datasets. Compute supply is tracked by model databases, system rankings, and cloud-availability measurement. Where a public allocation programme reports awards, it reports only its own. The search described in <a href="#section-ix">§IX</a> located no instrument that records, across governments, agencies, programmes, and corporations alike, who has committed computing capacity to which challenges, and on what evidence.</p>
+<p>The Compute Commitment Register records this from the documents themselves.</p>
+<h3 id="section-i-2">I.2 Position in Warmth Engine</h3>
+<p>The Compute Commitment Register is published and maintained by Warmth Engine. Its unit of analysis is the record (<a href="#section-ii">§II</a>). Every record is produced under the evidence standard of <a href="#section-iii">§III</a> and the record rules of <a href="#section-iv">§IV</a>. The standard and the rules take two provisions from the WEO Methodology Manual, Version 1.5. The evidence standard derives from the Manual's Source Quality Hierarchy (§3.1), and the Manual's Distinct Actor Requirement (§9.1.6) decides when two bodies count as one actor.</p>
+<h3 id="section-i-3">I.3 Scope of the measure</h3>
+<p>The register counts records and shows declared quantities as published. It registers presence, not magnitude: that a named actor has publicly documented a commitment of computing capacity to a challenge, and on what evidence. It does not weight actors or commitments, and it does not measure how much compute has gone to any challenge or how much of it has been delivered.</p>
+<hr>
+<h2 id="section-ii">II. WHAT THE REGISTER RECORDS</h2>
+<p><span id="section-ii-record">A <strong>record</strong> is one publicly documented instrument, or one round of an allocation programme (<a href="#section-iv">§IV</a>), in which a named actor commits computing capacity to a stated purpose that maps to a candidate in the run table of the Challenge List Reference.</span> The run table is the full table of candidate challenges considered for the Reference, above and below its threshold (<a href="#section-v-5">§V.5</a>).</p>
+<span id="section-ii-ai-compute"></span>
+<p>Each record carries <em>AI compute: stated</em> where the instrument states that the capacity is for AI, whether in the programme's name as printed, its mandate, or the commitment's wording. Otherwise it carries <em>not stated</em>. The value is read from the instrument and set once for the whole record.</p>
+<span id="section-ii-evidence-slots"></span>
+<p>A record has two evidence slots. The first holds the commitment instrument. The second holds delivery evidence: a document evidencing award, disbursement, or use, where one exists. It may be the commitment instrument itself or a later document. Status is Committed where only the first slot is filled, and Allocated where both are. Further documents may attach to a record as corroborating evidence (<a href="#section-iii-5">§III.5</a>).</p>
+<p>Any actor is admissible, including governments, agencies, supranational bodies, public research or computing centres, corporations, and foundations. Admission is decided by what the instrument states, whatever the actor's type and however the actor is run, including by automated and AI systems. A named actor must still make the commitment, in an instrument that passes both entry gates (<a href="#section-iii-4">§III.4</a>–<a href="#section-iii-5">§III.5</a>).</p>
+<hr>
+<h2 id="section-iii">III. EVIDENCE STANDARD AND ENTRY GATES</h2>
+<p>A source document is assessed in four steps: the recording rules (<a href="#section-iii-2">§III.2</a>), the match test (<a href="#section-iii-3">§III.3</a>), the two entry gates (<a href="#section-iii-4">§III.4</a>–<a href="#section-iii-5">§III.5</a>), and assignment (<a href="#section-vi">§VI</a>). The evidence standard (<a href="#section-iii-1">§III.1</a>) applies throughout.</p>
+<h3 id="section-iii-1">III.1 Evidence standard</h3>
+<p>The register's evidence standard derives from the WEO Methodology Manual's Source Quality Hierarchy (§3.1). It is narrower than the Manual's standard in what may corroborate a record and wider in the document types it admits (<a href="#section-iii-4">§III.4</a>). Every document the register holds as evidence must sit on the issuing body's own domain or in an official repository, whether it is the commitment instrument, delivery evidence, or corroborating evidence. Examples of an official repository are a legislative portal, an exchange filing system, and an institutional archive. Reproductions, news coverage, and aggregators may locate a document, but they never serve as evidence, even where the Manual admits news coverage as a corroborating source. <span id="section-iii-1-commitment-evidence">Commitment evidence is further limited to the instrument in which the commitment is made, and that instrument must belong to one of the classes in <a href="#section-iii-4">§III.4</a>.</span></p>
+<p>Every evidence address is archived at entry, with its access date. The commitment passage and the purpose wording are copied into the record exactly as they appear in the archived copy of the source, with a marked English translation where the original is not English. <span id="section-iii-1-verified">A record is verified when the passages copied into it have been checked against the source and match it.</span></p>
+<p>Each line item (<a href="#section-iv">§IV</a>) carries the address it was read from. For an actor that publishes a list, that is the record's instrument address. For an actor that publishes each award on its own page, it is the award's own page. A page on the actor's own domain that prints the award, the capacity, and the period is read as one page of an instrument of class 2 or 4 (<a href="#section-iii-4">§III.4</a>) and is evidence. A page that does not print all three is read as an institutional web page, and is not evidence.</p>
+<h3 id="section-iii-2">III.2 Recording rules</h3>
+<p>Eight rules, applied before the match test, state what does not qualify as a commitment of computing capacity or as a purpose:</p>
+<ul>
+<li>statistics describing capacity that already exists are not commitments;</li>
+<li>funding for research into computing is not funding for computing capacity;</li>
+<li>regulatory text governing compute is not a commitment of compute;</li>
+<li>electrical megawatts are not computing capacity;</li>
+<li>storage capacity is not computing capacity;</li>
+<li>capacity sold to a customer under a paid-use scheme is a sale, not a commitment;</li>
+<li>a target for the computing capacity to be installed across a jurisdiction (the compute of all operators in a country, region, or city) is not a commitment of compute; and</li>
+<li>a sector named only as part of the actor's market or customer base is not a purpose.</li>
+</ul>
+<h3 id="section-iii-3">III.3 Match test</h3>
+<p>A passage in an instrument passes the match test where all three hold:</p>
+<ul>
+<li>a named actor makes the commitment;</li>
+<li>the object committed is computing capacity, measured as the source states it: hours or service units on a system, accelerator counts, dedicated capacity in petaflops or exaflops, cloud credits, a quota on a named system, or money earmarked for compute (<a href="#section-iii-5">§III.5</a>); and</li>
+<li>the stated purpose maps to a candidate in the run table (<a href="#section-vi">§VI</a>).</li>
+</ul>
+<p>A purpose that maps to no candidate in the run table is logged as matching no candidate and held for the refresh check (<a href="#section-v-6">§V.6</a>).</p>
+<h3 id="section-iii-4">III.4 Instrument-class gate</h3>
+<p>Ten classes of instrument pass the class gate:</p>
+<span id="section-iii-4-classes"></span>
+<ol type="1">
+<li>budget line or appropriation;</li>
+<li>allocation call with published awards;</li>
+<li>allocation call with awards pending;</li>
+<li>allocation or utilisation report;</li>
+<li>regulatory, exchange, or statutory filing;</li>
+<li>assured or audited sustainability or impact report;</li>
+<li>parliamentary or legislative record;</li>
+<li>grant or credit programme with a published list of recipients or of contributors;</li>
+<li>executive order; and</li>
+<li>public procurement notice.</li>
+</ol>
+<span id="section-iii-4-furnished"></span>
+<p>Class 5 admits documents a company files with a securities regulator. It also admits documents a company <em>furnishes</em> to the regulator rather than files. A furnished document of any kind is admitted because the company wrote it, it is dated, and it sits on the regulator's own repository. It is recorded with the sub-label "furnished exhibit". A press release that a company furnishes to the regulator is read as a furnished document, but the same text published only as a press release does not qualify.</p>
+<p>Class 6 admits a report only for the content within the report's assurance scope, and content outside that scope fails as commitment evidence.</p>
+<p>The following do not qualify: press releases, blogs, keynotes, interviews, news articles (including state media reprinted on a government portal), institutional web pages, strategies and declarations without a funded instrument, unfunded memoranda, supplier marketing, and third-party monitors. The class list is closed, so an instrument enters only where its type is on the class list. An instrument's type is decided by what the instrument is, whatever it is called. For example, a decree that is an order of the executive is read as an executive order (class 9). In the same way, a press release that its issuer calls an order is read as a press release, and does not qualify.</p>
+<p>The class gate applies to commitment evidence only. Delivery evidence may come from any document that meets the evidence standard in <a href="#section-iii-1">§III.1</a>.</p>
+<h3 id="section-iii-5">III.5 Quantified-in-instrument gate</h3>
+<p>The instrument must state, in its own text, how much is committed. The object committed is computing capacity, but the figure that measures it may be expressed as compute (accelerator-hours), money, capacity (petaflops), or duration. A figure of any size qualifies. <span id="section-iii-5-as-declared">The register stores the figure exactly as declared, with its unit. It is never converted into another unit (dollars into accelerator-hours), scaled to a common measure (exaflop-equivalents), or summed with other records into a total.</span></p>
+<p>The figure must measure compute. A figure already stated in compute terms, such as cloud credits, accelerator-hours, or an accelerator count, qualifies on its own. A sum covering several things, only part of which is compute, does not qualify on its own: a national AI mission's appropriation covering seven components with no separate compute line is not a record.</p>
+<p>A mixed sum qualifies under the compute sub-line rule where the actor has stated that the sum, or a named part of it, is compute. The statement must appear in another document on the actor's own domain that meets the evidence standard. That second document identifies the compute component and is attached to the record as corroborating evidence.</p>
+<span id="section-iii-5-corroborating"></span>
+<p>Corroborating evidence is a document that identifies the compute component under the compute sub-line rule, or one that restates the commitment (<a href="#section-iv">§IV</a>). A corroborating document repeats or details a commitment already recorded, so it is not independent confirmation of the commitment.</p>
+<hr>
+<h2 id="section-iv">IV. RECORD RULES</h2>
+<p>The following rules govern a record.</p>
+<p><strong>One record per instrument.</strong> An instrument is the published document or listing, of one or many pages, that a record rests on. A programme with several instruments has several records. A later instrument that restates an existing commitment with no new quantity, scope, or period is not a new record. It attaches to the existing record as corroborating evidence. A later instrument that changes the quantity, scope, or period is a new record. Whether a document restates or changes a commitment is decided by comparing the two texts, not by their dates. An undated restating document is recorded as undated, and the record's own instrument date is the only date the commitment carries.</p>
+<p><strong>Allocation records.</strong> An allocation record is one actor's award set for one round. <span id="section-iv-round">A round is whatever the actor itself labels as one set of awards, such as a cohort, a call cut-off date, a fiscal year, or a period within a fiscal year.</span> A continuous programme is an allocation programme whose actor publishes its awards as one list, updated over time, and labels no rounds. A continuous programme has no rounds, and neither has a record that is a single instrument (<a href="#section-ii">§II</a>). Where an actor gives no round label, as in these two cases, the instrument as published is the record.</p>
+<p>Where an actor labels at two levels, the round is the coarser label, such as the decision date or call cut-off. <span id="section-iv-track">A finer label, such as an access mode or a category, is a track.</span> It is recorded on the line item as printed and never splits a record.</p>
+<p>Where an actor labels rounds, and one of its awards carries no round label, that award is excluded. The exclusion is noted with the award's address, and the award is re-checked at each refresh. An award filed under two round labels is placed in the round whose dates contain the allocation period printed on its page. The second label is noted on the line item.</p>
+<p>When the actor updates a continuous programme's list, the programme's record is updated and no round is added. A continuous programme remains one record until the actor itself marks a new phase or programme, such as the end of a pilot. The date on which Warmth Engine reads the list never divides a record.</p>
+<p>The window is the period the register covers, from 1 January 2022. A round is in the window if its own label dates it on or after that day, and does not enter if the label dates it earlier. Where the actor gives no round label, the instrument's date decides in the same way. In a continuous programme, an award whose printed start date is earlier than 1 January 2022 does not enter.</p>
+<p><strong>Actor of record.</strong> <span id="section-iv-actor-of-record">The actor of record is the actor that makes the commitment, normally the instrument's author.</span> For an allocation record the actor of record is the allocating actor. The resource named on each award is carried on the line item exactly as printed. Contributors are not inferred from a resource's name.</p>
+<p>A contributor appears as an actor of record only where an instrument records that contributor's own commitment — for example, a programme's published list of contributor commitments, a filing, or an assured report. Each contributor's commitment in such an instrument is its own record, even where the programme authored the instrument, so one such instrument can hold more than one record.</p>
+<p>The WEO Methodology Manual's Distinct Actor Requirement (§9.1.6) applies: a corporation and its foundation, or a ministry and its agency, count as one actor unless separate governance is documented.</p>
+<p><strong>Participants.</strong> The parties the instrument itself names as author, funder, operator, contributor, host, or co-signatory, other than the actor of record, are recorded as participants. They are transcribed from the instrument and never inferred.</p>
+<p><strong>Dates.</strong> The instrument's own time-frame wording is stored as printed. A start or end date is recorded beside it only where the instrument states one. A phrase such as "by 2030" is kept as wording and is not converted to a date.</p>
+<span id="section-iv-line-items"></span>
+<p><strong>Line items.</strong> A line item is one purpose-bearing entry within a record. Where an instrument enumerates awards with individual purposes, each award whose purpose maps to a candidate is a line item, carrying the quantity the instrument prints for it in whatever form. Where an award's purpose names several challenges (<a href="#section-vi">§VI</a>), or an instrument commits one system to several named challenges, there is one line item per challenge, each showing the same declared quantity. Line items are never counted in the record count (<a href="#section-vii">§VII</a>).</p>
+<span id="section-iv-bands"></span>
+<p><strong>Bands.</strong> Each record carries one of four bands describing the form of the commitment. The bands are never weighted.</p>
+<ul>
+<li><span id="section-iv-band-a"></span>A — a grant or credit programme the actor awards to applicants it selects;</li>
+<li><span id="section-iv-band-b"></span>B — a dedicated allocation or capacity reservation on a named system, including credits or capacity reserved for allocation by a public programme;</li>
+<li><span id="section-iv-band-c"></span>C — sovereign or multilateral infrastructure; and</li>
+<li><span id="section-iv-band-d"></span>D — commercial or philanthropic supply outside a public programme.</li>
+</ul>
+<p>A credit commitment is A where the actor awards the credits to applicants it selects, and B where the actor reserves them for allocation by a named system or public programme. This rule applies to credits only. An allocation of compute time on a named system is B, even where the actor awards that time to applicants it selects.</p>
+<p><strong>Removal.</strong> A record is removed only when its instrument is shown to be withdrawn or misattributed, or to fail the match test or an entry gate on re-examination. Removed records are kept in the register's archive. A removed instrument re-enters only as a fresh record.</p>
+<p><strong>Correction.</strong> An actor of record asks for a correction by email to warmthengine@proton.me, naming the record and giving the evidence for the correction. The request is judged under the register's rules. Each request is answered, with the reason where it is refused. An accepted correction is recorded with its date in the record's change log. A correction shows from the next dated observation, and no published observation is rewritten.</p>
+<hr>
+<h2 id="section-v">V. THE CHALLENGE LIST REFERENCE</h2>
+<h3 id="section-v-1">V.1 Principle</h3>
+<p>Warmth Engine records where qualifying institutions agree on societal challenges, under a qualifying definition and a merge protocol.</p>
+<h3 id="section-v-2">V.2 Qualifying definition</h3>
+<p>An institution's challenge list qualifies when all six hold:</p>
+<ul>
+<li>recurring, with at least two editions on a stated cycle;</li>
+<li>issued by an institutional author — intergovernmental, governmental, scientific-assessment, or an established research institution with published governance; for-profit consultancies are excluded;</li>
+<li>publicly dated and openly accessible;</li>
+<li>cited by at least two independent intergovernmental or national-government institutions in authored documents;</li>
+<li>global and cross-domain in scope; and</li>
+<li>presented as an enumerated list rather than narrative.</li>
+</ul>
+<p>Catalogue records, repositories, and hosted third-party documents do not count as citations. Funding or commissioning by an intergovernmental or national-government institution is not citation.</p>
+<p>The qualifying definition applies to a list however it is produced or maintained, including by automated and AI systems. Its second condition still requires an institutional author, and a list qualifies only through a dated, published edition.</p>
+<h3 id="section-v-3">V.3 The qualifying set</h3>
+<p>The qualifying definition (<a href="#section-v-2">§V.2</a>) is applied to institutions' published challenge lists. For Epoch E2, the lists of five institutions meet it: the World Economic Forum ("the Forum"), the Munich Security Conference, the United Nations, the European Commission Joint Research Centre, and the Global Challenges Foundation. The editions of the five lists on which the Reference rests are given in its epoch record (<a href="#section-v-5">§V.5</a>). The lists tested and found not to qualify are given with each edition of the Reference. A list that fails the definition, and any list identified after a check, is tested against the same definition at each refresh (<a href="#section-v-6">§V.6</a>).</p>
+<h3 id="section-v-4">V.4 Aggregation rule</h3>
+<span id="section-v-4-threshold"></span>
+<p>A challenge is published when more than half of the qualifying institutions name it. At five institutions the threshold is three.</p>
+<p>Whether an institution names a challenge is decided under the merge protocol:</p>
+<ul>
+<li>an item on an institution's list matches a candidate when its headline noun names the same hazard, condition, or deprivation;</li>
+<li>goals and trends are read as the challenge they answer or describe, and this inversion is recorded per item;</li>
+<li>one item matches one candidate, by its first noun;</li>
+<li>items that name an actor, or a means or mechanism rather than a challenge, are recorded as non-matching; and</li>
+<li>institutions are counted, not items.</li>
+</ul>
+<p>The institution's definition of the item, and any sub-items or examples it prints beneath the headline, do not inform the match.</p>
+<p><span id="section-v-4-candidate">A candidate is the heading under which the run table gathers the items that match it.</span> An item forms a new candidate, in its institution's wording, where its headline noun names a hazard, condition, or deprivation that no existing candidate's headline noun names. Several items of one institution may sit under one candidate, but the institution counts once.</p>
+<p>A candidate is named by the majority wording of the institutions' items it gathers. On a tie, it is named by the Forum's wording. Where it gathers more than one Forum item, the Forum's wording is that of the item the other institutions' items most closely match. For Epoch E2, one published challenge's name is not an item on the Forum's list. "Climate change" is the Forum's defined structural-force term, and the majority wording comes from the other four institutions, of which three print it in their items and one has a goal that the inversion rule reads as Climate change. The names of the published challenges are taken from the institutions so that Warmth Engine authors none of them: every word in each name appears in an institution's item.</p>
+<p>The published challenges stand in a fixed order. They are ordered by institution count, from highest to lowest. Within a count, they are ordered by the best two-year severity rank amongst each challenge's items on the Forum's list, taken over the full ranking that the Forum's edition prints. The two-year severity rank is a risk's place in the Forum's ranking of global risks by severity over the short term (two years). The best rank is the lowest-numbered. For Epoch E2, every published challenge gathers at least one item on the Forum's list.</p>
+<h3 id="section-v-5">V.5 The Challenge List Reference</h3>
+<p>The Reference is published by Warmth Engine, epoch-stamped, as a fixed-order list of the challenges that pass the threshold. It is published with its run table (every candidate, every institution's item, and every inversion), its epoch record, and the two-year severity rank used to order each challenge (<a href="#section-v-4">§V.4</a>). It also gives each item's published definition, where the institution's edition prints one. A purpose is tested against these definitions in assignment (<a href="#section-vi">§VI</a>). Every edition of the Reference is retained. A purpose may still map to a candidate below the threshold (<a href="#section-vi">§VI</a>).</p>
+<h3 id="section-v-6">V.6 Epoch discipline</h3>
+<span id="section-v-6-epoch"></span>
+<p>An epoch is the period during which the following are unchanged: the Reference's qualifying definition, institution set, threshold, and merge protocol, and the run table's candidates, its counts, the published challenges, and their order. The Reference's epoch record (<a href="#section-v-5">§V.5</a>) names the epoch and, for an epoch after the first, states which change opened it.</p>
+<p>A refresh check runs each 1 October. It re-applies the qualifying definition (<a href="#section-v-2">§V.2</a>) and the threshold (<a href="#section-v-4">§V.4</a>) to the current editions of every list. At the same check, a purpose logged as matching no candidate is re-screened against the published definitions in a new Reference edition (<a href="#section-vi">§VI</a>). An award excluded because it carries no round label is also re-checked then (<a href="#section-iv">§IV</a>, Allocation records).</p>
+<p>Any change to the qualifying definition, the institution set, the threshold, or the merge protocol opens a new epoch. A change to any of the following four also opens a new epoch: the run table's candidates, its counts, the published challenges, and their order. A new edition of an institution's list is re-run at the next check. Where the re-run changes none of these four, the epoch continues, and the Reference records the new edition, with its date, as the edition it rests on. Before a new epoch's first observation, one record set is observed under both the old and the new Reference. The two results are published together as a bridging observation (<a href="#section-vii-4">§VII.4</a>). No trend is drawn across an epoch boundary.</p>
+<hr>
+<h2 id="section-vi">VI. ASSIGNMENT</h2>
+<p>A purpose may map to any candidate in the run table. A purpose that maps to a candidate is assigned under it and becomes a line item under it. Throughout <a href="#section-vi">§VI</a>, "hazard" stands for a hazard, a condition, or a deprivation (<a href="#section-i-1">§I.1</a>). A purpose becomes a line item under a candidate only where its own wording names that candidate's hazard as the problem the compute is directed at. A purpose names a candidate's hazard where its wording falls within the published definition of an item under that candidate. The items under a candidate are those the current edition of the Challenge List Reference carries under it.</p>
+<p>The table sets out further cases, each with what follows.</p>
+<div class="table-scroll-container">
+<div class="table-scroll-indicator left" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll-indicator right" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll">
+<table>
+<thead>
+<tr>
+<th>The case</th>
+<th>What follows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Where a purpose names the hazards of several candidates as problems the compute is directed at</td>
+<td>It becomes a line item under each. Each line item shows the same declared quantity (<a href="#section-iv">§IV</a>, Line items)</td>
+</tr>
+<tr>
+<td>A sector named as the destination of the compute</td>
+<td>Is read as naming that sector's hazard, however generally it is stated</td>
+</tr>
+<tr>
+<td>Where the purpose names an AI capability, method, benchmark, or course, and names a sector only as a domain of application</td>
+<td>No candidate is assigned</td>
+</tr>
+<tr>
+<td>A purpose that is assigned under no candidate, even with the words the vocabulary layer adds (<a href="#section-vi-1">§VI.1</a>)</td>
+<td>Is logged as matching no candidate. It is re-screened against the published definitions in a new Reference edition at the refresh check (<a href="#section-v-6">§V.6</a>)</td>
+</tr>
+<tr>
+<td>An empty purpose field</td>
+<td>Is recorded separately as stating no purpose</td>
+</tr>
+<tr>
+<td>A classification code or priority flag the instrument prints</td>
+<td>Is not purpose wording and is never used for assignment</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>The register compares printed words in three places: in assigning a purpose under a candidate, in the vocabulary layer (<a href="#section-vi-1">§VI.1</a>), and on the expert side (<a href="#section-vi-3">§VI.3</a>). On the expert side, the line items assigned under a challenge are matched against that challenge's named issues, which are issues that one expert institution names within the challenge. The run table holds every challenge as a candidate (<a href="#section-i-1">§I.1</a>), so the line items assigned under a challenge are those assigned under its candidate. The figure sets out the three places in order, with what the purpose passage is read against in each.</p>
+<pre><code>THE PURPOSE PASSAGE
+the purpose wording, as the instrument prints it
+        │
+        ▼
+┌─ 1  ASSIGNMENT UNDER A CANDIDATE (<a href="#section-vi">§VI</a>) ───────────────────────
+│ read against:  the published definition of an item under a
+│                candidate
+│ printed by:    an institution, for an item on its challenge
+│                list
+│ the test:      the wording names the candidate&#39;s hazard as
+│                the problem the compute is directed at. It
+│                names the hazard where it falls within the
+│                definition
+│ with:          the six conventions, which apply only to a
+│                purpose on one of their six subjects
+└───────────────────────────────────────────────────────────────
+        │ assigned ──▶ a LINE ITEM under that candidate
+        │ assigned under no candidate
+        ▼
+┌─ 2  THE VOCABULARY LAYER (<a href="#section-vi-1">§VI.1</a>) ─────────────────────────────
+│ applies to:    a purpose that, without the layer, is
+│                assigned under no candidate, in a language
+│                that has official vocabulary labels (<a href="#section-vi-2">§VI.2</a>)
+│ read against:  the labels the layer adds for a candidate
+│ printed by:    the vocabulary the register has adopted
+│                (for Epoch E2, GEMET)
+│ the test:      the passage prints one of those labels. The
+│                layer changes no rule that decides what a
+│                printed word is doing in the passage
+└───────────────────────────────────────────────────────────────
+        │ assigned ──▶ a LINE ITEM under that candidate
+        │ assigned under no candidate ──▶ logged as matching no candidate
+
+
+A LINE ITEM, under a challenge that has an expert side
+(for Epoch E2, Climate change)
+        │
+        ▼
+┌─ 3  THE EXPERT SIDE (<a href="#section-vi-3">§VI.3</a>) ──────────────────────────────────
+│ applies to:    a line item in a language that has official
+│                vocabulary labels (<a href="#section-vi-2">§VI.2</a>). A line item in
+│                another language is counted apart as not
+│                matchable
+│ read against:  a term of a named issue
+│ printed by:    one expert institution, in the latest edition
+│                of its publication
+│ the test:      the passage matches the term, and the term
+│                passes the meaning check. An
+│                abbreviation-shaped term carries a match
+│                only on a further condition
+│                (Abbreviation-shaped terms)
+└───────────────────────────────────────────────────────────────
+        │ yes ──▶ the line item is MATCHED against that named issue
+        │ no  ──▶ it stays a line item, matched against no named issue</code></pre>
+<p><strong>Conventions.</strong> Six conventions cover six subjects that recur. They apply only to a purpose on one of those subjects, and fix whether that purpose names a candidate's hazard as the problem the compute is directed at. They name candidates as the run table of the Epoch E2 Reference names them. All but Privacy apply only where the purpose's wording does not fall within any published definition.</p>
+<ul>
+<li><strong>Driver versus target.</strong> A purpose is not assigned under a candidate where it refers to that candidate's hazard only as the driver of the problem the compute is directed at. For example, a passage says that tropical forests "face significant threats from deforestation, habitat fragmentation, and climate change", and that "achieving species-level identification remains a major hurdle". The work is on identifying species, and climate change is named only as a driver, so the purpose is not assigned under Climate change.</li>
+<li><strong>Privacy.</strong> A purpose is assigned under Erosion of human rights and/or civic freedoms where it states protecting individuals' privacy, or preventing surveillance or rights harm, as the purpose of the work. It is not assigned under that candidate where privacy is a constraint on a method whose stated purpose is something else.</li>
+<li><strong>Classroom and training.</strong> A course or training programme is assigned under Education only where its purpose names an access or skills deficit as the problem. Describing a course's content, or its use of the compute, is not naming a deficit.</li>
+<li><strong>AI unreliability.</strong> A purpose is assigned under Adverse outcomes of AI technologies where it names an AI model's unreliability, unsafe or misleading output, or a safety or trust deficit as the problem. A purpose naming only efficiency, cost, or benchmark performance is not assigned under that candidate.</li>
+<li><strong>Attacks on AI systems.</strong> A purpose becomes a line item under Cyber insecurity and one under Adverse outcomes of AI technologies where it names an attack on or through AI systems (prompt injection, data poisoning, backdoors, model extraction) as the problem.</li>
+<li><strong>Deepfake detection.</strong> A purpose becomes a line item under Misinformation and disinformation and one under Adverse outcomes of AI technologies where it names deepfake or synthetic-media detection as what the compute is directed at.</li>
+</ul>
+<h3 id="section-vi-1">VI.1 The vocabulary layer</h3>
+<p>A purpose names a candidate's hazard where its wording falls within an institution's published definition of an item under that candidate (<a href="#section-vi">§VI</a>). The vocabulary layer adds words that count as naming a candidate's hazard, and changes nothing else. The words it adds are labels from the vocabulary the register has adopted for the layer. For Epoch E2, that vocabulary is GEMET (General Multilingual Environmental Thesaurus). The layer changes no rule that decides what a printed word is doing in a passage, such as whether it names the destination of the compute, a domain of application, the driver of the problem, or one of several hazards (<a href="#section-vi">§VI</a>). The layer's words count only for a purpose that, without them, is assigned under no candidate, so the layer changes no assignment already made.</p>
+<p>The table sets out the defined terms the vocabulary layer uses, with one example carried through. The example's definition is illustrative, but its concepts and labels are as GEMET prints them.</p>
+<div class="table-scroll-container">
+<div class="table-scroll-indicator left" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll-indicator right" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll">
+<table class="stack" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th role="columnheader">Defined term</th>
+<th role="columnheader">Where it belongs</th>
+<th role="columnheader">What it is</th>
+<th role="columnheader">Running example</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell" data-label="Defined term">Published definition</td>
+<td role="cell" data-label="Where it belongs">The institution's edition</td>
+<td role="cell" data-label="What it is">The definition an institution's edition prints for an item on its challenge list (<a href="#section-v-5">§V.5</a>)</td>
+<td role="cell" data-label="Running example">An item defined as "poverty lasting for a decade or more"</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Defined term">Anchor</td>
+<td role="cell" data-label="Where it belongs">The institution's edition</td>
+<td role="cell" data-label="What it is">A phrase in the published definition, as printed there. It is one of two kinds. The first names a hazard, as <a href="#section-vi">§VI</a> uses the word. The second names a harmful material or a pathogen, and it is an anchor only where that definition prints it as a member of a list (Lists in an anchor)</td>
+<td role="cell" data-label="Running example">"poverty", the phrase in that definition that names the hazard. It is an anchor of the first kind</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Defined term">Vocabulary</td>
+<td role="cell" data-label="Where it belongs">Outside the register, which has adopted it for the vocabulary layer</td>
+<td role="cell" data-label="What it is">A published set of concepts arranged from general to specific, such as a thesaurus</td>
+<td role="cell" data-label="Running example">GEMET</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Defined term">Vocabulary concept</td>
+<td role="cell" data-label="Where it belongs">The vocabulary</td>
+<td role="cell" data-label="What it is">An entry in the vocabulary. A broader concept stands directly above it, and a narrower concept directly below</td>
+<td role="cell" data-label="Running example">GEMET has an entry "poverty", which is a concept. The entry directly below it, "famine", is its narrower concept</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Defined term">Label</td>
+<td role="cell" data-label="Where it belongs">The vocabulary</td>
+<td role="cell" data-label="What it is">A word or phrase the vocabulary prints as a name for a concept. A concept's preferred label is the vocabulary's main name for it, and an alternative label is any other name the vocabulary prints for it</td>
+<td role="cell" data-label="Running example">GEMET prints "poverty" as the name of the concept "poverty", and "famine" as the name of the concept "famine". Each printed name is a label, so here each concept and its label are the same word</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Defined term">Added words</td>
+<td role="cell" data-label="Where it belongs">The vocabulary layer</td>
+<td role="cell" data-label="What it is">The labels of the concepts in the vocabulary layer</td>
+<td role="cell" data-label="Running example">The concepts "poverty" and "famine" are both in the vocabulary layer (Concepts), so their labels, "poverty" and "famine", are added words</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Five rules decide which labels the vocabulary layer adds: Anchor form, Lists in an anchor, Concepts, Equality, and Abbreviations. Each of the five rules is stated in full, with an example, in <a href="https://warmthengine.com/commitments/codebook/v1.1/" target="_blank" rel="noopener">The Compute Commitment Register: Codebook</a>, which Warmth Engine publishes with the register. Two of the five, <strong>Anchor form</strong> and <strong>Lists in an anchor</strong>, are stated only in the codebook. Anchor form states which words of an institution's published definition make an anchor. Lists in an anchor states when the whole phrase of a list is an anchor, and when a member of the list is one.</p>
+<p><strong>Concepts.</strong> A vocabulary concept is in the vocabulary layer, for a candidate, in one of two ways:</p>
+<ul>
+<li>as a direct match, where one of its labels equals an anchor of that candidate, each as a whole phrase (Equality); or</li>
+<li>one level below, where it is a narrower concept of a direct match.</li>
+</ul>
+<p>In the table's running example, the concept "poverty" is a direct match, because its label "poverty" equals the anchor "poverty". Its narrower concept "famine" is one level below.</p>
+<p>Either way, a concept ("the tested concept") is in the vocabulary layer only where it has the sense the institution's published definition uses. The vocabulary places the tested concept under a broader concept, and that placing shows the tested concept's sense. Where the broader concept shows a sense other than the definition's, the tested concept and its narrower concepts are left out of the vocabulary layer. For example, GEMET prints the tested concept "sanction" under the broader concept "administration", and the register reads that placing as showing the sense of a legal penalty. Where a definition uses "sanctions" for an economic measure between nations, that is another sense, so the tested concept "sanction" is left out.</p>
+<p><strong>Equality.</strong> One test decides whether a label equals an anchor and whether a passage prints a label. Two phrases are equal where they are made of the same words in the same order. Two phrases are also equal where one writes as a single word what the other writes as separate words ("heatwaves" and "heat waves"). A passage prints a label where a run of whole words in the passage equals the label. A label that equals an anchor, and a passage that prints a label, are each a match. A direct match (Concepts) is the concept whose label equals an anchor.</p>
+<p>Two words are the same word where they differ only in one or more of these ways:</p>
+<ul>
+<li>letter case ("Poverty" and "poverty");</li>
+<li>typographic variants: curly or straight apostrophes, letters with or without accents, and subscript or plain figures ("CO₂" and "CO2");</li>
+<li>singular for plural, or plural for singular, regular or irregular ("bacteria" and "bacterium");</li>
+<li>a possessive ending ("poverty's" and "poverty"); and</li>
+<li>a British or an American spelling ("labour" and "labor").</li>
+</ul>
+<p>No other difference is allowed. Where it is doubtful that two forms are the same word, they are not.</p>
+<p>Equality tests the form of words. A concept's sense is tested under Concepts, and on the expert side the sense of a word in a passage is tested under The meaning check (<a href="#section-vi-3">§VI.3</a>).</p>
+<p><strong>Abbreviations.</strong> In the vocabulary layer, an abbreviation never carries a match: not in a passage, not in an institution's published definition, and not as a vocabulary's alternative label. However, a chemical formula that the vocabulary layer reads as a word carries a match as a word does. For Epoch E2, such formulae are CO2 and NOx.</p>
+<p>Under the five rules, the words the vocabulary layer adds follow from two things: the current edition of the Challenge List Reference (<a href="#section-v-5">§V.5</a>–<a href="#section-v-6">§V.6</a>), and the official vocabulary labels, which are the labels published by a vocabulary the register has adopted (<a href="#section-vi-2">§VI.2</a>). The added words change only when one of the two changes.</p>
+<h3 id="section-vi-2">VI.2 Languages</h3>
+<p>In each of the three places where the register compares printed words (<a href="#section-vi">§VI</a>), a passage is compared in its original language. No translation is compared, not even the marked translation the register publishes beside a non-English purpose (<a href="#section-iii-1">§III.1</a>). The WEO Methodology Manual's CJK Language Conventions (§3.3.1) give a rule for citing the text of an official instrument. Under that rule, the Chinese, Japanese, or Korean text is the verbatim source, and the English text is the working translation. The rule that a passage is compared in its original language extends those conventions to every language and to the register's comparison of printed words.</p>
+<p>For Epoch E2, the register holds records in English and Japanese. A line item is in Japanese where its passage prints any Japanese script. For example, a title printed in Japanese that also prints "AI" is a line item in Japanese. The table shows what the rules that follow it give in each language: for a purpose in the first two rows, and for a line item in the third.</p>
+<div class="table-scroll-container">
+<div class="table-scroll-indicator left" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll-indicator right" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll">
+<table>
+<thead>
+<tr>
+<th>Where the register compares printed words</th>
+<th>In English</th>
+<th>In Japanese</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Assignment under a candidate (<a href="#section-vi">§VI</a>)</td>
+<td>A purpose is assigned on its English wording</td>
+<td>A purpose is assigned on its Japanese wording</td>
+</tr>
+<tr>
+<td>The vocabulary layer (<a href="#section-vi-1">§VI.1</a>)</td>
+<td>Words are added from GEMET's English labels</td>
+<td>No words are added</td>
+</tr>
+<tr>
+<td>The expert side (<a href="#section-vi-3">§VI.3</a>)</td>
+<td>A line item is matchable against a named issue</td>
+<td>A line item is counted apart as not matchable</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p><strong>Official vocabulary labels.</strong> An official vocabulary label is one published by a vocabulary the register has adopted. The register states its official labels for each language in which it holds a record. For Epoch E2, the official labels for English are the English preferred and alternative labels (<a href="#section-vi-1">§VI.1</a>) of GEMET, version 4.2.3, dated 6 December 2021. Japanese has no official labels, because GEMET publishes no Japanese label.</p>
+<p><strong>A language with no official labels.</strong> The vocabulary layer adds words only in a language that has official vocabulary labels. The expert side matches a line item only in a language that has official labels. A line item in a language that has none is not matched against any named issue. It is counted apart as not matchable, and each observation reports the count of such line items (<a href="#section-vi-3">§VI.3</a>, Reporting). A named issue's terms are the expert institution's own printed words for it. The register does not translate a term, so a term printed in one language is not matchable in another language in which it has no official vocabulary label. For example, the terms for Epoch E2 are printed in English, and Japanese has no official labels, so no term is matchable in Japanese.</p>
+<p><strong>Japanese line items.</strong> Assignment under a candidate does not depend on official vocabulary labels, so a purpose worded in Japanese is still assigned under a candidate and becomes a line item (<a href="#section-vi">§VI</a>). A published definition or a convention worded in English applies to a Japanese word only where that word, read in Japanese and not through a translation, names the same thing as the English words do. For example, 気候変動, "climate change", names the same thing as the words "climate change" in the published definition of an item under Climate change, so the definition applies to 気候変動.</p>
+<h3 id="section-vi-3">VI.3 The expert side</h3>
+<p>The Challenge List Reference records where institutions agree on the challenges, whereas the expert side records what one expert institution names as the issues within a challenge. The expert side then matches the line items assigned under that challenge against those issues. An expert institution is an institution that meets the six conditions set out under Expert institutions, one of which is that it assesses the state of that challenge. The six conditions are separate from the qualifying definition for an institution's challenge list (<a href="#section-v-2">§V.2</a>).</p>
+<p>The challenge table counts actors, records, and line items for each published challenge (<a href="#section-vii-1">§VII.1</a>). The expert side counts the line items matched against the named issues within a challenge, and the records that hold those line items. For Epoch E2, the expert side is a pilot, in which one challenge, Climate change, has an expert side (The pilot for Climate change in Epoch E2). Its named issues come from one expert institution's publication, the World Meteorological Organization's <em>State of the Global Climate</em>.</p>
+<p>The table sets out the defined terms the expert side uses, with one example carried through. The example's named issue and the terms of that issue are as the World Meteorological Organization's edition prints them.</p>
+<div class="table-scroll-container">
+<div class="table-scroll-indicator left" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll-indicator right" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll">
+<table class="stack" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th role="columnheader">Defined term</th>
+<th role="columnheader">What it is</th>
+<th role="columnheader">For Climate change, in Epoch E2</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell" data-label="Defined term">Expert institution</td>
+<td role="cell" data-label="What it is">An institution that meets the six conditions for a challenge</td>
+<td role="cell" data-label="For Climate change, in Epoch E2">The World Meteorological Organization</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Defined term">Publication</td>
+<td role="cell" data-label="What it is">The assessment that the expert institution issues at least every three years</td>
+<td role="cell" data-label="For Climate change, in Epoch E2"><em>State of the Global Climate</em></td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Defined term">Edition</td>
+<td role="cell" data-label="What it is">The publication's latest edition, under its own identifier. Named issues are read only from that edition</td>
+<td role="cell" data-label="For Climate change, in Epoch E2"><em>State of the Global Climate 2025</em>, WMO-No. 1391</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Defined term">Named issue</td>
+<td role="cell" data-label="What it is">An issue that the edition prints in one of the forms listed under Named issues</td>
+<td role="cell" data-label="For Climate change, in Epoch E2">"Global mean near-surface temperature", which the edition prints as a section heading</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Defined term">Term of a named issue</td>
+<td role="cell" data-label="What it is">The expert institution's own printed words for the named issue</td>
+<td role="cell" data-label="For Climate change, in Epoch E2">"global mean temperature", which the edition prints in a headline finding</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Defined term">Associated-risk term</td>
+<td role="cell" data-label="What it is">A term taken from a label that the edition prints, in a figure or table, for a risk or impact it links to a named issue</td>
+<td role="cell" data-label="For Climate change, in Epoch E2">"wildfires", one of five terms from a label in the figure of associated risks for "Global mean near-surface temperature"</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Defined term">A passage matches a term</td>
+<td role="cell" data-label="What it is">A run of whole words in the passage equals the term (Matching a term). This tests the form of the words only</td>
+<td role="cell" data-label="For Climate change, in Epoch E2">A passage that prints "global mean temperature" matches that term</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Defined term">Meaning check</td>
+<td role="cell" data-label="What it is">The test that a term must pass once a passage matches it, set out under The meaning check. A term that passes is said to count</td>
+<td role="cell" data-label="For Climate change, in Epoch E2">In a passage on "high combustion temperatures", the term "Temperature" does not count. "Temperature" is a term of two named issues that the edition prints as section headings, "Temperature" and "Global patterns of temperature and precipitation". The word in the passage names the temperature of combustion. It names neither of the two named issues in the sense the expert institution assesses it</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Defined term">A line item is matched against a named issue</td>
+<td role="cell" data-label="What it is">Its passage matches one of the named issue's terms (associated-risk terms among them) and that term passes the meaning check. An abbreviation-shaped term carries a match only on a further condition (Abbreviation-shaped terms)</td>
+<td role="cell" data-label="For Climate change, in Epoch E2">A line item under Climate change whose passage prints "global mean temperature", in the sense the expert institution assesses it, is matched against the named issue "Global mean near-surface temperature"</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Defined term">One match</td>
+<td role="cell" data-label="What it is">A match as it is counted (Overlaps). Matched phrases that overlap count together as one match. A single phrase that matches a term of more than one named issue also counts as one match</td>
+<td role="cell" data-label="For Climate change, in Epoch E2">"Displacement" is a term of two named issues. A passage that prints "Displacement" once still holds one match, not two</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Defined term">Parent issue</td>
+<td role="cell" data-label="What it is">A named issue's parent issue is the named issue under which its matches count. A named issue is its own parent issue except in three kinds of case (Named issues)</td>
+<td role="cell" data-label="For Climate change, in Epoch E2">The edition prints "Global mean near-surface temperature" as a section heading, within no other named issue's section, so it is its own parent issue</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Defined term">Distinct item</td>
+<td role="cell" data-label="What it is">One match that the rules under Overlaps credit to no single named issue. It arises only where matched phrases overlap, or where a single phrase matches a term of more than one named issue. It counts under no parent issue</td>
+<td role="cell" data-label="For Climate change, in Epoch E2">A passage prints "Displacement" once and holds one match. "Displacement" is an associated-risk term of two named issues, and the two have different parent issues, so the one match is credited to neither, which makes it a distinct item</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Defined term">Purpose form</td>
+<td role="cell" data-label="What it is">The form in which an actor publishes a line item's purpose: a summary, a title only, or a short phrase</td>
+<td role="cell" data-label="For Climate change, in Epoch E2">The check for Climate change held 34 line items whose purpose is published as a summary. These are its 34 summary line items</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Defined term">Challenge's check</td>
+<td role="cell" data-label="What it is">The run of the matching made before a challenge's expert side is published, on the line items assigned under that challenge at that time</td>
+<td role="cell" data-label="For Climate change, in Epoch E2">The check for Climate change, in which nine summary line items were matched under five parent issues</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p><strong>Expert institutions.</strong> An institution qualifies as an expert institution for a challenge when all six conditions hold, each read on its published pages:</p>
+<ul>
+<li>an institutional author: an intergovernmental organisation or its agency, a national government agency, a university research centre, or an independent non-profit research institute; for-profit consultancies, individual authors, media outlets, and advocacy groups do not qualify;</li>
+<li>a recurring publication: a dated assessment issued at least every three years, with an edition dated 2023 or later;</li>
+<li>assesses the state: it measures, monitors, or assesses the condition of the challenge, with stated data or methods;</li>
+<li>names issues in its own words: the latest edition prints specific issues in one of the forms listed under Named issues;</li>
+<li>global scope: worldwide, or most world regions; and</li>
+<li>independent citation: two authored documents, dated 2019 or later, on intergovernmental or national-government domains, from two citing institutions that are independent of the expert institution and of each other.</li>
+</ul>
+<p>The six conditions apply however an institution's publication is produced or maintained, including by automated and AI systems, but the first condition still requires an institutional author.</p>
+<p>Three rules apply to the sixth condition, independent citation:</p>
+<ul>
+<li><strong>Authored document.</strong> A listing, a repository, a homepage, or a hosted third-party copy is not an authored document.</li>
+<li><strong>Citation.</strong> A document counts as a citation only where it names the publication.</li>
+<li><strong>Independence.</strong> A citing institution's independence is decided by its governance.</li>
+</ul>
+<p>Each of the three is stated in full in <a href="https://warmthengine.com/commitments/codebook/v1.1/" target="_blank" rel="noopener">The Compute Commitment Register: Codebook</a>. For Climate change, the World Meteorological Organization qualifies as an expert institution, with <em>State of the Global Climate</em> as its publication, on the evidence read on 8 October 2026. The two citations are in the European Commission's <em>EU Climate Action Progress Report 2025</em> and in the Government of Canada's <em>Canada's Changing Climate Report</em> (2019).</p>
+<span id="section-vi-3-named-issues"></span>
+<p><strong>Named issues.</strong> The named issue is the unit that line items are matched against. An expert institution names an issue where it prints the issue in one of these forms:</p>
+<ul>
+<li>a priority;</li>
+<li>a ranking;</li>
+<li>a call to action;</li>
+<li>a headline finding;</li>
+<li>a section heading of an issue it assesses; or</li>
+<li>an item in the publication's own printed list of what it covers.</li>
+</ul>
+<p>Each named issue is recorded as printed, with the form it is printed in.</p>
+<p>Each named issue has one parent issue. A named issue is its own parent issue except in three kinds of case. In those cases, the edition prints the named issue within the section, or under the list heading, of another named issue, and that other named issue is its parent issue. The codebook states the three kinds. Parent issues are used in counting, as set out under The gate and under Reporting.</p>
+<p><strong>The edition.</strong> An issue is a named issue only where it is printed in the edition itself: the published edition under its own identifier (number, ISBN, DOI, date). Every part of the document that carries that identifier is part of the edition, but anything outside it is not, however accurate. For example, a headline finding printed only on the expert institution's web page is not a named issue.</p>
+<p>The edition is frozen once published, whereas a web page can change. A web page is neither the edition that was checked nor the publication that was cited. The test is verifiability and stability, not truth: a web page's statement is not held to be wrong, only to be outside the edition that was checked.</p>
+<p><strong>Terms.</strong> <span id="section-vi-3-terms">A named issue's terms are the expert institution's own printed words for it.</span> A name for the measure of an issue is not a term of the issue. For example, a headline finding of <em>State of the Global Climate 2025</em> prints "the atmospheric concentration of carbon dioxide", and the named issue is "Atmospheric carbon dioxide". The term is "carbon dioxide". The words "atmospheric concentration" name the measure, so they are not a term of the issue.</p>
+<p>Three rules decide the form of a term and when a passage matches it: Term form, Matching a term, and Abbreviation-shaped terms. Each of the three rules is stated in full, with an example, in the codebook. One of the three, <strong>Term form</strong>, is stated only in the codebook. It states which words of a printed phrase make a term.</p>
+<p><strong>Matching a term.</strong> A passage matches a term where a run of whole words in the passage equals the term. Equality (<a href="#section-vi-1">§VI.1</a>) states the test and the differences it allows, and the expert side uses the same test for a passage and a term.</p>
+<p>Apart from the differences that Equality allows, a different word does not match, whether it is a synonym or a related word.</p>
+<p><strong>Abbreviation-shaped terms.</strong> On the expert side, an abbreviation-shaped term, such as "CO2" or "ENSO", carries a match only where the same passage prints, in full, a phrase that names the challenge's hazard. The term may be part of that phrase. The assignment rules (<a href="#section-vi">§VI</a>) decide whether a phrase names that hazard. The vocabulary layer reads the chemical formula "CO2" as a word, which carries a match as a word does (<a href="#section-vi-1">§VI.1</a>, Abbreviations). The expert side reads it as an abbreviation-shaped term, which carries a match only where this rule's condition holds.</p>
+<p><strong>Associated risks.</strong> An associated risk is a risk or impact that an expert institution links to an issue it assesses, in a figure or table it prints. The label printed there names the risk or impact. The label's words become a term of the issue that the risk or impact is linked to, and that term is marked as an associated risk.</p>
+<p>Prose that links an issue to a risk or impact gives no term. Where a challenge's expert institution prints no figure or table that links an issue to a risk or impact, no term is marked as an associated risk. The challenge then has no associated-risk terms, and the register states that the challenge has none wherever it publishes the challenge's expert side.</p>
+<p>Where a line item is matched against a named issue only through associated-risk terms, its match against that issue is reported on the line item as work on a risk the expert institution associates with the issue. Where the line item is also matched against the issue through a term that is not marked as an associated risk, its match against the issue is reported as work on the issue itself. Either way, the line item is matched against that named issue, and it counts as matched under The gate and under Reporting.</p>
+<p><strong>Lists in a label.</strong> A label that prints a list of risks or examples gives one term for each listed item, and one for the head phrase it prints. Framing words, such as "Reinforced by" and "e.g.", are not terms. For example, the label "Reinforced by extreme events (e.g. flood, drought, heatwaves and wildfires)" gives five terms: "extreme events", "flood", "drought", "heatwaves", and "wildfires". The codebook states this rule as it stands here.</p>
+<p><strong>The meaning check.</strong> Once a passage matches a term, the term must pass the meaning check, and a term that passes is said to count. A term counts only where, in that passage, it names the expert institution's issue, in the sense in which the institution assesses that issue. The term does not count where the word is used in another sense, or where the passage names the issue only as a benefit, a driver, or context. An associated-risk term counts where the passage names the risk as the target of the work, and not where the risk is a benefit, a driver, or context. Each decision is recorded with the passage. The codebook states this rule in full, and adds what follows where a passage matches a term in more than one place.</p>
+<p>For example, these decisions were made in the check for Climate change, which is the run of the matching made before that challenge's expert side was published (The gate; The pilot for Climate change in Epoch E2):</p>
+<div class="table-scroll-container">
+<div class="table-scroll-indicator left" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll-indicator right" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll">
+<table>
+<thead>
+<tr>
+<th>The passage</th>
+<th>The term</th>
+<th>Does the term count?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Says the work will generate "forecasts of precipitation"</td>
+<td>"Precipitation"</td>
+<td>Yes. The passage names the issue in the sense the expert institution assesses it</td>
+</tr>
+<tr>
+<td>Says that "high combustion temperatures" lead to nitrogen oxide</td>
+<td>"Temperature", a term of two named issues that the edition prints as section headings: "Temperature" and "Global patterns of temperature and precipitation"</td>
+<td>No. The word there names the temperature of combustion. It names neither of those two named issues in the sense the expert institution assesses it</td>
+</tr>
+<tr>
+<td>Says the work will focus on understanding "the combustion behavior of hydrogen", and that hydrogen "eliminates carbon dioxide emissions"</td>
+<td>"carbon dioxide"</td>
+<td>No. The work is on hydrogen combustion. The issue is named only as a benefit of hydrogen</td>
+</tr>
+<tr>
+<td>Sets the task of "detecting wildfire smoke plumes from camera images", and says that "warmer temperatures and drier conditions" lead to more wildfires</td>
+<td>"Temperature"</td>
+<td>No. The work is on detecting wildfire smoke. The issue is named only as a driver of more wildfires</td>
+</tr>
+<tr>
+<td>Describes a system for "volcanic and wildfire hazard intelligence"</td>
+<td>"wildfires", an associated-risk term</td>
+<td>Yes. The passage names the risk as the target of the work</td>
+</tr>
+<tr>
+<td>Describes a framework for forecasting atmospheric rivers. It says that atmospheric rivers cause most "flooding events along the U.S. West Coast", and later that its forecasts support "flood mitigation"</td>
+<td>"Flooding", an associated-risk term that the edition prints as well as "flood". The two are separate terms, because a different word does not match (Matching a term)</td>
+<td>No, for "Flooding". The risk is named only as context, as what atmospheric rivers cause. The line item is still matched through the other term, "flood", which counts where the passage names flood mitigation as what its forecasts support</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p><strong>Counting.</strong> A line item is matched against a challenge's named issues only where it is assigned under that challenge. <span id="section-vi-3-counting">Each line item has a purpose form, which is the form in which the actor publishes that line item's purpose: a summary, a title only, or a short phrase.</span> The purpose form is used in two places: the pass criterion counts summary line items only (The gate), and each observation reports the count of all the challenge's line items in each purpose form (Reporting).</p>
+<p><strong>Overlaps.</strong> A matched phrase is the run of whole words in a passage that equals a term (Matching a term). Matched phrases overlap where a word of the passage is part of more than one of them. Overlapping phrases count together as one match. A single phrase that matches a term of more than one named issue also counts as one match. The codebook states the rules that credit that one match to a named issue. Where those rules credit it to no single named issue, it still counts as one match, and that match is a distinct item.</p>
+<span id="section-vi-3-gate"></span>
+<p><strong>The gate.</strong> Before a challenge's expert side is published, the line items assigned under that challenge at that time are matched against its named issues. That run of the matching is the challenge's check. A challenge's expert side is published only when three conditions hold:</p>
+<ul>
+<li>at least one expert institution qualifies for the challenge;</li>
+<li>the expert institution's terms and associated-risk terms, and the rules under Overlaps, are archived before the check is run; and</li>
+<li>the check meets the pass criterion, which is fixed before the check is run.</li>
+</ul>
+<p>The criterion is that at least 25% of the challenge's summary line items are matched against at least one named issue, with at least five different parent issues matched across those summary line items. Where an expert institution names fewer than five parent issues, the number of parent issues required is set for that challenge before its check is run, and that number takes the place of five in the challenge's pass criterion.</p>
+<p>Title-only and short-phrase line items are reported and never counted towards the criterion. A summary line item counts as matched even where its only match is a distinct item. Where a term of a named issue is matched, the match counts under that named issue's parent issue, whereas a distinct item counts under no parent issue.</p>
+<p>Until a challenge passes, it shows no expert side.</p>
+<span id="section-vi-3-issue-counts"></span>
+<p><strong>Reporting.</strong> For a challenge that has passed, each observation (<a href="#section-vii-4">§VII.4</a>) reports the count of records with at least one line item matched against a named issue, each record counted once. For each parent issue matched, each observation also reports the count of line items with a match counted under that parent issue, and the count of records that hold those line items. Each observation reports these further counts:</p>
+<ul>
+<li>line items whose only match is a distinct item;</li>
+<li>all the challenge's line items, in each purpose form; and</li>
+<li>line items counted apart as not matchable (<a href="#section-vi-2">§VI.2</a>).</li>
+</ul>
+<p>No share of any count in this rule is published.</p>
+<h4 id="the-pilot-for-climate-change-in-epoch-e2">The pilot for Climate change in Epoch E2</h4>
+<p>For Epoch E2, the expert side is a pilot, and Climate change is the one challenge that has an expert side. The line items assigned under Climate change were matched against that challenge's named issues in two runs. The first run was the check for Climate change. A challenge's check is the run of the matching made before the challenge's expert side is published, on the line items assigned under that challenge at that time (The gate). The first run held line items from the records then in force, and from award lists of two of the five programmes named in <a href="#section-vii-3">§VII.3</a>: the Department of Energy's ALCC and Australia's National Computational Merit Allocation Scheme. The award lists of both were entered as records with Epoch E2. The second run was the matching for Epoch E2, a later run on the register's Climate change line items, both those of the records in force through Epoch E1 and those of the records entered with Epoch E2. The register reports the result of the second run (Reporting).</p>
+<p><strong>How the check for Climate change was run.</strong> The terms and the rules under Overlaps were archived before the check was run.</p>
+<p>The check met the pass criterion, with 9 of its 34 summary line items matched (26.5%) and five different parent issues. Both figures are the lowest that meet the criterion: nine is the fewest of 34 that reach 25%, and five is the number of parent issues required.</p>
+<p>In the archived terms and rules, each item in a label's list gave a term of its own. After the check's matches had been seen, this item-by-item reading of a label's list was written down as a rule of its own, Lists in a label. Of the nine summary line items that the check matched, four were matched only through associated-risk terms from one label that this rule reads, "Reinforced by extreme events (e.g. flood, drought, heatwaves and wildfires)". One of the five parent issues was also matched only through those terms.</p>
+<p>Two stricter ways of counting were considered, and the check would not have met the criterion under either. The table sets out the result under each, beside the result of the check.</p>
+<div class="table-scroll-container">
+<div class="table-scroll-indicator left" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll-indicator right" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll">
+<table>
+<thead>
+<tr>
+<th>Way of counting</th>
+<th>Summary line items matched</th>
+<th>Share of the 34</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The check</td>
+<td>9 of 34</td>
+<td>26.5%</td>
+</tr>
+<tr>
+<td>The first stricter way, which left out the one match that rests on an abbreviation-shaped term</td>
+<td>8 of 34</td>
+<td>23.5%</td>
+</tr>
+<tr>
+<td>The second stricter way, which read the list in the "Reinforced by extreme events" label as one term</td>
+<td>5 of 34</td>
+<td>14.7%</td>
+</tr>
+<tr>
+<td>The two stricter ways together</td>
+<td>4 of 34</td>
+<td>11.8%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>The check was a calibration of a new method and was not an independent confirmation of the method. The decisions of its meaning check have not been tested by a second, independent reading. Of the 34 summary line items in the check, 26 came from one record.</p>
+<p><strong>How the matching for Epoch E2 was run.</strong> The terms and the rules were fixed before the matching for Epoch E2 began. The matching was run, with the meaning check, on every Climate change line item in the register that was in English (<a href="#section-vi-2">§VI.2</a>). It took in more Climate change line items than the check, because some of the records entered with Epoch E2 added line items that the check had not held. For the line items that had never been in the check, the matching was a test of the method, because the terms and the rules were in place before any such line item was matched.</p>
+<p>Eleven of the check's 34 summary line items were no longer Climate change line items when the matching for Epoch E2 was run. The eleven were counted in the check's figures, but they were not part of the matching for Epoch E2.</p>
+<p>The gate, the three conditions for publishing a challenge's expert side, was applied once, to the check for Climate change, and Climate change passed. The register does not apply the gate to the result of the matching for Epoch E2. It reports the result as it comes out, whether or not the result would meet the gate's pass criterion (Reporting).</p>
+<hr>
+<h2 id="section-vii">VII. MEASURE</h2>
+<p>The register publishes the challenge table (<a href="#section-vii-1">§VII.1</a>), record status (<a href="#section-vii-2">§VII.2</a>), and the actor table (<a href="#section-vii-3">§VII.3</a>). Every published table is a dated observation (<a href="#section-vii-4">§VII.4</a>) issued under a coverage acknowledgement (<a href="#section-vii-5">§VII.5</a>).</p>
+<h3 id="section-vii-1">VII.1 The challenge table</h3>
+<p>Three counts are computed for each published challenge, in this order:</p>
+<ul>
+<li><span id="section-vii-1-actors"></span>the number of <strong>actors</strong>: the distinct actors of record amongst the records naming the challenge, each counted once;</li>
+<li><span id="section-vii-1-records"></span>the number of <strong>records</strong> naming the challenge, with a record that names several challenges counted once under each; and</li>
+<li>the number of <strong>line items</strong>.</li>
+</ul>
+<p>No actor total across challenges is published, because an actor naming several challenges would be counted under each; the count of committing actors is published on its own.</p>
+<span id="section-vii-1-pairs"></span>
+<p>A record contributes one record–challenge pair for each published challenge it names. Through Epoch E1, only counts were published. From Epoch E2, the register is operational (<a href="#section-vii-3">§VII.3</a>), and each challenge's record count is also published as a share of all record–challenge pairs.</p>
+<span id="section-vii-1-concentration"></span>
+<p>Each observation also names the record supplying the most record–challenge pairs, with its count, and reports four further counts:</p>
+<ul>
+<li>records naming more than one candidate, whether or not each passes the threshold;</li>
+<li>records naming only candidates below the threshold;</li>
+<li>passages matching no candidate; and</li>
+<li>passages stating no purpose (<a href="#section-vi">§VI</a>).</li>
+</ul>
+<h3 id="section-vii-2">VII.2 Record status</h3>
+<p>The Committed and Allocated record counts stand beside the three counts in each published challenge's row of the challenge table, but no ratio of Allocated to Committed records is published. In allocation records, the commitment and the delivery are one act, so those records enter as Allocated. Where a record rests on an allocation call with awards pending (<a href="#section-iii-4">§III.4</a>), it enters as Committed, and is upgraded to Allocated when its awards are published. In other records, the delivery evidence is a separate document. A ratio across the register would therefore depend on the instrument classes of its records, and would measure the presence of delivery reporting rather than delivery itself.</p>
+<h3 id="section-vii-3">VII.3 Actor table and register status</h3>
+<span id="section-vii-3-insufficient-corpus"></span>
+<p>The record and line-item counts of <a href="#section-vii-1">§VII.1</a> are computed per actor of record once the actor holds five or more records. Below five records only the actor's record count is published, with the status <code>insufficient_corpus</code>.</p>
+<p>An actor holds one entry however its instruments name it. The entry carries a canonical name and every printed variant; each record carries the name its own instrument prints.</p>
+<p>The register carries one of two statuses. Through Epoch E1, it was <code>pre_operational</code>. From Epoch E2, it is <code>operational</code>. The status changed once two conditions were met: the first refresh check (<a href="#section-v-6">§V.6</a>) had run, and the allocation records of five programmes had been assessed. The programmes are the full EuroHPC JU awarded-projects list, the Department of Energy's ALCC awards, and the allocation reports of three national computing centres: France's Grand équipement national de calcul intensif, Australia's National Computational Infrastructure, and Italy's CINECA consortium. For Australia, the reports assessed were the award lists that the National Computational Infrastructure publishes for the National Computational Merit Allocation Scheme. The register's status does not affect actor tables.</p>
+<h3 id="section-vii-4">VII.4 Observations</h3>
+<p><span id="section-vii-4-dated-observation">Every published table is a dated observation, comparable only within its epoch.</span> Each observation carries three stamps: the version of the register's rules it was computed under (recorded as <code>standard_version</code>), the Challenge List Reference edition, which is epoch-stamped and gives the observation its epoch (<a href="#section-v-5">§V.5</a>), and the challenge order (<a href="#section-v-4">§V.4</a>). A later change to the challenge order does not re-order an earlier observation. Record counts are not comparable across a change of counting unit or of measure. For example, the rule that one round of an allocation programme is one record (<a href="#section-iv">§IV</a>), which Version 1.1 introduces, is a change of counting unit. Before the first observation under a new counting unit or measure, one record set is observed under the old counting unit or measure and under the new one. The two results are published together as a bridging observation. A new epoch is bridged in the same way (<a href="#section-v-6">§V.6</a>). The observation log, with each observation's stamps, is published separately from this paper (<a href="#section-viii">§VIII</a>).</p>
+<h3 id="section-vii-5">VII.5 Coverage acknowledgement</h3>
+<p>The register's figures are published under the following coverage acknowledgement. "The figures describe compute commitments Warmth Engine has located and verified against the register's evidence standard, not the population of commitments that exist. Counts are floors. Coverage expands as instruments are found. A record's presence carries no information about its scale beyond its band; declared quantities are shown as published and are never compared or summed. The challenge list is a dated observation of the lists of the institutions that pass the qualifying definition and changes only at an epoch boundary."</p>
+<hr>
+<h2 id="section-viii">VIII. PUBLICATION OF OBSERVATIONS</h2>
+<p>The state of the register is its records and line items, the challenge table, the actor table, its status, the observation log, and the epoch record. That state is published by Warmth Engine as dated observations, separately from this paper. Every published figure carries the stamps of <a href="#section-vii-4">§VII.4</a>. Every change of counting unit or measure, and every new epoch, is bridged as <a href="#section-vii-4">§VII.4</a> states. The pilot from which the method was drawn is recorded in Version 1.0 of this paper (DOI 10.5281/zenodo.22785951). It is a separate pilot from that of the expert side (<a href="#section-vi-3">§VI.3</a>).</p>
+<span id="section-viii-licence"></span>
+<p><strong>Licence.</strong> The register's data — its records, line items, figures, and observations, and the downloadable data file — is published under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). This paper is published under the same licence. The words of instruments quoted in the register stay under their owners' terms. Citation and quotation are permitted in every case.</p>
+<hr>
+<h2 id="section-ix">IX. RELATED WORK</h2>
+<p>A prior-art search was run across research models in three passes, followed by an examination of the closest comparators, those named in the table below. It located no instrument that records verified, actor-level commitments of AI compute against a challenge taxonomy, and no method that derives a challenge taxonomy by a threshold over the lists of qualifying institutions. Each comparator is described from its own pages. The instruments located fall into six families, each lacking an element the register has.</p>
+<div class="table-scroll-container">
+<div class="table-scroll-indicator left" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll-indicator right" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll">
+<table>
+<thead>
+<tr>
+<th>Family</th>
+<th>Instruments examined</th>
+<th>Covers</th>
+<th>Lacks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Opportunity directories</td>
+<td>ImpactOpen</td>
+<td>Open AI-for-good opportunities for applicants</td>
+<td>Commitments as the unit of record</td>
+</tr>
+<tr>
+<td>Programme self-reporting</td>
+<td>INCITE; ALCC; EuroHPC JU awarded projects; NAIRR pilot allocations; AI Research Resource calls; ABCI development acceleration; Google.org Impact Challenge: AI for Government Innovation; COVID-19 High Performance Computing Consortium; Genesis Mission Consortium industry partner commitments</td>
+<td>One programme's own calls, awards, recipients, members, or industry partners</td>
+<td>Record across programmes and actors alike</td>
+</tr>
+<tr>
+<td>Finance-to-challenge trackers</td>
+<td>AidData; Global Landscape of Climate Finance</td>
+<td>Money by structured purpose</td>
+<td>Compute</td>
+</tr>
+<tr>
+<td>Compute-supply measurement</td>
+<td>Epoch AI; TOP500; OECD compute work; East Data West Compute opinions; hub-node green computing index</td>
+<td>Compute by system, model, or region</td>
+<td>Purpose as a challenge</td>
+</tr>
+<tr>
+<td>Commitment trackers</td>
+<td>AI Canada Pulse; the AI for Good Impact Initiative's pledging campaign; Wang et al.</td>
+<td>Commitments, pledges, or promises against progress or disclosure evidence</td>
+<td>Compute as the unit of record; a challenge taxonomy</td>
+</tr>
+<tr>
+<td>Aggregated taxonomies</td>
+<td>Rakowski et al.; Rees and Wilhelm; Avin et al.; Oppenlaender and Hämäläinen; Borissov and Hristozov; Retief et al.; Klein; Lloyd's Register Foundation; Naughtin et al.</td>
+<td>Challenge sets from literature, expert judgement, or cross-source comparison</td>
+<td>Threshold over the lists of qualifying institutions</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p><strong>Opportunity directories.</strong> ImpactOpen, built and maintained by TechChange, indexes open AI-for-good funding, accelerators, fellowships, credits, and challenges for applicants, sorted by closing date, with focus areas and hand-verified deadlines. Each entry links to the official source. Its unit of record is an opportunity open to applicants, not a commitment. By subject, it is the nearest instrument that covers more than one programme.</p>
+<p><strong>Programme self-reporting.</strong> Each programme publishes only its own calls or awards. A philanthropic challenge that lists its recipients and the cloud credits offered to them is of the same form. Two further instruments each name the bodies that give to one programme. The COVID-19 High Performance Computing Consortium lists 42 members that volunteer free compute time and resources "in support of COVID-19 research". It has accepted no requests for allocations since 1 May 2022. The Genesis Mission Consortium has "commitments" for science tools and compute credits from eleven industry partners, announced in a White House fact sheet of 8 October 2026. The fact sheet gives a money amount for each partner and no quantity of computing capacity.</p>
+<p><strong>Finance-to-challenge trackers.</strong> AidData's <em>Financing the 2030 Agenda for Sustainable Development, Version 1.0</em> and the Climate Policy Initiative's <em>Global Landscape of Climate Finance</em> track money by structured purpose. Neither records compute.</p>
+<p><strong>Compute-supply measurement.</strong> Two Chinese-language comparators fall in this family: one is a policy instrument, and the other is a research institute's report. The National Development and Reform Commission's implementation opinions on the East Data West Compute project set a compute target and a green-electricity target for the national hub nodes. The Tsinghua University Global Industry Research Institute, with the Horinger Green Computing Power Development Research Center, issued a research report on the green computing power index of the hub nodes. The report assesses regions by index score. In both, compute is recorded and no purpose is stated as a challenge.</p>
+<p><strong>Commitment trackers.</strong> AI Canada Pulse tracks seventy commitments in one national strategy with an evidence model separating official promises from independent progress evidence. Its own description states that strategy promises are commitments, not proof of delivery. It is the nearest instrument by method: it uses the same two-slot logic as the register's record status (<a href="#section-ii">§II</a>). However, it covers one country, and its unit of record is a promise in that strategy. The International Telecommunication Union's AI for Good Impact Initiative is a network of supporters funding the Union's AI for Good activities, with a pledging campaign run jointly with its Partner2Connect coalition. Its unit is a pledge, and no pledge is recorded as computing capacity against a challenge list. Wang, Huang, Klyman, and Bommasani (2025) score sixteen companies' publicly disclosed behaviour against the eight voluntary commitments those companies made to the White House in 2023, by rubric. It is the nearest study by verification method, but its unit is a company's commitment, not compute, and it has no challenge taxonomy.</p>
+<p><strong>Aggregated taxonomies.</strong> None of the comparators in this family applies a threshold to the lists of institutions passing a qualifying definition.</p>
+<ul>
+<li>Rakowski et al. (2025) group crises into clusters, from a systematic review of 59 publications.</li>
+<li>Rees and Wilhelm (2025) merge the Sustainable Development Goals and two other frameworks into a taxonomy of planetary health knowledge in seven domains.</li>
+<li>Avin et al. (2018) classify global catastrophic risks.</li>
+<li>Oppenlaender and Hämäläinen (2023) extract research challenges from the papers of one conference with model assistance.</li>
+<li>Borissov and Hristozov (2026) classify 32 risks as present or absent across four sources and report the nine present in all four. The four are national expert scientific studies, World Economic Forum global risk assessments, Bulgaria's strategic development documents, and national media coverage. The study's scope is one country, and only one of its four sources, the World Economic Forum's, is an institutional list.</li>
+<li>Retief et al. (2016) set 16 megatrends against six sources: four reports by consultancy firms and two by research organisations. The study defines consensus as agreement across the sources, whereby "at least five of the six sources must identify the megatrend". It is the nearest instance of a threshold applied across sources. However, it states no criteria for choosing its sources.</li>
+<li>Klein's annual META Trends report analyses more than seventy global trend forecasts and gives the nine social shifts most reported across them.</li>
+<li>Lloyd's Register Foundation compares three risk reports. It lists risks as shared across them or as unique to one, with no stated rule for the comparison.</li>
+<li>Naughtin et al. (2024) review 267 megatrends publications from 1982 to 2022. Over 70% provide no method details, and those that provide them use desktop research, trend identification, consultation, or surveys. The review proposes a six-step framework with expert validation.</li>
+</ul>
+<p>As of 15 December 2026, no instrument of the register's form was located.</p>
+<p>Two further searches were run for the expert side (<a href="#section-vi-3">§VI.3</a>), on 4 October and 15 December 2026. Neither search located an instrument or a method that sets allocations or commitments of computing capacity against the issues that an expert institution names within a challenge. Of the nearest instruments, Pandemic PACT maps research funding to a list of priorities, as does a 2026 report by CCLG: The Children &amp; Young People's Cancer Association. A third is a 2013 report summary from Japan's Ministry of Education, Culture, Sports, Science and Technology. It sets the computing performance that applications need against what it calls "social and scientific problems to be solved".</p>
+<hr>
+<h2 id="section-x">X. LIMITS</h2>
+<p>The method carries the following limits.</p>
+<ol type="1">
+<li><strong>Disclosure base.</strong> The disclosure base is concentrated in public allocation programmes, which publish their awards in instrument classes that pass the class gate (<a href="#section-iii-4">§III.4</a>).</li>
+<li><strong>Regional concentration.</strong> For Epoch E2, four European-authored institutions and the United Nations meet the qualifying definition (<a href="#section-v-2">§V.2</a>); no Asian, African, or Latin American list does. Two of the five institutions survey perceived risk. The definition is published so that this concentration can be tested at each refresh.</li>
+<li><strong>Privacy and data protection.</strong> A privacy-research purpose is not always assigned under a candidate. Whether it is depends on the institutions' lists in force and on the Privacy convention (<a href="#section-vi">§VI</a>). A purpose is not assigned under the convention's candidate where privacy is a constraint on a method whose stated purpose is something else.</li>
+<li><strong>Programme purpose.</strong> Under the assignment rule, a purpose that names an AI capability, method, benchmark, or course, and names a sector only as a domain of application, is logged as matching no candidate. Part of the count of passages matching no candidate therefore reflects the rule's strictness.</li>
+<li><strong>Asymmetry of publication.</strong> One record may represent a programme with no published award list, and another a programme that publishes hundreds of awards and names several challenges. Counts are floors of disclosure, not of activity.</li>
+<li><strong>Non-quantification.</strong> A record's presence carries no scale information beyond its band. Declared quantities are shown as published and are never compared or summed (<a href="#section-vii-5">§VII.5</a>).</li>
+<li><strong>Maintenance.</strong> Open-ended intake, the epoch discipline of <a href="#section-v-6">§V.6</a>, and evidence archiving are recurring work Warmth Engine undertakes for the register.</li>
+<li><strong>Band D.</strong> The class gate excludes press releases, blogs, and keynotes (<a href="#section-iii-4">§III.4</a>), so a corporate or philanthropic commitment made only in such a document cannot enter.</li>
+<li><strong>Discovery circularity.</strong> Research models help to locate the challenge lists and the instruments, and what they do not find can be absent from the Reference or the register. The coverage of both therefore reflects the models' reach.</li>
+<li><strong>Purpose text.</strong> Assignment depends on the purpose text each actor publishes. An actor that prints titles only will have its purposes assigned under fewer challenges than one that also prints summaries. An actor that states its purpose as national capability, industry development, or access to compute will have it assigned under fewer challenges than one that names the problem the compute is directed at. The counts of passages matching no candidate and of passages stating no purpose (<a href="#section-vii-1">§VII.1</a>) show the effect.</li>
+<li><strong>Publishing rhythm.</strong> Counts of records reflect how often an actor publishes a decision, not how much it commits. An actor that decides several times a year contributes more records than one that decides once, and a continuous programme contributes one record however many awards it holds. Actors are counted once whatever their rhythm.</li>
+<li><strong>Trend items.</strong> A trend on an institution's list is read as the challenge it describes (<a href="#section-v-4">§V.4</a>). Whether a challenge reaches the threshold can depend on that reading. The Reference names each published challenge that reaches the threshold only with an item read in this way.</li>
+<li><strong>Printed words.</strong> The register compares the words a passage prints (<a href="#section-vi">§VI</a>), and Equality allows only the differences it lists (<a href="#section-vi-1">§VI.1</a>). A different word does not match, whether it is a synonym or a related word, and in the vocabulary layer an abbreviation never carries a match. A purpose can name a candidate's hazard in words other than those that count as naming it, or only by an abbreviation. Such a purpose is therefore logged as matching no candidate (<a href="#section-vii-1">§VII.1</a>), unless other words in it count as naming a candidate's hazard. A line item that names an expert institution's issue in other words is not matched against that named issue (<a href="#section-vi-3">§VI.3</a>).</li>
+</ol>
+<hr>
+<h2 id="section-xi">XI. PROVENANCE</h2>
+<p>Warmth Engine maintains the register as a dated log, and every published figure is a dated observation reproduced from that log (<a href="#section-viii">§VIII</a>).</p>
+<p>Warmth Engine holds the Challenge List Reference (every edition), the observation log, the search records, and the verification records. It publishes the Reference and the observation log (<a href="#section-v-5">§V.5</a>, <a href="#section-vii-4">§VII.4</a>).</p>
+<hr>
+<h2 id="references">REFERENCES</h2>
+<p>AI Canada Pulse. <em>Canada AI Strategy Promise Tracker</em>. <a href="https://www.aicanadapulse.ca/strategy" target="_blank" rel="noopener noreferrer">https://www.aicanadapulse.ca/strategy</a></p>
+<p>AidData. <em>Financing the 2030 Agenda for Sustainable Development, Version 1.0</em>. <a href="https://www.aiddata.org/data/financing-the-2030-agenda-for-sustainable-development-version-1-0" target="_blank" rel="noopener noreferrer">https://www.aiddata.org/data/financing-the-2030-agenda-for-sustainable-development-version-1-0</a></p>
+<p>Avin, S., Wintle, B. C., Weitzdörfer, J., Ó hÉigeartaigh, S. S., Sutherland, W. J. and Rees, M. J. (2018). Classifying global catastrophic risks. <em>Futures</em>. <a href="https://doi.org/10.1016/j.futures.2018.02.001" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.futures.2018.02.001</a></p>
+<p>Bish, A., Gibson, F., Brownsdon, A., Chisholm, J., Harris, J., Hollis, R., Phillips, B. and Aldiss, S. (2026). <em>Mapping funding of UK childhood cancer research against the James Lind Alliance Children's Cancer Priority Setting Partnership Priorities</em>. CCLG: The Children &amp; Young People's Cancer Association. <a href="https://cclg.org.uk/sites/default/files/2026-03/jla-childrens-cancer-psp-mapping-project-report-website.pdf" target="_blank" rel="noopener noreferrer">https://cclg.org.uk/sites/default/files/2026-03/jla-childrens-cancer-psp-mapping-project-report-website.pdf</a></p>
+<p>Borissov, B. and Hristozov, Y. (2026). Comparative analysis of risks identified in scientific research, strategic documents, and media publications in Bulgaria. <em>Journal of Risk and Financial Management</em>, 19(3), 179. <a href="https://doi.org/10.3390/jrfm19030179" target="_blank" rel="noopener noreferrer">https://doi.org/10.3390/jrfm19030179</a></p>
+<p>Bunde, T. and Eisentraut, S. (eds.) (2026). <em>Munich Security Report 2026: Under Destruction</em>. Munich Security Conference. <a href="https://doi.org/10.47342/JWIE5806" target="_blank" rel="noopener noreferrer">https://doi.org/10.47342/JWIE5806</a></p>
+<p>Bush, E., Gillett, N., Watson, E., Fyfe, J., Vogel, F. and Swart, N. (2019). Understanding Observed Global Climate Change. Chapter 2 in <em>Canada's Changing Climate Report</em>. Government of Canada. <a href="https://natural-resources.canada.ca/sites/www.nrcan.gc.ca/files/energy/Climate-change/pdf/CCCR-Chapter2-UnderstandingObservedGlobalClimateChange.pdf" target="_blank" rel="noopener noreferrer">https://natural-resources.canada.ca/sites/www.nrcan.gc.ca/files/energy/Climate-change/pdf/CCCR-Chapter2-UnderstandingObservedGlobalClimateChange.pdf</a></p>
+<p>Climate Policy Initiative. <em>Global Landscape of Climate Finance</em>. <a href="https://www.climatepolicyinitiative.org/resources/data-visualizations/global-landscape-of-climate-finance-data-dashboard/" target="_blank" rel="noopener noreferrer">https://www.climatepolicyinitiative.org/resources/data-visualizations/global-landscape-of-climate-finance-data-dashboard/</a></p>
+<p>COVID-19 High Performance Computing Consortium. <em>The COVID-19 High Performance Computing Consortium</em>. <a href="https://covid19-hpc-consortium.org/" target="_blank" rel="noopener noreferrer">https://covid19-hpc-consortium.org/</a></p>
+<p>Department for Business, Innovation, Science and Trade; Department for Science, Innovation and Technology; and UK Research and Innovation. <em>AI Research Resource</em>. <a href="https://www.gov.uk/government/publications/ai-research-resource" target="_blank" rel="noopener noreferrer">https://www.gov.uk/government/publications/ai-research-resource</a></p>
+<p>Eionet (2021). <em>GEMET: General Multilingual Environmental Thesaurus</em>, version 4.2.3. <a href="https://www.eionet.europa.eu/gemet/en/themes/" target="_blank" rel="noopener noreferrer">https://www.eionet.europa.eu/gemet/en/themes/</a></p>
+<p>Epoch AI. <em>Data on AI Models</em>. <a href="https://epoch.ai/data/ai-models" target="_blank" rel="noopener noreferrer">https://epoch.ai/data/ai-models</a></p>
+<p>European Commission (2025). <em>EU Climate Action Progress Report 2025</em>, COM(2025) 668 final. <a href="https://ec.europa.eu/transparency/documents-register/api/files/COM(2025)668_0/090166e5249e7a6f" target="_blank" rel="noopener noreferrer">https://ec.europa.eu/transparency/documents-register/api/files/COM(2025)668_0/090166e5249e7a6f</a></p>
+<p>European Commission Joint Research Centre. <em>Megatrends Hub</em>. <a href="https://knowledge-for-policy.ec.europa.eu/foresight/tool/megatrends-hub_en" target="_blank" rel="noopener noreferrer">https://knowledge-for-policy.ec.europa.eu/foresight/tool/megatrends-hub_en</a></p>
+<p>European High Performance Computing Joint Undertaking. <em>Awarded Projects</em>. <a href="https://www.eurohpc-ju.europa.eu/supercomputers/awarded-projects_en" target="_blank" rel="noopener noreferrer">https://www.eurohpc-ju.europa.eu/supercomputers/awarded-projects_en</a></p>
+<p>Global Challenges Foundation (2026). <em>Global Catastrophic Risks 2026</em>. <a href="https://globalchallenges.org/gcr-2026/" target="_blank" rel="noopener noreferrer">https://globalchallenges.org/gcr-2026/</a></p>
+<p>Google.org. <em>Impact Challenge: AI for Government Innovation</em>. <a href="https://www.google.org/impact-challenges/ai-government-innovation/" target="_blank" rel="noopener noreferrer">https://www.google.org/impact-challenges/ai-government-innovation/</a></p>
+<p>Hey, N. (2025). What three major risk reports tell us about the world's risk landscape. Lloyd's Register Foundation. <a href="https://www.lrfoundation.org.uk/news/what-three-major-risk-reports-tell-us-about-the-worlds-risk-landscape" target="_blank" rel="noopener noreferrer">https://www.lrfoundation.org.uk/news/what-three-major-risk-reports-tell-us-about-the-worlds-risk-landscape</a></p>
+<p>ImpactOpen (TechChange). <em>The AI-for-good opportunity index</em>. <a href="https://www.impactopen.org" target="_blank" rel="noopener noreferrer">https://www.impactopen.org</a></p>
+<p>International Telecommunication Union. <em>AI for Good Impact Initiative</em>. <a href="https://aiforgood.itu.int/impact-initiative/" target="_blank" rel="noopener noreferrer">https://aiforgood.itu.int/impact-initiative/</a></p>
+<p>Klein, M. (2026). <em>The META Trending Trends: 02026</em>. ZINE. <a href="https://zine.kleinkleinklein.com/p/meta-trends-2026" target="_blank" rel="noopener noreferrer">https://zine.kleinkleinklein.com/p/meta-trends-2026</a></p>
+<p>Lehdonvirta, V. et al. (2025). Measuring domestic public cloud compute availability for artificial intelligence. OECD Artificial Intelligence Papers, No. 49. <a href="https://www.oecd.org/en/publications/measuring-domestic-public-cloud-compute-availability-for-artificial-intelligence_8602a322-en.html" target="_blank" rel="noopener noreferrer">https://www.oecd.org/en/publications/measuring-domestic-public-cloud-compute-availability-for-artificial-intelligence_8602a322-en.html</a></p>
+<p>Ministry of Education, Culture, Sports, Science and Technology, Japan (2013). HPCI 計画推進委員会 今後の HPCI 計画推進のあり方に関する検討ワーキンググループ システム検討サブワーキンググループ報告書 要旨 (Summary of the Report of the System Study Sub-Working Group of the Working Group on the Future Approach to Promoting the HPCI Plan, HPCI Plan Promotion Committee). <a href="https://www.mext.go.jp/b_menu/shingi/chousa/shinkou/053/shiryo/__icsFiles/afieldfile/2019/06/03/1417471_5.pdf" target="_blank" rel="noopener noreferrer">https://www.mext.go.jp/b_menu/shingi/chousa/shinkou/053/shiryo/__icsFiles/afieldfile/2019/06/03/1417471_5.pdf</a></p>
+<p>National Artificial Intelligence Research Resource Pilot. <em>Resource Allocations</em>. <a href="https://nairrpilot.org/awarded-projects" target="_blank" rel="noopener noreferrer">https://nairrpilot.org/awarded-projects</a></p>
+<p>National Development and Reform Commission and other departments, People's Republic of China (2023). 关于深入实施"东数西算"工程加快构建全国一体化算力网的实施意见 (Implementation Opinions on Deepening the "East Data West Compute" Project and Accelerating Construction of a National Integrated Computing Power Network). <a href="https://www.gov.cn/zhengce/zhengceku/202401/content_6924596.htm" target="_blank" rel="noopener noreferrer">https://www.gov.cn/zhengce/zhengceku/202401/content_6924596.htm</a></p>
+<p>National Institute of Advanced Industrial Science and Technology and AIST Solutions, Japan. ABCI 3.0 開発加速利用 (Development Acceleration Use). <a href="https://abci.ai/ja/acceleration_program/" target="_blank" rel="noopener noreferrer">https://abci.ai/ja/acceleration_program/</a></p>
+<p>Naughtin, C. K., Schleiger, E., Bratanova, A., Terhorst, A. and Hajkowicz, S. (2024). Forty years in the making: a systematic review of the megatrends literature. <em>Futures</em>, 157, 103329. <a href="https://doi.org/10.1016/j.futures.2024.103329" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.futures.2024.103329</a></p>
+<p>Oppenlaender, J. and Hämäläinen, J. (2023). Mapping the challenges of HCI: an application and evaluation of ChatGPT for mining insights at scale. arXiv:2306.05036. <a href="https://arxiv.org/abs/2306.05036" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2306.05036</a></p>
+<p>Pandemic PACT. <em>Outbreaks</em>. <a href="https://www.pandemicpact.org/outbreaks" target="_blank" rel="noopener noreferrer">https://www.pandemicpact.org/outbreaks</a></p>
+<p>Rakowski, J. J. et al. (2025). Characterizing the global polycrisis: a systematic review of recent literature. <em>Annual Review of Environment and Resources</em>. <a href="https://www.annualreviews.org/content/journals/10.1146/annurev-environ-111523-102238" target="_blank" rel="noopener noreferrer">https://www.annualreviews.org/content/journals/10.1146/annurev-environ-111523-102238</a></p>
+<p>Rees, F. and Wilhelm, O. (2025). What you need to know about the world. Toward a taxonomy of planetary health knowledge. <em>Frontiers in Public Health</em>, 13. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12098363/" target="_blank" rel="noopener noreferrer">https://pmc.ncbi.nlm.nih.gov/articles/PMC12098363/</a></p>
+<p>Retief, F., Bond, A., Pope, J., Morrison-Saunders, A. and King, N. (2016). Global megatrends and their implications for environmental assessment practice. <em>Environmental Impact Assessment Review</em>, 61, 52–60. <a href="https://doi.org/10.1016/j.eiar.2016.07.002" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.eiar.2016.07.002</a></p>
+<p>TOP500. <em>The List</em>. <a href="https://www.top500.org/" target="_blank" rel="noopener noreferrer">https://www.top500.org/</a></p>
+<p>Tsinghua University Global Industry Research Institute and Horinger Green Computing Power Development Research Center (2024). 国家"东数西算"枢纽节点绿色算力指数研究报告 (Research Report on the Green Computing Power Index of National "East Data West Compute" Hub Nodes). <a href="https://www.igi.tsinghua.edu.cn/__local/7/04/E0/C396CD8BE0BC411C12959A0A8F7_9964D5FC_DB7F1.pdf" target="_blank" rel="noopener noreferrer">https://www.igi.tsinghua.edu.cn/__local/7/04/E0/C396CD8BE0BC411C12959A0A8F7_9964D5FC_DB7F1.pdf</a></p>
+<p>United Nations. <em>The 17 Sustainable Development Goals</em>. <a href="https://sdgs.un.org/goals" target="_blank" rel="noopener noreferrer">https://sdgs.un.org/goals</a></p>
+<p>United States Department of Energy, Office of Science. <em>INCITE Program</em>. <a href="https://doeleadershipcomputing.org" target="_blank" rel="noopener noreferrer">https://doeleadershipcomputing.org</a></p>
+<p>United States Department of Energy, Office of Science. <em>ASCR Leadership Computing Challenge</em>. <a href="https://science.osti.gov/ascr/Facilities/Accessing-ASCR-Facilities/ALCC" target="_blank" rel="noopener noreferrer">https://science.osti.gov/ascr/Facilities/Accessing-ASCR-Facilities/ALCC</a></p>
+<p>Wang, J., Huang, K., Klyman, K. and Bommasani, R. (2025). Do AI companies make good on voluntary commitments to the White House? arXiv:2508.08345. <a href="https://arxiv.org/abs/2508.08345" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2508.08345</a></p>
+<p>Werner, F. and Wong, A. (2024). Wanted: AI-based pledges to connect the world. International Telecommunication Union. <a href="https://www.itu.int/hub/2024/03/wanted-ai-based-pledges-to-connect-the-world/" target="_blank" rel="noopener noreferrer">https://www.itu.int/hub/2024/03/wanted-ai-based-pledges-to-connect-the-world/</a></p>
+<p>The White House (2026). <em>Fact Sheet: Trump Administration Announces the Most Ambitious Set of Science Initiatives This Century</em>. <a href="https://www.whitehouse.gov/fact-sheets/2026/10/fact-sheet-trump-administration-announces-the-most-ambitious-set-of-science-initiatives-this-century/" target="_blank" rel="noopener noreferrer">https://www.whitehouse.gov/fact-sheets/2026/10/fact-sheet-trump-administration-announces-the-most-ambitious-set-of-science-initiatives-this-century/</a></p>
+<p>World Economic Forum (2026). <em>Global Risks Report 2026</em>, 21st edition. <a href="https://www.weforum.org/publications/global-risks-report-2026/" target="_blank" rel="noopener noreferrer">https://www.weforum.org/publications/global-risks-report-2026/</a></p>
+<p>World Meteorological Organization (2026). <em>State of the Global Climate 2025</em>, WMO-No. 1391. <a href="https://wmo.int/publication-series/state-of-global-climate/state-of-global-climate-2025" target="_blank" rel="noopener noreferrer">https://wmo.int/publication-series/state-of-global-climate/state-of-global-climate-2025</a></p>
+<p><strong>Warmth Engine documentation</strong></p>
+<p>Warmth Engine (2026). <em>WEO Methodology Manual</em>, Version 1.5. Zenodo. <a href="https://doi.org/10.5281/zenodo.21278280" target="_blank" rel="noopener noreferrer">https://doi.org/10.5281/zenodo.21278280</a></p>
+<hr>
+            </main>
+        </div>
+
+        <footer class="page-footer">
+            <p class="footer-version">Methodology V1.1 &middot; Warmth Engine v1.0.0 &middot; Epoch E2</p>
+            <p class="footer-text">&copy; 2026 Warmth Engine</p>
+            <p class="footer-links"><a href="/legal.html">Privacy Policy &amp; Terms of Service</a></p>
+            <p class="footer-links"><a href="https://warmthengine.com/mcp">MCP reference</a> &middot; <a href="/llms.txt">llms.txt</a></p>
+        </footer>
+
+    </div>
+
+    <script>
+
+    // Navigation toggle (mobile)
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    if (navToggle && navLinks) {
+        navToggle.addEventListener('click', function() {
+            navLinks.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', navLinks.classList.contains('open'));
+        });
+        document.addEventListener('click', function(e) {
+            if (!navLinks.contains(e.target) && !navToggle.contains(e.target)) {
+                navLinks.classList.remove('open');
+            }
+        });
+    }
+
+    // "On this page" scroll tracking (desktop). The list itself is static HTML.
+    if (window.innerWidth > 768 && 'IntersectionObserver' in window) {
+        (function() {
+            const tocBody = document.getElementById('tocBody');
+            const body = document.getElementById('main-content');
+            if (!tocBody || !body) return;
+            const targets = body.querySelectorAll('h1[id], h2[id], h3[id], h4[id], p[id]');
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (!entry.isIntersecting) return;
+                    const link = tocBody.querySelector('a[data-id="' + entry.target.id + '"]');
+                    if (!link) return;
+                    tocBody.querySelectorAll('a.active').forEach(function(el) { el.classList.remove('active'); });
+                    link.classList.add('active');
+                    var toc = document.getElementById('weo-toc'), lr = link.getBoundingClientRect(), tr = toc.getBoundingClientRect();
+                    if (lr.top < tr.top || lr.bottom > tr.bottom) toc.scrollTo({ top: toc.scrollTop + lr.top - tr.top - tr.height / 3, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+                });
+            }, { rootMargin: '-10% 0px -80% 0px' });
+            targets.forEach(function(t) { observer.observe(t); });
+        })();
+    }
+
+    (function() {
+        document.querySelectorAll('.table-scroll-container').forEach(function(box) {
+            const sc = box.querySelector('.table-scroll');
+            const left = box.querySelector('.table-scroll-indicator.left');
+            const right = box.querySelector('.table-scroll-indicator.right');
+            if (!sc || !left || !right) return;
+            const update = function() {
+                const max = sc.scrollWidth - sc.clientWidth;
+                left.classList.toggle('visible', sc.scrollLeft > 10);
+                right.classList.toggle('visible', max > 10 && sc.scrollLeft < max - 10);
+            };
+            sc.addEventListener('scroll', update, { passive: true });
+            window.addEventListener('resize', update);
+            setTimeout(update, 150);
+        });
+    })();
+
+    // Mobile "On this page" toggle; choosing a section closes the list.
+    const tocToggle = document.getElementById('tocToggle');
+    const tocEl = document.getElementById('weo-toc');
+    if (tocToggle && tocEl) {
+        tocToggle.addEventListener('click', function() {
+            tocEl.classList.toggle('toc-open');
+            tocToggle.setAttribute('aria-expanded', tocEl.classList.contains('toc-open'));
+        });
+        tocEl.addEventListener('click', function(e) {
+            if (e.target.closest('a') && window.innerWidth <= 768) {
+                tocEl.classList.remove('toc-open');
+                tocToggle.setAttribute('aria-expanded', 'false');
+            }
+        });
+    }
+
+    </script>
+    <button class="weo-back-to-top" id="backToTop" aria-label="Back to top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+    <script>
+    (function() {
+        var btn = document.getElementById('backToTop');
+        if (!btn) return;
+        window.addEventListener('scroll', function() {
+            btn.classList.toggle('visible', window.scrollY > 500);
+        }, { passive: true });
+        btn.addEventListener('click', function() {
+            var motion = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+            window.scrollTo({ top: 0, behavior: motion });
+        });
+    })();
+    </script>
+    <script>
+    (function() {
+        'use strict';
+        var BASE = "warmthengine.com/commitments/methodology/v1.1/", TITLE = "The Compute Commitment Register: Methodology", VERSION = "Version 1.1", DOI = "10.5281/zenodo.25174397", SKIP = ["methodology"], XREF = true;
+        function $(id) { return document.getElementById(id); }
+        function all(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+        function esc(s) { return String(s).replace(/[&<>"']/g, function(c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+        var doc = $('main-content');
+        if (!doc) return;
+
+        function addrBtn(id, name) {
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'addr';
+            b.textContent = '#';
+            b.setAttribute('data-id', id);
+            b.setAttribute('data-name', name);
+            b.setAttribute('aria-label', 'Cite and reuse ' + name);
+            b.setAttribute('aria-haspopup', 'dialog');
+            b.setAttribute('aria-expanded', 'false');
+            return b;
+        }
+        all('h2[id], h3[id], h4[id], p[id]', doc).forEach(function(h) {
+            if (SKIP.indexOf(h.id) >= 0 || h.parentNode !== doc) return;
+            var wrap = document.createElement('div');
+            wrap.className = 'hd hd-' + h.tagName.toLowerCase();
+            h.parentNode.insertBefore(wrap, h);
+            wrap.appendChild(h);
+            wrap.appendChild(addrBtn(h.id, h.textContent.trim()));
+        });
+
+        var named = all('h1[id], h2[id], h3[id], h4[id], p[id]', doc);
+        function labelFor(el) {
+            var lab = null;
+            named.forEach(function(h) { if (h.compareDocumentPosition(el) & 4) lab = h.id; });
+            return lab;
+        }
+        function frames() {
+            all('.table-scroll', doc).forEach(function(w) {
+                if (w.scrollWidth > w.clientWidth + 1) {
+                    w.tabIndex = 0;
+                    w.setAttribute('role', 'region');
+                    var lab = labelFor(w);
+                    if (lab) w.setAttribute('aria-labelledby', lab);
+                } else {
+                    w.removeAttribute('tabindex');
+                    w.removeAttribute('role');
+                    w.removeAttribute('aria-labelledby');
+                }
+            });
+        }
+        frames();
+
+        if (XREF) all('a[href^="#section-"]', doc).forEach(function(a) {
+            if (/^§/.test(a.textContent)) a.classList.add('xref');
+        });
+
+        var panel = document.createElement('div');
+        panel.id = 'panel';
+        panel.setAttribute('role', 'dialog');
+        panel.setAttribute('aria-modal', 'false');
+        panel.setAttribute('aria-labelledby', 'panelTitle');
+        panel.tabIndex = -1;
+        panel.hidden = true;
+        panel.innerHTML = '<div class="panel-head"><p class="panel-title" id="panelTitle"></p><button type="button" class="panel-x" id="panelClose" aria-label="Close">&times;</button></div><div id="panelBody"></div>';
+        document.body.appendChild(panel);
+        var pTitle = $('panelTitle'), pBody = $('panelBody'), trig = null;
+        function place() {
+            var r = trig.getBoundingClientRect(), w = panel.offsetWidth, h = panel.offsetHeight, pad = 16;
+            var left = Math.max(pad, Math.min(r.left, window.innerWidth - w - pad));
+            var top = r.bottom + 6;
+            if (top + h > window.innerHeight - pad && r.top - h - 6 >= pad) top = r.top - h - 6;
+            panel.style.left = (left + window.pageXOffset) + 'px';
+            panel.style.top = (top + window.pageYOffset) + 'px';
+        }
+        function closePanel(refocus) {
+            if (!trig) return;
+            var t = trig;
+            trig = null;
+            panel.hidden = true;
+            if (t.hasAttribute('aria-expanded')) t.setAttribute('aria-expanded', 'false');
+            if (refocus && document.contains(t)) t.focus({ preventScroll: true });
+        }
+        function openPanel(t, byKey) {
+            trig = t;
+            panel.hidden = false;
+            panel.scrollTop = 0;
+            place();
+            if (t.hasAttribute('aria-expanded')) t.setAttribute('aria-expanded', 'true');
+            if (byKey) panel.focus({ preventScroll: true });
+        }
+        function fillAddress(b) {
+            var id = b.getAttribute('data-id'), name = b.getAttribute('data-name');
+            var address = BASE + '#' + id;
+            var cite = 'Warmth Engine, ' + TITLE + ', ' + VERSION + ', ' + name + ', ' + address + (DOI ? ', https://doi.org/' + DOI : '') + '.';
+            pTitle.textContent = name;
+            pBody.innerHTML = '<dl class="cite">' +
+                '<div class="cite-row"><dt>Address</dt><dd class="mono" id="cAddr">https://' + esc(address) + '</dd><dd><button type="button" class="cite-btn" data-copy="cAddr" aria-label="Copy the address">Copy</button></dd></div>' +
+                '<div class="cite-row"><dt>Citation</dt><dd><span class="cite-lead">Cite this section as:</span> <span id="cText">' + esc(cite) + '</span></dd><dd><button type="button" class="cite-btn" data-copy="cText" aria-label="Copy the citation">Copy</button></dd></div>' +
+                '</dl><p class="cite-status" id="cStatus" role="status"></p>';
+        }
+        function clean(el) {
+            var c = el.cloneNode(true);
+            all('.addr', c).forEach(function(x) { x.parentNode.removeChild(x); });
+            all('[id]', c).forEach(function(x) { x.removeAttribute('id'); });
+            c.removeAttribute('id');
+            return c;
+        }
+        function nextBlock(el) {
+            var n = el.nextElementSibling;
+            while (n && n.tagName === 'SPAN') n = n.nextElementSibling;
+            return n;
+        }
+        function fillPreview(target) {
+            var go = document.createElement('a');
+            go.setAttribute('href', '#' + target.id);
+            go.textContent = target.textContent.trim();
+            pTitle.textContent = '';
+            pTitle.appendChild(go);
+            pBody.innerHTML = '';
+            var first = nextBlock(target.closest('.hd') || target);
+            if (!first || !/^(P|UL|OL)$/.test(first.tagName)) return;
+            var c = clean(first);
+            pBody.appendChild(c);
+            if (/:$/.test(c.textContent.trim())) {
+                var list = nextBlock(first);
+                if (list && /^(UL|OL)$/.test(list.tagName)) pBody.appendChild(clean(list));
+            }
+        }
+        function copy(text, done) {
+            function fallback() {
+                try {
+                    var t = document.createElement('textarea');
+                    t.value = text; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.top = '0'; t.style.opacity = '0';
+                    panel.appendChild(t); t.select();
+                    var ok = document.execCommand('copy');
+                    panel.removeChild(t);
+                    if (ok) done();
+                } catch (e) { return; }
+            }
+            if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, fallback);
+            else fallback();
+        }
+
+        var PHONE = window.matchMedia ? window.matchMedia('(max-width: 640px)') : null;
+        var pbar = null, sheet = null, sheetBack = null, sheetFrom = null;
+        function buildPhoneBar() {
+            if (pbar) return;
+            pbar = document.createElement('div');
+            pbar.className = 'phone-bar';
+            pbar.innerHTML = '<button type="button" class="pb-btn" id="pbContents" aria-haspopup="dialog" aria-expanded="false">On this page</button>';
+            document.body.appendChild(pbar);
+            document.documentElement.classList.add('has-phone-bar');
+            pbar.addEventListener('click', function(e) {
+                var b = e.target.closest('.pb-btn');
+                if (b) openSheet(b);
+            });
+            if (PHONE && PHONE.addEventListener) PHONE.addEventListener('change', function() { if (!PHONE.matches) closeSheet(false); });
+        }
+        function setInert(on) {
+            Array.prototype.forEach.call(document.body.children, function(el) {
+                if (el === sheet || el === sheetBack || el.tagName === 'SCRIPT') return;
+                if (on) el.setAttribute('inert', ''); else el.removeAttribute('inert');
+            });
+        }
+        function openSheet(from) {
+            closeSheet(false);
+            closePanel(false);
+            sheet = document.createElement('div');
+            sheet.className = 'sheet';
+            sheet.setAttribute('role', 'dialog');
+            sheet.setAttribute('aria-modal', 'true');
+            sheet.setAttribute('aria-label', 'On this page');
+            sheet.tabIndex = -1;
+            sheetBack = document.createElement('div');
+            sheetBack.className = 'sheet-back';
+            var body = document.createElement('div');
+            body.className = 'sheet-body';
+            sheet.appendChild(body);
+            var nav = document.createElement('nav');
+            nav.className = 'sheet-links';
+            nav.setAttribute('aria-label', 'On this page');
+            nav.innerHTML = all('#tocBody a').map(function(a) {
+                return '<a href="' + esc(a.getAttribute('href')) + '"' + (a.closest('ul ul') ? ' class="sheet-sub"' : '') + '>' + esc(a.textContent) + '</a>';
+            }).join('');
+            body.appendChild(nav);
+            document.body.appendChild(sheetBack);
+            document.body.appendChild(sheet);
+            sheetFrom = from;
+            from.setAttribute('aria-expanded', 'true');
+            setInert(true);
+            sheet.focus({ preventScroll: true });
+        }
+        function closeSheet(refocus) {
+            if (!sheet) return;
+            setInert(false);
+            sheet.parentNode.removeChild(sheet);
+            sheetBack.parentNode.removeChild(sheetBack);
+            sheet = null; sheetBack = null;
+            var from = sheetFrom;
+            sheetFrom = null;
+            if (from) { from.setAttribute('aria-expanded', 'false'); if (refocus) from.focus({ preventScroll: true }); }
+        }
+
+        document.addEventListener('click', function(e) {
+            if (sheet) {
+                if (e.target === sheetBack) { closeSheet(true); return; }
+                var s = e.target.closest('.sheet-links a');
+                if (s) {
+                    e.preventDefault();
+                    var to = s.getAttribute('href');
+                    closeSheet(false);
+                    location.hash = to;
+                    var t = $(to.slice(1));
+                    if (t) t.scrollIntoView({ behavior: 'instant', block: 'start' });
+                }
+                return;
+            }
+            var b = e.target.closest('button.addr');
+            if (b) {
+                if (trig === b) { closePanel(false); return; }
+                closePanel(false);
+                fillAddress(b);
+                openPanel(b, e.detail === 0);
+                return;
+            }
+            if (e.target.closest('#panelClose')) { closePanel(true); return; }
+            var cp = e.target.closest('[data-copy]');
+            if (cp) {
+                var status = $('cStatus');
+                status.textContent = '';
+                copy($(cp.getAttribute('data-copy')).textContent, function() {
+                    cp.focus();
+                    setTimeout(function() { status.textContent = 'Copied.'; }, 30);
+                });
+                return;
+            }
+            var a = e.target.closest('a.xref');
+            if (a && !a.closest('#panel') && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                var target = $(a.getAttribute('href').slice(1));
+                if (target && /^H[234]$/.test(target.tagName)) {
+                    e.preventDefault();
+                    if (trig === a) { closePanel(false); return; }
+                    closePanel(false);
+                    fillPreview(target);
+                    openPanel(a, e.detail === 0);
+                    return;
+                }
+            }
+            if (trig && (!e.target.closest('#panel') || e.target.closest('#panel a[href^="#"]'))) closePanel(false);
+        });
+        document.addEventListener('focusin', function(e) {
+            if (trig && !panel.contains(e.target) && e.target !== trig) closePanel(false);
+        });
+        document.addEventListener('keydown', function(e) {
+            if (sheet) {
+                if (e.key === 'Escape') { closeSheet(true); return; }
+                if (e.key !== 'Tab') return;
+                var f = Array.prototype.filter.call(sheet.querySelectorAll('button, a[href]'), function(x) { return x.offsetParent !== null; });
+                if (!f.length) return;
+                if (e.shiftKey && (document.activeElement === f[0] || document.activeElement === sheet)) { e.preventDefault(); f[f.length - 1].focus(); }
+                else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
+                return;
+            }
+            if (trig) {
+                if (e.key === 'Escape') { e.preventDefault(); closePanel(true); return; }
+                if (e.key === 'Tab' && panel.contains(document.activeElement)) {
+                    var g = all('a[href], button', panel), cur = document.activeElement;
+                    var leaving = e.shiftKey ? (cur === panel || cur === g[0]) : (cur === g[g.length - 1]);
+                    if (leaving) { e.preventDefault(); closePanel(true); }
+                }
+            }
+        });
+        window.addEventListener('resize', function() { if (trig) place(); frames(); });
+        buildPhoneBar();
+        var moved = false;
+        ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function(t) {
+            window.addEventListener(t, function() { moved = true; }, { passive: true, once: true });
+        });
+        function land() {
+            if (moved || !location.hash) return;
+            var t = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+            if (t) t.scrollIntoView({ behavior: 'instant', block: 'start' });
+        }
+        window.addEventListener('load', function() {
+            frames();
+            land();
+            if (document.fonts) document.fonts.ready.then(function() { frames(); land(); });
+        });
+    })();
+    </script>
+    <script data-goatcounter="https://warmthengine.goatcounter.com/count" async src="/js/count.js"></script>
+</body>
+</html>
