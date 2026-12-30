@@ -11,7 +11,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="weo-version" content="1.5.0">
     <meta name="robots" content="noindex, nofollow">
-    <title>Analytics — Warmth Engine Observatory</title>
+    <title>Analytics — Warmth Engine</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -863,24 +863,17 @@
 
     <!-- Navigation -->
     <nav class="weo-nav">
-        <a href="/" class="weo-nav-brand" aria-label="Warmth Engine Observatory">
+        <a href="/" class="weo-nav-brand" aria-label="Warmth Engine">
             <span class="weo-nav-logo"><svg viewBox="52 116 408 280" width="40.8" height="28" fill="currentColor" aria-hidden="true" focusable="false"><rect x="92" y="156" width="328" height="40" rx="20"/><rect x="92" y="236" width="151" height="40" rx="20"/><rect x="92" y="316" width="232" height="40" rx="20"/><circle cx="392" cy="256" r="28"/></svg></span>
-            <span>Warmth Engine Observatory</span>
+            <span>Warmth Engine</span>
         </a>
         <button class="weo-nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
             <span></span><span></span><span></span>
         </button>
         <div class="weo-nav-links" id="navLinks">
-            <a href="/">Map</a>
-            <a href="atlas.html">Atlas</a>
-            <a href="events.html">Events</a>
-            <a href="/profiles/">Profiles</a>
-            <a href="blocs.html">Blocs</a>
-            <a href="/commitments/">Commitments</a>
-            <a href="methodology.html">Methodology</a>
-            <a href="research.html">Research</a>
-            <a href="about.html">About</a>
-            <a href="support.html">Support</a>
+            <a href="/commitments/">Compute Commitment Register</a>
+            <a href="/methodology.html">Methodology</a>
+            <a href="/about.html">About</a>
         </div>
     </nav>
 
@@ -1099,7 +1092,7 @@
 
     <!-- Footer -->
     <div class="page-footer">
-        <div class="footer-badge">WARMTH ENGINE OBSERVATORY</div>
+        <div class="footer-badge">WARMTH ENGINE</div>
         <!-- Pre-load placeholder: claims no version. render() replaces it with the
              worker version carried on the most recent day object once data arrives. -->
         <div class="footer-version" id="footerVersion">Analytics</div>
@@ -1134,7 +1127,7 @@
     //     -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}' \
     //     | grep -o '"name":"[a-z_]*"' | sort -u | wc -l
     // (Verified 17 against that endpoint on 10 August 2026, worker 1.18.7.)
-    var MCP_TOOL_COUNT = 18;
+    var MCP_TOOL_COUNT = 1;
 
     // Per-row delta suppression floor, and the only place the figure is written down —
     // the tooltip interpolates it rather than restating it. Below this, a 3→12 row reads

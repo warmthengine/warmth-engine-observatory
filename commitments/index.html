@@ -2,6 +2,16 @@
 <html lang="en-GB">
 <head>
     <meta charset="UTF-8">
+    <!-- old-map-links:start -->
+    <script>
+    /* The front address showed a map until 30 December 2026. An old link to one of its events or panels goes on to the closing notice, without
+       its query and its hash. This runs before the page is drawn, and only at the front address. */
+    (function(l) {
+        if (l.pathname !== '/' && l.pathname !== '/index.html') return;
+        if (/[?&](event|panel)=/.test(l.search) || /event=\d+/.test(l.hash)) l.replace('/events.html');
+    })(window.location);
+    </script>
+    <!-- old-map-links:end -->
     <meta name="weo-version" content="1.0.0">
     <link rel="icon" href="/favicon.ico" sizes="32x32">
     <link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png">
@@ -50,6 +60,14 @@
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "measurementTechnique": "One record per instrument, or per round of an allocation programme, counted once under every challenge it names.",
       "temporalCoverage": "2026-12-28"
+    }
+    </script>
+    <script type="application/ld+json" id="siteName">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Warmth Engine",
+      "url": "https://warmthengine.com/"
     }
     </script>
 
@@ -728,6 +746,7 @@
                button's sheet to read its links, and shows wherever there is no bar. */
             html.has-phone-bar .otp { display: none; }
             html.has-phone-bar.has-bar { scroll-padding-top: 1rem; }
+            html.has-phone-bar { scroll-padding-bottom: 84px; }
             html.has-phone-bar .weo-back-to-top { bottom: calc(76px + 1rem); }
             .ccr-filters.in-sheet { display: flex; margin-bottom: var(--weo-space-md); }
         }
@@ -955,7 +974,7 @@
             :root { --weo-surface-base: #FFFFFF; --weo-surface-raised: #FFFFFF; --weo-surface-overlay: #F1F5F9; --weo-surface-alt: #FFFFFF; --weo-border-primary: #CBD5E1; --weo-border-subtle: #94A3B8; --weo-text-primary: #0F172A; --weo-text-secondary: #1E293B; --weo-text-tertiary: #334155; --weo-text-muted: #475569; --weo-accent-hover: #1D4ED8; --weo-accent-teal: #0F766E; --ccr-icon: #1D4ED8; --ccr-icon-off: #64748B; }
             body { background: #FFFFFF; color: #0F172A; }
             .container { max-width: none; padding: 0; }
-            .weo-nav, .ccr-filters, .filters-toggle, .legend-phone, .li-chips, .ch-filter-note, .scroll-cue, .link-button, .dl-btn, .weo-back-to-top, #weo-tooltip-overlay, #skip-link, .weo-info-trigger, button:not(.ch-btn):not(.chl-btn):not(.rec-toggle) { display: none !important; }
+            .weo-nav, .ccr-filters, .filters-toggle, .legend-phone, .li-chips, .ch-filter-note a, .scroll-cue, .link-button, .dl-btn, .weo-back-to-top, #weo-tooltip-overlay, #skip-link, .weo-info-trigger, button:not(.ch-btn):not(.chl-btn):not(.rec-toggle) { display: none !important; }
             .card, .publication-card--weo, .tile, .rec-card, .trust-item, .li, .sub-block, .coverage { box-shadow: none !important; background: #FFFFFF !important; }
             .op-wordmark, .chl-name { color: #0F172A; }
             .table-wrap { overflow: visible; }
@@ -983,16 +1002,9 @@
             <span></span>
           </button>
           <div class="weo-nav-links" id="navLinks">
-            <a href="/">Map</a>
-            <a href="/atlas.html">Atlas</a>
-            <a href="/events.html">Events</a>
-            <a href="/profiles/">Profiles</a>
-            <a href="/blocs.html">Blocs</a>
-            <a href="/commitments/" class="active">Commitments</a>
+            <a href="/commitments/" class="active">Compute Commitment Register</a>
             <a href="/methodology.html">Methodology</a>
-            <a href="/research.html">Research</a>
             <a href="/about.html">About</a>
-            <a href="/support.html">Support</a>
           </div>
         </nav>
 
@@ -2213,7 +2225,7 @@ Beyond the exa-scale computational challenge that this project represents, the s
             <div class="trust-grid">
                 <div class="trust-item"><h3>Licence</h3><p class="trust-text">The register's data — its records, line items, figures, and observations, and the downloadable data file — is published under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). <em><a href="/commitments/methodology/v1.1/#section-viii-licence" class="note-ref" target="_blank" rel="noopener">The Compute Commitment Register: Methodology</a></em> is published under the same licence. The words of instruments quoted in the register stay under their owners' terms. Citation and quotation are permitted in every case.</p></div>
                 <div class="trust-item"><h3>Corrections</h3><p class="trust-text">An actor of record can ask for a correction by email to <a href="mailto:warmthengine@proton.me">warmthengine@proton.me</a>, naming the record and giving the evidence for the correction. The request is judged under the register's rules. Each request is answered, and a refusal states its reason. An accepted correction is recorded with its date in the record's change log. A correction shows from the next dated observation, and no published observation is rewritten.</p></div>
-                <div class="trust-item"><h3>How rulings are made and checked</h3><p class="trust-text"><em><a href="/commitments/methodology/v1.1/#section-xi" class="note-ref" target="_blank" rel="noopener">The Compute Commitment Register: Methodology</a></em> sets out how assignments are checked, how rulings are made, and how corrections are published, in its Provenance section.</p></div>
+                <div class="trust-item"><h3>What Warmth Engine holds and publishes</h3><p class="trust-text">The Provenance section of <em><a href="/commitments/methodology/v1.1/#section-xi" class="note-ref" target="_blank" rel="noopener">The Compute Commitment Register: Methodology</a></em> states what Warmth Engine holds and what it publishes.</p></div>
                 <div class="trust-item"><h3>Download</h3><p class="trust-text">The register's data as a comma-separated values (CSV) file. The companion file carries the coverage acknowledgement, the licence, the citation line, the version of the register's rules, the epoch, the observation's date, the column definitions, and the limits.</p><div id="ccrFigures4"><!-- ccr:figures:start --><div class="dl-row"><a class="dl-btn" href="/commitments/ccr-e2-2026-12-28.csv" download target="_blank" rel="noopener">CSV</a><a class="dl-btn" href="/commitments/ccr-e2-2026-12-28-readme.md" download target="_blank" rel="noopener">Companion file</a></div><p class="trust-text cite-line" data-std="1.1" data-epoch="E2" data-date="28 December 2026">Cite the data as: Warmth Engine, Compute Commitment Register, Methodology V1.1, Epoch E2, observation of 28 December 2026, warmthengine.com/commitments/.</p><!-- ccr:figures:end --></div><p class="trust-text log-line">The observation log, which holds every dated observation, is at <a href="https://warmthengine.com/api/commitments/observations" target="_blank" rel="noopener">https://warmthengine.com/<wbr>api/<wbr>commitments/<wbr>observations</a>.</p></div>
             </div>
         </section>
@@ -2290,6 +2302,7 @@ Beyond the exa-scale computational challenge that this project represents, the s
 
         </main>
 
+        <p class="site-note" style="font-size: 14px; line-height: 1.6; color: var(--weo-text-secondary);">Until 30 December 2026, the front page of warmthengine.com showed the Warmth Engine Observatory, whose papers are listed on <a style="text-decoration: underline; text-underline-offset: 2px;" href="/about.html">About</a>.</p>
         <!-- Footer -->
         <footer class="page-footer">
             <p class="footer-version">Methodology V1.1 &middot; Warmth Engine v1.0.0 &middot; Epoch <span id="ccrFigures5"><!-- ccr:figures:start -->E2<!-- ccr:figures:end --></span></p>
@@ -3575,12 +3588,13 @@ window.CCR_FALLBACK = {"observations": {"challenge_table": {"corpus_state": "52 
         window.addEventListener('hashchange', openFromHash);
 
         /* ---------- Print: an opened record prints whole ---------- */
-        var printOpened = [];
+        var printOpened = [], printLimit = 0;
         window.addEventListener('beforeprint', function() {
+            printLimit = recLimit; recLimit = ids.length; apply();
             printOpened = [];
             each(document.querySelectorAll('details.record[open] details:not([open])'), function(d) { d.open = true; printOpened.push(d); });
         });
-        window.addEventListener('afterprint', function() { printOpened.forEach(function(d) { d.open = false; }); printOpened = []; });
+        window.addEventListener('afterprint', function() { printOpened.forEach(function(d) { d.open = false; }); printOpened = []; recLimit = printLimit; apply(); });
 
         /* ---------- Side-scroll cue for any table wider than its frame ---------- */
         function cues() {
@@ -3865,6 +3879,9 @@ window.CCR_FALLBACK = {"observations": {"challenge_table": {"corpus_state": "52 
         buildBar();
         openFromHash();
 
+        var moved = false;
+        ['wheel', 'touchmove', 'keydown', 'pointerdown'].forEach(function(n) { window.addEventListener(n, function() { moved = true; }, { capture: true, passive: true, once: true }); });
+
         Promise.all([
             fetch('/api/commitments').then(function(r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
             fetch('/api/commitments/observations').then(function(r) { if (!r.ok) throw new Error(r.status); return r.json(); })
@@ -3875,6 +3892,12 @@ window.CCR_FALLBACK = {"observations": {"challenge_table": {"corpus_state": "52 
             SERIES.forEach(function(k) { set[k] = newest(obs && obs[k]); });
             if (!set.challenge_table) throw new Error('no observation');
             var input = { observations: set, store: store, live: true };
+            // The reader's place: the open records, the record or line item a link led to, the lines showing in each record, the number
+            // of records showing, the keyboard's place and the scroll.
+            var opened = [].map.call(document.querySelectorAll('#recordsList details[open][id]'), function(d) { return d.id; }), limit = recLimit, link = location.hash ? $(location.hash.slice(1)) : null;
+            var aimed = [].map.call(document.querySelectorAll('.record.is-target[id], .li.is-target[id]'), function(x) { return x.id; }), linesShown = lis;
+            var ae = document.activeElement, fe = ae && ae.closest ? ae.closest('[id]') : null, fid = fe && fe !== document.body ? fe.id : null, fsum = !!ae && ae.tagName === 'SUMMARY';
+            var ap = document.elementFromPoint(innerWidth / 2, Math.min(200, innerHeight / 3)), an = ap && ap.closest('[id]'), ay = an ? an.getBoundingClientRect().top : 0, aid = an && an.id;
             ['figures', 'table', 'records'].forEach(function(name) {
                 var segs = R[name](input);
                 R.SEGMENTS[name].forEach(function(id, i) { var el = $(id); if (el) el.innerHTML = segs[i] || ''; });
@@ -3887,7 +3910,13 @@ window.CCR_FALLBACK = {"observations": {"challenge_table": {"corpus_state": "52 
             setRecords(R.recordFacts(store), set.challenge_table);
             wireCues();
             buildBar();
-            openFromHash();
+            aimed.forEach(function(id) { var x = $(id); if (x) x.classList.add('is-target'); });
+            Object.keys(linesShown).forEach(function(id) { if (lis[id]) { lis[id] = linesShown[id]; renderLis(id); } });
+            recLimit = limit; opened.forEach(function(id) { var d = $(id); if (d) d.open = true; }); apply();
+            var to = location.hash ? $(location.hash.slice(1)) : null;
+            if (to && to.matches('details.record, details.li') && (!link || !moved)) openFromHash();
+            else if (aid && $(aid)) window.scrollBy({ top: $(aid).getBoundingClientRect().top - ay, behavior: 'instant' });
+            if (fid && $(fid)) { var f = fsum ? $(fid).querySelector('summary') : $(fid); if (f) f.focus({ preventScroll: true }); }
             document.body.setAttribute('data-ccr-hydrated', 'true');
         }).catch(function(err) {
             document.body.setAttribute('data-ccr-hydrated', 'fallback');

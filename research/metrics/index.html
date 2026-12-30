@@ -2,92 +2,61 @@
 <html lang="en-GB">
 <head>
     <meta charset="UTF-8">
-    <meta name="weo-version" content="1.5.0">
+    <meta name="weo-version" content="1.0.0">
     <link rel="icon" href="/favicon.ico" sizes="32x32">
     <link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="manifest" href="/site.webmanifest">
     <meta name="theme-color" content="#0f172a">
-    <meta property="og:image" content="https://warmthengine.com/og-image.png">
-    <meta property="og:type" content="article">
     <link rel="canonical" href="https://warmthengine.com/research/metrics/">
     <meta property="og:url" content="https://warmthengine.com/research/metrics/">
-    <meta property="og:title" content="Coordination Metrics — Baseline Results | Warmth Engine Observatory">
-    <meta property="og:description" content="The WEO quantitative coordination baseline as at 28 July 2026: Cross-Sector Transmission Frequency 0.127 against a null expectation of 0.766 (same-industry connections at 3.7x the expected rate, p &lt;= 10^-5), and the cross-sector transmission matrix over the 11-category industry taxonomy. A pre-operational baseline of 192 events and 150 coordination connections.">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Coordination Metrics — Baseline Results | Warmth Engine Observatory">
-    <meta name="twitter:description" content="The WEO quantitative coordination baseline as at 28 July 2026: Cross-Sector Transmission Frequency 0.127 against a null expectation of 0.766 (same-industry connections at 3.7x the expected rate, p &lt;= 10^-5), and the cross-sector transmission matrix over the 11-category industry taxonomy. A pre-operational baseline of 192 events and 150 coordination connections.">
-    <meta name="twitter:image" content="https://warmthengine.com/og-image.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coordination Metrics — Baseline Results | Warmth Engine Observatory</title>
-    <meta name="description" content="The WEO quantitative coordination baseline as at 28 July 2026: Cross-Sector Transmission Frequency 0.127 against a null expectation of 0.766 (same-industry connections at 3.7x the expected rate, p &lt;= 10^-5), and the cross-sector transmission matrix over the 11-category industry taxonomy. A pre-operational baseline of 192 events and 150 coordination connections.">
-    <meta name="keywords" content="coordination metrics, cross-sector transmission frequency, CSTF, transmission matrix, permutation null model, Towards Coordination Science, coordination science, AI infrastructure, industry taxonomy, pre-operational baseline">
-    <script type="application/ld+json">
-{
-      "@context": "https://schema.org",
-      "@type": "Dataset",
-      "name": "WEO Coordination Metrics — Quantitative Baseline",
-      "description": "Dated observations of the Warmth Engine Observatory coordination-connection network computed under Towards Coordination Science (TCS) §III: Cross-Sector Transmission Frequency with a 100,000-iteration permutation null model, and the cross-sector transmission matrix over the 11-category industry taxonomy. Pre-operational baseline of 192 events / 150 CCs as at 28 July 2026; values are observations of the documented record, not measurements of the coordination landscape.",
-      "url": "https://warmthengine.com/research/metrics/",
-      "creator": {
-            "@type": "Person",
-            "name": "Warmth Engine",
-            "url": "https://warmthengine.com"
-      },
-      "temporalCoverage": "2026-07-28",
-      "isAccessibleForFree": true,
-      "inLanguage": "en-GB",
-      "citation": "https://doi.org/10.5281/zenodo.18427584",
-      "measurementTechnique": "Node-label permutation null model (100,000 iterations); Towards Coordination Science §III.3.2 connection counting rules"
-}
-    </script>
+    <meta name="robots" content="noindex">
+    <title>Page closed | Warmth Engine</title>
+    <meta name="description" content="This page belonged to the Warmth Engine Observatory, which was frozen on 30 December 2026. The Observatory&#x27;s data is no longer served.">
 
-    <!-- Fonts (shared with WEO platform) -->
+    <!-- Open Graph -->
+    <meta property="og:title" content="Page closed | Warmth Engine">
+    <meta property="og:description" content="This page belonged to the Warmth Engine Observatory, which was frozen on 30 December 2026. The Observatory&#x27;s data is no longer served.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://warmthengine.com/social-card.png?v=20261031">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Warmth Engine · Compute Commitment Register">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Page closed | Warmth Engine">
+    <meta name="twitter:description" content="This page belonged to the Warmth Engine Observatory, which was frozen on 30 December 2026. The Observatory&#x27;s data is no longer served.">
+    <meta name="twitter:image" content="https://warmthengine.com/social-card.png?v=20261031">
+    <meta name="twitter:image:alt" content="Warmth Engine · Compute Commitment Register">
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap" rel="stylesheet">
 
     <style>
-        /* =================================================================
-           COORDINATION METRICS — /research/metrics/
-           Design system extracted from research.html (Warm Dark / Zinc) with
-           the WEO slate-blue bridging palette for the data blocks.
-           ================================================================= */
-
         :root {
-            /* Warm Dark Background System (Zinc family — slightly cooler for harmony with WEO) */
-            --bg-primary: #1A1B1F;
-            --bg-card: #282A2E;
-            --bg-elevated: #3D3F44;
-            --border-primary: #94A3B8;
-            --border-subtle: #505258;
-            
-            /* Text Hierarchy */
-            --text-primary: #FAFAFA;
-            --text-secondary: #E4E4E7;
-            --text-tertiary: #A1A1AA;
-            --text-muted: #82828A;
-            
-            /* Accent — warm amber */
-            --accent-primary: #F59E0B;
-            --accent-hover: #D97706;
-            --accent-subtle: #78716C;
-            
-            /* WEO Slate-Blue System (for bridging zone) */
-            --weo-bg-primary: #0F172A;
-            --weo-bg-card: #1E293B;
-            --weo-bg-elevated: #334155;
+            --weo-surface-base: #0F172A;
+            --weo-surface-raised: #1E293B;
+            --weo-surface-overlay: #334155;
             --weo-border-primary: #334155;
             --weo-border-subtle: #475569;
+            --weo-text-primary: #E2E8F0;
+            --weo-text-secondary: #CBD5E1;
+            --weo-text-tertiary: #94A3B8;
+            --weo-text-muted: #94A3B8;
             --weo-accent-primary: #3B82F6;
             --weo-accent-hover: #60A5FA;
             --weo-accent-teal: #2DD4BF;
-            
-            /* Typography */
+            --weo-bloc-cross: #2DD4BF;
+            --weo-cross-glow: rgba(45, 212, 191, 0.15);
+            --weo-cross-bg: rgba(45, 212, 191, 0.08);
+            --weo-status-positive: #22C55E;
+            --weo-status-positive-bg: rgba(34, 197, 94, 0.12);
+            --weo-status-negative: #F87171;
             --weo-font-sans: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
             --weo-font-mono: 'Geist Mono', 'Fira Code', 'Consolas', monospace;
-            
-            /* Spacing */
             --weo-space-xs: 0.25rem;
             --weo-space-sm: 0.5rem;
             --weo-space-md: 1rem;
@@ -95,616 +64,668 @@
             --weo-space-xl: 2rem;
             --weo-space-2xl: 3rem;
             --weo-space-3xl: 4rem;
-            
-            /* Border Radius */
             --weo-radius-sm: 4px;
             --weo-radius-md: 8px;
             --weo-radius-lg: 12px;
-            
-            /* ========================================
-               WEO UX REFINEMENTS - Phase 2c Design Tokens
-               ======================================== */
-            /* Timing */
             --weo-duration-instant: 80ms;
             --weo-duration-fast: 150ms;
             --weo-duration-normal: 200ms;
             --weo-duration-slow: 300ms;
-            
-            /* Easing */
             --weo-ease-out: cubic-bezier(0.33, 1, 0.68, 1);
             --weo-ease-in: cubic-bezier(0.32, 0, 0.67, 0);
             --weo-ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
-            
-            /* Surfaces */
-            --surface-base: #1A1B1F;
-            --surface-raised: #282A2E;
-            --surface-overlay: #3D3F44;
-            
-            /* Interactive */
-            --hover-overlay: rgba(255, 255, 255, 0.08);
-            --focus-ring: #F59E0B;
-            --focus-ring-offset: 2px;
+            --weo-hover-overlay: rgba(255, 255, 255, 0.06);
+            --weo-focus-ring: #60A5FA;
+            --weo-focus-ring-offset: 2px;
         }
-        
-        /* Reset & Base */
 
-        *, *::before, *::after {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-        
-        /* ========================================
-           WEO UX REFINEMENTS - Focus Ring Styles
-           ======================================== */
-        *:focus {
-            outline: none;
-        }
-        
-        *:focus-visible {
-            outline: 2px solid var(--focus-ring);
-            outline-offset: var(--focus-ring-offset);
-            border-radius: 4px;
-        }
-        
-        button:focus-visible,
-        a:focus-visible {
-            outline: 2px solid var(--focus-ring);
-            outline-offset: 2px;
-        }
-        
-        /* Screen reader only utility */
-        .sr-only {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            padding: 0;
-            margin: -1px;
-            overflow: hidden;
-            clip: rect(0, 0, 0, 0);
-            white-space: nowrap;
-            border: 0;
-        }
-        
-        /* Button pressed feedback — paint-only, so pressing never reflows the page.
-           This rule's declaration block went missing when this page's CSS was extracted,
-           leaving a dangling `button:active,` whose trailing comma merged the selector
-           into the `html` rule below. Every button on the page therefore inherited
-           font-size: 16px while held — 12px → 16px — shoving the matrix and legend down
-           5px for the duration of the press. The other eight pages carrying the same
-           dangling comma land on this same transform and are unaffected; restoring it
-           here realigns this page with them. Keep the block: re-orphaning the selector
-           reintroduces the jolt silently. */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        *:focus { outline: none; }
+        *:focus-visible { outline: 2px solid var(--weo-focus-ring); outline-offset: var(--weo-focus-ring-offset); border-radius: 4px; }
+        button:focus-visible, a:focus-visible { outline: 2px solid var(--weo-focus-ring); outline-offset: 2px; }
+
+        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
         button:active, .btn:active { transform: scale(0.97); }
 
-        html {
-            font-size: 16px;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-        }
-        
+        html { font-size: 16px; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
         body {
             font-family: var(--weo-font-sans);
-            background-color: var(--bg-primary);
-            color: var(--text-primary);
+            background-color: var(--weo-surface-base);
+            color: var(--weo-text-primary);
             line-height: 1.6;
             min-height: 100vh;
         }
-        
-        /* Layout */
+
         .container {
-            max-width: 680px;
+            max-width: 900px;
             margin: 0 auto;
             padding: var(--weo-space-2xl) var(--weo-space-lg);
         }
-        
-        /* ========================================
-           WEO NAVIGATION BAR — Subpages
-           ======================================== */
-        .weo-nav {
-          display: flex;
-          align-items: center;
-          justify-content: space-between;
-          padding: var(--weo-space-md) 0;
-          margin-bottom: var(--weo-space-xl);
-          border-bottom: 1px solid var(--border-primary);
-        }
 
-        .weo-nav-brand {
-          display: flex;
-          align-items: center;
-          gap: var(--weo-space-sm);
-          text-decoration: none;
-          color: var(--text-primary);
-          font-weight: 600;
-          font-size: 0.875rem;
-          transition: color var(--weo-duration-fast) var(--weo-ease-out);
-        }
-
-        .weo-nav-brand:hover {
-          color: var(--accent-primary);
-        }
-
-        .weo-nav-logo {
-          height: 28px;
-          display: flex;
-          align-items: center;
-          color: var(--accent-primary);
-        }
-        .weo-nav-logo svg { display: block; }
-
-        .weo-nav-links {
-          display: flex;
-          align-items: center;
-          gap: 0;
-        }
-
-        .weo-nav-links a {
-          padding: var(--weo-space-xs) var(--weo-space-sm);
-          color: var(--text-tertiary);
-          text-decoration: none;
-          font-size: 0.72rem;
-          font-weight: 500;
-          border-radius: var(--weo-radius-sm);
-          transition: all var(--weo-duration-fast) var(--weo-ease-out);
-        }
-
-        .weo-nav-links a:hover {
-          color: var(--text-primary);
-          background: rgba(245, 158, 11, 0.1);
-        }
-
-        .weo-nav-links a.active {
-          color: var(--accent-primary);
-          background: rgba(245, 158, 11, 0.1);
-        }
-
-        /* Mobile hamburger */
-        .weo-nav-toggle {
-          display: none;
-          width: 32px;
-          height: 32px;
-          background: var(--bg-elevated);
-          border: 1px solid var(--border-primary);
-          border-radius: var(--weo-radius-sm);
-          cursor: pointer;
-          flex-direction: column;
-          align-items: center;
-          justify-content: center;
-          gap: 4px;
-        }
-
-        .weo-nav-toggle span {
-          display: block;
-          width: 16px;
-          height: 2px;
-          background: var(--text-tertiary);
-          border-radius: 1px;
-          transition: all var(--weo-duration-normal) var(--weo-ease-out);
-        }
-
-        /* Mobile nav styles */
-        @media (max-width: 767px) {
-          .weo-nav {
-            position: relative;
-          }
-          
-          .weo-nav-links {
-            position: absolute;
-            top: 100%;
-            left: 0;
-            right: 0;
-            flex-direction: column;
-            background: rgba(26, 27, 31, 0.97);
-            border: 1px solid rgba(245, 158, 11, 0.2);
-            border-top: 2px solid rgba(245, 158, 11, 0.85);
-            border-radius: var(--weo-radius-md);
-            padding: var(--weo-space-sm);
-            margin-top: var(--weo-space-sm);
-            opacity: 0;
-            visibility: hidden;
-            transform: translateY(-10px);
-            transition: all var(--weo-duration-normal) var(--weo-ease-out);
-            z-index: 100;
-            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.03);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-          }
-
-          .weo-nav-links.open {
-            opacity: 1;
-            visibility: visible;
-            transform: translateY(0);
-          }
-
-          .weo-nav-links a {
-            width: 100%;
-            padding: var(--weo-space-sm) var(--weo-space-md);
-          }
-
-          .weo-nav-toggle {
-            display: flex;
-            min-width: 44px;
-            min-height: 44px;
-          }
-        }
-
-        /* Header */
-        .page-header {
-            margin-bottom: var(--weo-space-xl);
-        }
-        
-        .page-title {
-            font-size: 1.75rem;
-            font-weight: 700;
-            color: var(--text-primary);
-            letter-spacing: -0.02em;
-            margin-bottom: var(--weo-space-xs);
-        }
-        
-        .page-subtitle {
-            font-size: 0.9375rem;
-            color: var(--text-tertiary);
-        }
-        
-        /* Zone Labels */
-
-        .section {
-            margin-bottom: var(--weo-space-xl);
-        }
-        
-        .section-label {
-            font-family: var(--weo-font-mono, 'Geist Mono', 'Fira Code', 'Consolas', monospace);
-            font-size: 0.6875rem;
-            font-weight: 600;
-            color: var(--text-muted);
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            margin-bottom: var(--weo-space-sm);
-        }
-        
-        /* Separation Note */
-
-        .page-footer {
-            margin-top: var(--weo-space-2xl);
-            padding-top: var(--weo-space-lg);
-            border-top: 1px solid var(--border-primary);
-        }
-        
-        .footer-text {
-            font-size: 0.75rem;
-            color: var(--weo-text-muted);
-            line-height: 1.6;
-        }
-        .footer-version { text-align: right; font-family: var(--weo-font-mono, 'Geist Mono', monospace); font-size: 11px; opacity: 0.4; color: var(--weo-text-muted); margin-bottom: 8px; }
-        .footer-links { margin-top: 0.5rem; }
-        .footer-links a { color: var(--weo-text-muted); font-size: 0.75rem; text-decoration: none; transition: color 150ms ease; }
-        .footer-links a:hover { color: #3B82F6; }
-        
-        .footer-text a {
-            color: var(--text-tertiary);
-            text-decoration: none;
-        }
-        
-        .footer-text a:hover {
-            color: var(--accent-primary);
-        }
-
-    /* Badges and labels */
-    .meta-badge,
-    .doi-badge { font-weight: 580; letter-spacing: 0.04em; }
-
-    .weo-back-to-top {
-        position: fixed;
-        bottom: 2rem;
-        right: 2rem;
-        width: 40px;
-        height: 40px;
-        background: var(--weo-surface-raised, #1E293B);
-        border: 1px solid var(--weo-border-primary, #334155);
-        border-radius: var(--weo-radius-md, 8px);
-        color: #94A3B8;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        cursor: pointer;
-        opacity: 0;
-        pointer-events: none;
-        transition: opacity 200ms ease, color 150ms ease, border-color 150ms ease;
-        z-index: 100;
-        touch-action: manipulation;
-    }
-    .weo-back-to-top.visible { opacity: 1; pointer-events: auto; }
-    .weo-back-to-top:hover { color: #60a5fa; border-color: #60a5fa; }
-    @media (max-width: 768px) {
-        .weo-back-to-top { width: 36px; height: 36px; }
-        .weo-back-to-top.visible { opacity: 0.5; }
-    }
-
-        /* ===== Metrics surface ===== */
-        .caveat {
-            background: rgba(245, 158, 11, 0.07);
-            border: 1px solid rgba(245, 158, 11, 0.28);
-            border-left: 3px solid var(--accent-primary);
-            border-radius: var(--weo-radius-md);
-            padding: var(--weo-space-lg);
-            margin-bottom: var(--weo-space-2xl);
-        }
-        .caveat > summary {
-            cursor: pointer; list-style: none; font-weight: 600;
-            color: var(--accent-primary); font-size: 0.875rem;
-            letter-spacing: 0.02em; display: flex; align-items: center; gap: 0.5rem;
-        }
-        .caveat > summary::-webkit-details-marker { display: none; }
-        .caveat > summary::before {
-            content: "▾"; font-size: 0.75rem;
-            transition: transform var(--weo-duration-fast) var(--weo-ease-out);
-        }
-        .caveat:not([open]) > summary::before { transform: rotate(-90deg); }
-        .caveat p {
-            margin-top: var(--weo-space-md); color: var(--text-secondary);
-            font-size: 0.9375rem; line-height: 1.65;
-        }
-
-        .metric-block {
-            background: var(--weo-bg-card);
-            border: 1px solid var(--weo-border-primary);
-            border-radius: var(--weo-radius-lg);
-            padding: var(--weo-space-xl);
-            margin-bottom: var(--weo-space-xl);
-        }
-        .metric-name {
-            font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em;
-            color: var(--text-tertiary); margin-bottom: var(--weo-space-sm);
-        }
-        .metric-headline { display: flex; align-items: baseline; flex-wrap: wrap; gap: var(--weo-space-md); }
-        .metric-value {
-            font-family: var(--weo-font-mono); font-size: 3rem; font-weight: 600;
-            line-height: 1; color: var(--text-primary); letter-spacing: -0.02em;
-        }
-        .metric-frac { font-family: var(--weo-font-mono); font-size: 0.875rem; color: var(--text-muted); }
-        .band-badge {
-            font-size: 0.6875rem; text-transform: uppercase; letter-spacing: 0.08em;
-            padding: 4px 10px; border-radius: 999px;
-            background: rgba(59, 130, 246, 0.12); border: 1px solid rgba(59, 130, 246, 0.4);
-            color: var(--weo-accent-hover); font-weight: 600;
-        }
-
-        /* The null model carries the same visual weight as the headline: a same-sized
-           figure in the same mono face. The observed value is not interpretable on its
-           own, so it is never presented alone. */
-        .null-model {
-            margin-top: var(--weo-space-lg); padding-top: var(--weo-space-lg);
-            border-top: 1px solid var(--weo-border-subtle);
-            display: flex; align-items: baseline; flex-wrap: wrap; gap: var(--weo-space-md);
-        }
-        .null-model .metric-value { color: var(--text-secondary); }
-        .null-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-tertiary); }
-        .null-stat {
-            font-family: var(--weo-font-mono); font-size: 0.9375rem;
-            color: var(--weo-accent-teal); font-weight: 600;
-        }
-        .null-detail { font-size: 0.8125rem; color: var(--text-tertiary); line-height: 1.6; }
-
-        .interpretation {
-            margin-top: var(--weo-space-lg); font-size: 1rem; line-height: 1.7;
-            color: var(--text-secondary);
-        }
-        .interpretation .qualifier { color: var(--text-primary); font-weight: 600; }
-
-        .provenance {
-            margin-top: var(--weo-space-lg); font-family: var(--weo-font-mono);
-            font-size: 0.75rem; color: var(--text-muted); line-height: 1.6;
-        }
-        .fnote { font-size: 0.8125rem; color: var(--text-tertiary); line-height: 1.65; margin-top: var(--weo-space-md); }
-        .fnote a, .provenance a, .caption a, .series-epoch a { color: var(--weo-accent-hover); text-decoration: none; border-bottom: 1px solid rgba(96,165,250,0.35); }
-        .fnote a:hover, .provenance a:hover, .caption a:hover, .series-epoch a:hover { color: var(--weo-accent-teal); border-bottom-color: var(--weo-accent-teal); }
-
-        table.bands { width: 100%; border-collapse: collapse; margin-top: var(--weo-space-lg); font-size: 0.8125rem; }
-        table.bands th, table.bands td {
-            text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--weo-border-subtle);
-        }
-        table.bands th { color: var(--text-tertiary); font-weight: 600; text-transform: uppercase; font-size: 0.6875rem; letter-spacing: 0.08em; }
-        table.bands td { color: var(--text-secondary); }
-        table.bands tr.current td { color: var(--text-primary); font-weight: 600; }
-        table.bands tr.current td:first-child { border-left: 2px solid var(--weo-accent-primary); padding-left: 8px; }
-        .prov-tag {
-            display: inline-block; margin-top: var(--weo-space-sm); font-size: 0.6875rem;
-            text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent-primary);
-        }
-
-        /* ---- heat map ---- */
-        .toggle-group { display: flex; gap: 0; margin: var(--weo-space-lg) 0 var(--weo-space-md); flex-wrap: wrap; }
-        .toggle-btn {
-            background: var(--weo-bg-elevated); border: 1px solid var(--weo-border-subtle);
-            color: var(--text-tertiary); font-family: inherit; font-size: 0.75rem;
-            padding: 7px 14px; cursor: pointer; transition: all var(--weo-duration-fast) var(--weo-ease-out);
-        }
-        .toggle-btn:first-child { border-radius: var(--weo-radius-sm) 0 0 var(--weo-radius-sm); }
-        .toggle-btn:last-child { border-radius: 0 var(--weo-radius-sm) var(--weo-radius-sm) 0; border-left: none; }
-        .toggle-btn[aria-pressed="true"] {
-            background: var(--weo-accent-primary); border-color: var(--weo-accent-primary); color: #fff; font-weight: 600;
-        }
-        .toggle-btn:hover:not([aria-pressed="true"]) { color: var(--text-primary); border-color: var(--weo-accent-hover); }
-        /* Reserved width. The selected state is bold (deliberate, site register), and bold
-           text is wider — so selecting a view used to resize both buttons by 3-4px and
-           shove the "?" trigger sideways. Each button now also lays out an invisible copy
-           of its own label at font-weight 600, so its intrinsic width is permanently the
-           bold width and the weight swap is paint-only. Width comes from the label itself
-           via data-label, not a hardcoded px value, so it survives a copy change.
-           visibility: hidden keeps the duplicate out of the accessibility tree, so the
-           accessible name stays single. */
-        .toggle-btn::after {
-            content: attr(data-label);
-            display: block;
-            height: 0;
-            overflow: hidden;
-            visibility: hidden;
-            font-weight: 600;
-            white-space: nowrap;
-            pointer-events: none;
-        }
-
-        /* The table is the only thing that scrolls sideways; the page body never does. */
-        .mx-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 calc(-1 * var(--weo-space-sm)); padding: 0 var(--weo-space-sm); }
-        /* table-layout: fixed makes column widths content-independent — derived from the
-           header row alone, never from cell text. Without it the auto algorithm re-solves
-           the layout on every toggle, and "100%" being wider than "49" walked the columns
-           sideways (measured: 35px at 390px, 4px at 1280px). Widths now come from
-           .mx-corner + the equal share left over, so raw and row-normalised render on
-           identical geometry. */
-        table.mx {
-            table-layout: fixed; width: 100%; min-width: 552px;
-            border-collapse: separate; border-spacing: 2px; font-size: 0.75rem; margin: 0 auto;
-        }
-        /* Only the label column is pinned; the 11 cell columns take an equal share of what
-           remains, so the grid fills the container instead of overflowing it at desktop. */
-        .mx-corner { width: 150px; }
-        .mx th { font-weight: 500; color: var(--text-tertiary); }
-        .mx-col { vertical-align: bottom; padding-bottom: 6px; height: 96px; }
-        .mx-col span { display: block; writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; font-size: 0.6875rem; }
-        .mx-row {
-            text-align: right; padding-right: 10px; white-space: nowrap; font-size: 0.6875rem;
-            color: var(--text-secondary); max-width: 150px;
-        }
-        .mx-total { display: inline-block; margin-left: 8px; color: var(--text-muted); font-family: var(--weo-font-mono); font-size: 0.625rem; }
-        .mx-empty, .mx-empty-row .mx-row { color: var(--text-muted); font-style: italic; }
-        .mx-cell {
-            height: 34px; text-align: center; font-family: var(--weo-font-mono);
-            font-size: 0.75rem; border-radius: 3px; color: var(--text-secondary);
-        }
-        /* Binned, not linear: a linear ramp against the 49-count diagonal flattens every
-           cross-sector cell to invisibility (TCS §III.3.3 legibility requirement). Counts
-           are printed in every non-zero cell, so colour is never the only channel. */
-        .mx-cell.b0 { background: #212226; color: #55565C; }
-        .mx-cell.b1 { background: #1C3050; }
-        .mx-cell.b2 { background: #24466F; }
-        .mx-cell.b3 { background: #2C5D8F; color: #EAF2FB; }
-        .mx-cell.b4 { background: #3B82F6; color: #0B1220; font-weight: 600; }
-        .mx-cell.b5 { background: #7DB3FA; color: #0B1220; font-weight: 700; }
-
-        .legend { display: flex; align-items: center; gap: var(--weo-space-sm); flex-wrap: wrap; margin-top: var(--weo-space-md); font-size: 0.6875rem; color: var(--text-tertiary); }
-        .lg { padding: 3px 9px; border-radius: 3px; font-family: var(--weo-font-mono); }
-        .lg.b0 { background: #212226; color: #55565C; }
-        .lg.b1 { background: #1C3050; color: #E4E4E7; }
-        .lg.b2 { background: #24466F; color: #E4E4E7; }
-        .lg.b3 { background: #2C5D8F; color: #EAF2FB; }
-        .lg.b4 { background: #3B82F6; color: #0B1220; }
-        .lg.b5 { background: #7DB3FA; color: #0B1220; }
-
-        table.fn { width: 100%; border-collapse: collapse; margin-top: var(--weo-space-md); font-size: 0.8125rem; }
-        table.fn td { padding: 7px 10px; border-bottom: 1px solid var(--weo-border-subtle); color: var(--text-secondary); }
-        table.fn td.num { text-align: right; font-family: var(--weo-font-mono); color: var(--text-primary); }
-        table.fn td.mx-arrow { width: 24px; text-align: center; color: var(--weo-accent-hover); }
-        .caption { margin-top: var(--weo-space-md); font-size: 0.75rem; color: var(--text-muted); line-height: 1.6; }
-
-        /* ---- series (epoch-aware container; graph dormant) ---- */
-        .series { border-left: 2px solid var(--weo-border-subtle); padding-left: var(--weo-space-lg); margin-top: var(--weo-space-lg); }
-        .series-obs { position: relative; padding-bottom: var(--weo-space-md); }
-        .series-obs::before {
-            content: ""; position: absolute; left: calc(-1 * var(--weo-space-lg) - 6px); top: 6px;
-            width: 9px; height: 9px; border-radius: 50%;
-            background: var(--weo-accent-primary); box-shadow: 0 0 0 3px var(--weo-bg-primary);
-        }
-        .series-date { font-family: var(--weo-font-mono); font-size: 0.8125rem; color: var(--text-primary); }
-        .series-meta { font-size: 0.75rem; color: var(--text-tertiary); margin-top: 3px; }
-        .series-epoch { font-size: 0.6875rem; color: var(--text-muted); margin-top: 3px; font-family: var(--weo-font-mono); }
-        /* Epoch break marker — the labelled vertical rule a taxonomy revision inserts.
-           Dormant: no break exists inside the 11-category epoch. Rendering one is
-           `series.insertAdjacentHTML` with the <template> below; trends must be scoped
-           per epoch and never drawn across a marker. */
-        .epoch-break { position: relative; margin: var(--weo-space-md) 0; padding-left: var(--weo-space-sm); border-left: 2px dashed var(--accent-primary); }
-        .epoch-break-label { font-size: 0.6875rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent-primary); }
-
-        /* ---- tooltips (site pattern, ported from events.html) ----
-           Trigger is a real button so it is keyboard-reachable and tap-friendly;
-           the ::before pad guarantees a 44px touch target without changing layout.
-           Copy lives inline inside the trigger and is lifted into a single fixed
-           overlay on open, so the tooltip is never clipped by .mx-wrap's
-           overflow-x (see the overflow-x/popover clipping rule). */
-        .weo-info-trigger {
-            display: inline-flex; align-items: center; justify-content: center;
-            width: 15px; height: 15px; margin-left: 5px; padding: 0;
-            border: none; border-radius: 50%;
-            background: rgba(148, 163, 184, 0.18); color: #94A3B8;
-            font-family: inherit; font-size: 10px; font-weight: 700; line-height: 1;
-            cursor: pointer; position: relative; vertical-align: middle;
-            transition: all var(--weo-duration-fast) var(--weo-ease-out);
-            -webkit-tap-highlight-color: transparent; touch-action: manipulation;
-        }
-        .weo-info-trigger:hover { background: rgba(96, 165, 250, 0.3); color: var(--weo-accent-hover); transform: scale(1.1); }
-        .weo-info-trigger::before {
-            content: ''; position: absolute; top: 50%; left: 50%;
-            transform: translate(-50%, -50%); min-width: 44px; min-height: 44px;
-        }
-        .weo-info-trigger .weo-tooltip { display: none; }
-
-        #weo-tooltip-overlay {
-            position: fixed; background: var(--weo-bg-primary);
-            border: 1px solid #475569; border-radius: var(--weo-radius-md);
-            padding: 16px 18px; width: 350px; max-width: calc(100vw - 32px);
-            font-size: 13.5px; color: #CBD5E1; line-height: 1.65;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6); z-index: 10000;
-            opacity: 0; visibility: hidden; pointer-events: none;
-            transition: opacity var(--weo-duration-normal) var(--weo-ease-out), visibility var(--weo-duration-normal) var(--weo-ease-out);
-        }
-        #weo-tooltip-overlay.visible { opacity: 1; visibility: visible; pointer-events: auto; }
-        #weo-tooltip-overlay .weo-tooltip-title {
-            font-size: 12px; font-weight: 600; text-transform: uppercase;
-            letter-spacing: 0.05em; color: #94A3B8; margin-bottom: 10px;
-        }
-        #weo-tooltip-overlay .weo-tooltip-body { font-size: 13.5px; color: #CBD5E1; line-height: 1.65; }
-        #weo-tooltip-overlay .weo-tooltip-body strong { color: #F1F5F9; font-weight: 600; }
-        #weo-tooltip-overlay .weo-tooltip-body a { color: var(--weo-accent-hover); text-decoration: none; border-bottom: 1px solid rgba(96,165,250,0.35); }
-        #weo-tooltip-overlay .weo-tooltip-body a:hover { color: var(--weo-accent-teal); border-bottom-color: var(--weo-accent-teal); }
-        @media (max-width: 767px) {
-            #weo-tooltip-overlay { width: 310px; font-size: 12px; padding: 14px 16px; }
-        }
-
-        /* Toggle buttons carry their own trigger, so the group must not clip it. */
-        .toggle-group .weo-info-trigger { margin-left: 6px; }
-
-        @media (max-width: 767px) {
-            .metric-block { padding: var(--weo-space-lg); }
-            .metric-value { font-size: 2.25rem; }
-            table.mx { min-width: 492px; }
-            .mx-corner { width: 96px; }
-            .mx-row { max-width: 96px; white-space: normal; }
-            .mx-cell { height: 30px; }
-            /* Ride-along: the incidence number sat hard against the first cell column.
-               Adds one rhythm step (4px) on top of the row's 10px padding + 2px spacing. */
-            .mx-total { margin-right: var(--weo-space-xs); }
-            .null-model { flex-direction: column; gap: var(--weo-space-sm); }
-        }
-
-    
-        /* Ten-item nav: the tightened row is the base style above the hamburger
-           breakpoint, at every width. The constraint is the page's content column,
-           not the viewport — measured, the untightened ten-item row is 684px, wider
-           than the nav on several pages whatever the window size. Tightened it is
-           588px. The wordmark hides below 900px, and on the narrow-column pages at
-           every width (see the rule beside this block on those pages). */
+        /* Navigation */
+        .weo-nav { display: flex; align-items: center; justify-content: space-between; padding: var(--weo-space-md) 0; margin-bottom: var(--weo-space-xl); border-bottom: 1px solid var(--weo-border-primary); }
+        .weo-nav-brand { display: flex; align-items: center; gap: var(--weo-space-sm); text-decoration: none; color: var(--weo-text-primary); font-weight: 580; font-size: 0.875rem; transition: color var(--weo-duration-fast) var(--weo-ease-out); }
+        .weo-nav-brand:hover { color: #2DD4BF; text-decoration: none; }
+        .weo-nav-logo { height: 28px; display: flex; align-items: center; color: #2DD4BF; } .weo-nav-logo svg { display: block; }
+        .weo-nav-links { display: flex; align-items: center; gap: var(--weo-space-xs); }
+        .weo-nav-links a { padding: var(--weo-space-xs) var(--weo-space-sm); color: var(--weo-text-tertiary); text-decoration: none; font-size: 0.8125rem; font-weight: 500; border-radius: var(--weo-radius-sm); transition: all var(--weo-duration-fast) var(--weo-ease-out); }
+        .weo-nav-links a:hover { color: var(--weo-text-primary); background: rgba(59, 130, 246, 0.1); }
+        .weo-nav-links a.active { color: #2DD4BF; background: rgba(45, 212, 191, 0.1); }
+        .weo-nav-toggle { display: none; width: 32px; height: 32px; background: var(--weo-surface-overlay); border: 1px solid var(--weo-border-primary); border-radius: var(--weo-radius-sm); cursor: pointer; flex-direction: column; align-items: center; justify-content: center; gap: 4px; }
+        .weo-nav-toggle span { display: block; width: 16px; height: 2px; background: var(--weo-text-tertiary); border-radius: 1px; }
         @media (min-width: 768px) {
             .weo-nav-links { gap: 2px; }
             .weo-nav-links a { padding: 4px 6px; font-size: 0.75rem; }
         }
-        /* Narrow-column page: this nav is 632px, and the brand wordmark (224px) plus
-           the ten-item row (588px) needs 820px. The wordmark therefore hides at every
-           width above the hamburger here, not only below 900px; the WEO logo stays. */
-        @media (min-width: 768px) {
+        @media (min-width: 768px) and (max-width: 899px) {
             .weo-nav-brand > span:not(.weo-nav-logo) { display: none; }
         }
-</style>
-</head>
-<body>
-    <a href="#main-content" class="sr-only" id="skip-link">Skip to main content</a>
-    <div class="container" id="main-content">
+        @media (max-width: 767px) {
+            .weo-nav { position: relative; }
+            .weo-nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; background: rgba(15, 23, 42, 0.97); border: 1px solid rgba(96, 165, 250, 0.2); border-top: 2px solid rgba(96, 165, 250, 0.8); border-radius: var(--weo-radius-md); padding: var(--weo-space-sm); margin-top: var(--weo-space-sm); z-index: 100; box-shadow: 0 4px 24px rgba(0, 0, 0, 0.5); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+            .weo-nav-links.open { display: flex; }
+            .weo-nav-links a { width: 100%; padding: var(--weo-space-sm) var(--weo-space-md); }
+            .weo-nav-toggle { display: flex; min-width: 44px; min-height: 44px; }
+        }
 
-        <!-- Navigation -->
+        /* Footer */
+        footer { margin-top: var(--weo-space-2xl); padding-top: var(--weo-space-lg); border-top: 1px solid var(--weo-border-primary); }
+        .footer-text { font-size: 0.75rem; color: var(--weo-text-muted); line-height: 1.6; }
+        .footer-version { text-align: right; font-family: var(--weo-font-mono); font-size: 11px; color: var(--weo-text-muted); margin-bottom: var(--weo-space-sm); }
+        .footer-links { margin-top: 0.5rem; }
+        .footer-links a { color: var(--weo-text-muted); font-size: 0.75rem; }
+        .footer-links a:hover { color: #3B82F6; }
+
+
+        /* Publication container — wider than regular pages */
+        .pub-container {
+            max-width: 1200px;
+        }
+
+        /* Publication header */
+        .weo-pub-header {
+            margin-bottom: 2rem;
+            padding: 2rem;
+            background: var(--weo-surface-raised);
+            border: 1px solid var(--weo-border-primary);
+            border-radius: var(--weo-radius-lg);
+            box-shadow: 0 4px 24px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.03);
+        }
+
+        .weo-pub-title {
+            font-size: 1.75rem;
+            font-weight: 580;
+            color: var(--weo-text-primary);
+            letter-spacing: -0.02em;
+            margin-bottom: 0.75rem;
+        }
+
+        .weo-pub-meta {
+            font-size: 0.875rem;
+            color: var(--weo-text-tertiary);
+            margin-bottom: 1rem;
+        }
+
+        .meta-sep { margin: 0 0.5rem; color: var(--weo-text-muted); }
+
+        .weo-pub-actions {
+            display: flex;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .weo-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            border-radius: var(--weo-radius-md);
+            font-size: 0.875rem;
+            font-weight: 580;
+            text-decoration: none;
+            transition: all 150ms ease;
+        }
+
+        .weo-btn--primary {
+            background: var(--weo-accent-primary);
+            color: #fff;
+        }
+        .weo-btn--primary:hover { background: var(--weo-accent-hover); }
+
+        .weo-btn--secondary {
+            background: var(--weo-surface-overlay);
+            color: var(--weo-text-primary);
+            border: 1px solid var(--weo-border-primary);
+        }
+        .weo-btn--secondary:hover { background: var(--weo-border-primary); }
+
+        .weo-doi-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: var(--weo-font-mono);
+            font-size: 0.8125rem;
+            background: var(--weo-surface-overlay);
+            padding: 0.25rem 0.75rem;
+            border-radius: var(--weo-radius-sm);
+            margin-bottom: 0.75rem;
+        }
+
+        .doi-label {
+            font-weight: 580;
+            color: var(--weo-text-muted);
+            font-size: 0.6875rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+
+        .weo-doi-badge a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+        .weo-doi-badge a:hover { color: #60a5fa; text-decoration: underline; }
+
+        .doi-note {
+            color: var(--weo-text-muted);
+            font-size: 0.75rem;
+            font-family: var(--weo-font-sans);
+        }
+
+        .weo-version-history {
+            font-size: 0.8125rem;
+            color: var(--weo-text-tertiary);
+        }
+        .version-current { color: var(--weo-text-primary); font-weight: 580; }
+        .version-link { color: #60a5fa; text-decoration: none; }
+        .version-link:hover { color: #60a5fa; text-decoration: underline; }
+
+        /* Two-column layout */
+        .weo-pub-layout {
+            display: flex;
+            gap: 2rem;
+            align-items: flex-start;
+        }
+
+        /* Sticky ToC */
+        .weo-toc {
+            position: sticky;
+            top: 80px;
+            max-height: calc(100vh - 100px);
+            overflow-y: auto;
+            width: 260px;
+            flex-shrink: 0;
+            font-size: 0.8125rem;
+            border-right: 1px solid var(--weo-border-primary);
+            padding-right: 1rem;
+        }
+
+        .toc-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.75rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--weo-border-primary);
+        }
+
+        .toc-title {
+            font-size: 0.6875rem;
+            font-weight: 580;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--weo-text-muted);
+        }
+
+        .toc-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--weo-text-muted);
+            cursor: pointer;
+            font-size: 1rem;
+            padding: 0.25rem;
+        }
+
+        .toc-body {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .toc-body ul {
+            list-style: none;
+            padding-left: 0.75rem;
+            margin: 0;
+        }
+
+        .toc-body a {
+            display: block;
+            color: var(--weo-text-tertiary);
+            text-decoration: none;
+            padding: 0.2rem 0.5rem;
+            border-radius: var(--weo-radius-sm);
+            border-left: 2px solid transparent;
+            margin-bottom: 0.1rem;
+            transition: color 150ms ease, border-color 150ms ease;
+            font-size: 0.8rem;
+            line-height: 1.4;
+        }
+
+        .toc-body a:hover { color: var(--weo-text-primary); }
+
+        .toc-body a.active {
+            color: #60a5fa;
+            border-left: 2px solid #60a5fa;
+            padding-left: 0.5rem;
+        }
+
+        /* Methodology body */
+        .weo-methodology-body {
+            flex: 1;
+            min-width: 0;
+            font-family: var(--weo-font-sans);
+            font-weight: 380;
+            font-size: 1rem;
+            line-height: 1.65;
+            color: var(--weo-text-primary);
+            max-width: 52rem;
+        }
+
+        .weo-methodology-body h1 {
+            font-size: 1.75rem;
+            font-weight: 580;
+            margin-top: 3.5rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--weo-border-primary);
+            color: var(--weo-text-primary);
+            letter-spacing: -0.02em;
+        }
+
+        .weo-methodology-body h2 {
+            font-weight: 580;
+            font-size: 1.5rem;
+            margin-top: 3rem;
+            margin-bottom: 0.75rem;
+            color: var(--weo-text-primary);
+        }
+
+        .weo-methodology-body h3 {
+            font-weight: 560;
+            font-size: 1.25rem;
+            margin-top: 2rem;
+            margin-bottom: 0.5rem;
+            color: var(--weo-text-primary);
+        }
+
+        .weo-methodology-body h4 {
+            font-weight: 540;
+            font-size: 1.1rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--weo-text-secondary);
+        }
+
+        .weo-methodology-body p { margin-bottom: 1rem; }
+
+        .weo-methodology-body ul, .weo-methodology-body ol {
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .weo-methodology-body li { margin-bottom: 0.25rem; }
+
+        .weo-methodology-body strong { font-weight: 580; color: var(--weo-text-primary); }
+
+        .weo-methodology-body em { color: var(--weo-text-secondary); }
+
+        .weo-methodology-body a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+        .weo-methodology-body a:hover { color: #60a5fa; text-decoration: underline; }
+
+        .weo-methodology-body table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 1.5rem 0;
+            font-size: 0.875rem;
+            display: block;
+            overflow-x: auto;
+        }
+
+        .weo-methodology-body th {
+            background: var(--weo-surface-raised);
+            font-weight: 580;
+            text-align: left;
+            padding: 0.75rem;
+            border: 1px solid var(--weo-border-primary);
+        }
+
+        .weo-methodology-body td {
+            padding: 0.75rem;
+            border: 1px solid var(--weo-border-primary);
+            vertical-align: top;
+        }
+
+        .weo-methodology-body tr:nth-child(even) td {
+            background: rgba(255,255,255,0.02);
+        }
+
+        .weo-methodology-body code {
+            font-family: var(--weo-font-mono);
+            font-size: 0.875em;
+            background: rgba(255,255,255,0.06);
+            padding: 0.15em 0.35em;
+            border-radius: 4px;
+        }
+
+        .weo-methodology-body pre {
+            background: var(--weo-surface-raised);
+            border: 1px solid var(--weo-border-primary);
+            border-radius: var(--weo-radius-md);
+            padding: 1rem;
+            overflow-x: auto;
+            margin: 1.5rem 0;
+        }
+
+        .weo-methodology-body pre code {
+            background: none;
+            padding: 0;
+            font-size: 0.875rem;
+        }
+
+        .weo-methodology-body blockquote {
+            border-left: 3px solid var(--weo-border-subtle);
+            padding-left: 1rem;
+            color: var(--weo-text-secondary);
+            margin: 1rem 0;
+        }
+
+        .weo-methodology-body hr {
+            border: none;
+            border-top: 1px solid var(--weo-border-primary);
+            margin: 2rem 0;
+        }
+
+        /* Deep-link highlighting — permanent subtle background */
+        html { scroll-behavior: smooth; }
+        [id] { scroll-margin-top: 5ex; }
+
+        :target {
+            background-color: rgba(96, 165, 250, 0.10);
+            border-radius: 4px;
+            padding: 2px 0;
+        }
+
+        /* Span-based anchors: highlight the next sibling element */
+        span[id^="section-"]:target + h1,
+        span[id^="section-"]:target + h2,
+        span[id^="section-"]:target + h3,
+        span[id^="section-"]:target + h4,
+        span[id^="section-"]:target + p,
+        span[id^="section-"]:target + ul,
+        span[id^="section-"]:target + ol,
+        span[id^="section-"]:target + table,
+        span[id^="section-"]:target + div,
+        span[id^="section-"]:target + blockquote {
+            background-color: rgba(96, 165, 250, 0.10);
+            border-radius: 4px;
+        }
+
+        /* Span anchors inside list items: highlight the parent li */
+        li:has(> span[id^="section-"]:target) {
+            background-color: rgba(96, 165, 250, 0.10);
+            border-radius: 4px;
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .weo-pub-layout { flex-direction: column; }
+            .weo-toc {
+                position: static;
+                width: 100%;
+                max-height: 0;
+                overflow: hidden;
+                border-right: none;
+                border-bottom: 1px solid var(--weo-border-primary);
+                padding-right: 0;
+                padding-bottom: 0;
+                transition: max-height 300ms ease;
+            }
+            .weo-toc.toc-open {
+                max-height: 80vh;
+                overflow-y: auto;
+                padding-bottom: 1rem;
+            }
+            .toc-toggle { display: block; }
+            .weo-methodology-body { max-width: 100%; }
+            .weo-pub-title { font-size: 1.375rem; }
+            .pub-container { max-width: 100%; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+        }
+
+        /* Back to top */
+        .weo-back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 40px;
+            height: 40px;
+            background: var(--weo-surface-raised);
+            border: 1px solid var(--weo-border-primary);
+            border-radius: var(--weo-radius-md);
+            color: #94A3B8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 200ms ease, color 150ms ease, border-color 150ms ease;
+            z-index: 100;
+            touch-action: manipulation;
+        }
+        .weo-back-to-top.visible { opacity: 1; pointer-events: auto; }
+        .weo-back-to-top:hover { color: #60a5fa; border-color: #60a5fa; }
+        @media (max-width: 768px) {
+            .weo-back-to-top { width: 36px; height: 36px; }
+            .weo-back-to-top.visible { opacity: 0.5; }
+        }
+        .weo-mobile-top-link {
+            display: block;
+            text-align: center;
+            padding: 1rem;
+            color: #94A3B8;
+            font-size: 0.875rem;
+            text-decoration: none;
+            border-top: 1px solid var(--weo-border-primary);
+            margin-top: 2rem;
+        }
+
+        .weo-methodology-body a { overflow-wrap: anywhere; }
+        /* The badge carries both DOIs; it wraps rather than widening the page. */
+        .weo-doi-badge { flex-wrap: wrap; max-width: 100%; row-gap: 0.25rem; }
+
+        /* Every table scrolls inside its own container; the page body never does. */
+        .table-scroll {
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            margin: 1.5rem 0;
+            max-width: 100%;
+        }
+        /* Marker spans: an empty span highlights the element after it (rules
+           above) or, at the start of a list item, the item; a span that wraps a
+           sentence run highlights itself, line by line. */
+        .weo-methodology-body span[id^="section-"]:target:not(:empty) {
+            background-color: rgba(96, 165, 250, 0.10);
+            -webkit-box-decoration-break: clone;
+            box-decoration-break: clone;
+            padding: 2px 0;
+            border-radius: 4px;
+        }
+
+        .table-scroll-container { position: relative; margin: 1.5rem 0; }
+        .table-scroll-container > .table-scroll { margin: 0; }
+        .table-scroll-indicator {
+            position: absolute; top: 0; bottom: 0; width: 36px;
+            pointer-events: none; opacity: 0; z-index: 10;
+            display: flex; align-items: center; justify-content: center;
+            transition: opacity var(--weo-duration-slow) var(--weo-ease-out);
+        }
+        .table-scroll-indicator.visible { opacity: 1; }
+        .table-scroll-indicator.left { left: 0; background: linear-gradient(to right, rgba(15, 23, 42, 0.95) 0%, transparent 100%); }
+        .table-scroll-indicator.right { right: 0; background: linear-gradient(to left, rgba(15, 23, 42, 0.95) 0%, transparent 100%); }
+        .table-scroll-chevrons { font-size: 16px; color: rgba(148, 163, 184, 0.9); letter-spacing: -3px; animation: table-scroll-pulse 1.5s ease-in-out infinite; }
+        .table-scroll-indicator.left .table-scroll-chevrons { padding-left: 6px; }
+        .table-scroll-indicator.right .table-scroll-chevrons { padding-right: 6px; }
+        .table-scroll-indicator.left .table-scroll-chevrons::before { content: '‹‹‹'; }
+        .table-scroll-indicator.right .table-scroll-chevrons::before { content: '›››'; }
+        @keyframes table-scroll-pulse { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+
+        .weo-methodology-body .table-scroll table {
+            display: table;
+            margin: 0;
+        }
+        .weo-methodology-body .table-scroll--run table { min-width: 960px; }
+        .weo-methodology-body .table-scroll--run td,
+        .weo-methodology-body .table-scroll--run th { min-width: 7rem; }
+
+        /* "On this page": the list is static HTML, so it works without script.
+           Below 769px the header and toggle stay visible and the list collapses. */
+        .toc-body > ul > li > ul { margin-bottom: 0.25rem; }
+        .toc-body ul ul a { font-size: 0.75rem; }
+        @media (max-width: 768px) {
+            .weo-toc {
+                max-height: none;
+                overflow: visible;
+                padding-bottom: 0.75rem;
+                margin-bottom: 1rem;
+            }
+            .weo-toc .toc-header { margin-bottom: 0; border-bottom: none; }
+            .weo-toc .toc-body { display: none; }
+            .weo-toc.toc-open .toc-body {
+                display: block;
+                max-height: 70vh;
+                overflow-y: auto;
+                padding-top: 0.5rem;
+            }
+            .weo-toc.toc-open { max-height: none; }
+        }
+        a { color: var(--weo-accent-hover); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        /* The skip link shows when it is focused. */
+        #skip-link:focus { position: fixed; top: var(--weo-space-sm); left: var(--weo-space-sm); width: auto; height: auto; margin: 0; padding: var(--weo-space-sm) var(--weo-space-md); clip: auto; overflow: visible; white-space: nowrap; background: var(--weo-surface-raised); color: var(--weo-text-primary); border: 1px solid var(--weo-accent-teal); border-radius: var(--weo-radius-sm); font-size: 0.875rem; z-index: 10001; }
+        body { font-variant-numeric: tabular-nums; }
+        #main-content:target { background-color: transparent; }
+        .weo-methodology-body { --doc-measure: 33rem; }
+        .weo-methodology-body > p, .weo-methodology-body > ul, .weo-methodology-body > ol,
+        .weo-methodology-body > h1, .weo-methodology-body > h2, .weo-methodology-body > h3, .weo-methodology-body > h4,
+        .weo-methodology-body > .hd, .weo-methodology-body > hr, .weo-methodology-body > blockquote { max-width: var(--doc-measure); }
+        .hd { display: flex; align-items: flex-start; gap: 8px; }
+        .weo-methodology-body .hd > h2, .weo-methodology-body .hd > h3, .weo-methodology-body .hd > h4, .weo-methodology-body .hd > p { margin: 0; min-width: 0; }
+        .hd-h2 { margin: 3rem 0 0.75rem; }
+        .hd-h3 { margin: 2rem 0 0.5rem; }
+        .hd-h4 { margin: 1.5rem 0 0.5rem; }
+        .hd-p { margin: 0 0 1rem; }
+        .hd-h2 .addr { margin-top: 6px; }
+        .hd-h3 .addr, .hd-h4 .addr, .hd-p .addr { margin-top: 2px; }
+        .addr { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; flex-shrink: 0; padding: 0; border: 1px solid var(--weo-border-primary); border-radius: 4px; background: transparent; color: var(--weo-text-tertiary); font: 580 13px/1 var(--weo-font-mono); cursor: pointer; }
+        .addr:hover, .addr[aria-expanded="true"] { color: #60a5fa; border-color: #60a5fa; }
+        #panel { position: absolute; z-index: 150; left: 0; top: 0; width: 440px; max-width: calc(100vw - 32px); max-height: 70vh; overflow: auto; background: var(--weo-surface-base); border: 1px solid var(--weo-border-subtle); border-radius: 8px; padding: 12px 16px 16px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6); font-size: 14px; line-height: 1.6; color: var(--weo-text-secondary); }
+        #panel[hidden] { display: none; }
+        #panel a { color: #60a5fa; text-decoration: none; overflow-wrap: anywhere; }
+        #panel a:hover { text-decoration: underline; }
+        .panel-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--weo-border-primary); }
+        .panel-title { font-size: 14px; font-weight: 580; color: var(--weo-text-primary); line-height: 1.4; padding-top: 4px; overflow-wrap: anywhere; }
+        .panel-title a { display: inline-block; min-height: 24px; }
+        .panel-x { width: 32px; height: 32px; flex-shrink: 0; border: 1px solid var(--weo-border-primary); border-radius: 4px; background: transparent; color: var(--weo-text-secondary); font-size: 18px; line-height: 1; cursor: pointer; }
+        .panel-x:hover { color: var(--weo-text-primary); border-color: var(--weo-border-subtle); }
+        #panelBody p { margin-bottom: 8px; }
+        #panelBody ul, #panelBody ol { padding-left: 1.25rem; margin-bottom: 8px; }
+        #panelBody p:last-child { margin-bottom: 0; }
+        #panelBody strong { font-weight: 580; color: var(--weo-text-primary); }
+        .cite-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; align-items: start; padding: 8px 0; border-bottom: 1px solid var(--weo-border-primary); }
+        .cite dt { grid-column: 1 / -1; font: 580 11px var(--weo-font-mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--weo-text-tertiary); }
+        .cite dd { font-size: 13px; color: var(--weo-text-secondary); overflow-wrap: anywhere; min-width: 0; }
+        .cite .mono { font-family: var(--weo-font-mono); font-size: 12px; line-height: 1.7; }
+        .cite-lead { color: var(--weo-text-tertiary); }
+        .cite-btn { font-family: inherit; font-size: 12px; font-weight: 500; color: var(--weo-text-secondary); background: transparent; border: 1px solid var(--weo-border-subtle); border-radius: 4px; min-height: 28px; padding: 4px 12px; cursor: pointer; }
+        .cite-btn:hover { color: var(--weo-text-primary); background: var(--weo-surface-overlay); }
+        .cite-status { font-size: 12px; color: var(--weo-accent-teal); min-height: 1.6em; margin-top: 4px; }
+        .weo-methodology-body .table-scroll[tabindex]:focus-visible { outline: 2px solid var(--weo-focus-ring); outline-offset: 2px; }
+        .phone-bar { display: none; }
+        @media (max-width: 640px) {
+            .phone-bar { display: flex; gap: var(--weo-space-sm); position: fixed; left: 0; right: 0; bottom: 0; z-index: 95; padding: var(--weo-space-sm) var(--weo-space-md) max(var(--weo-space-sm), env(safe-area-inset-bottom)); background: var(--weo-surface-base); border-top: 1px solid var(--weo-border-primary); }
+            .pb-btn { flex: 1 1 0; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: var(--weo-space-sm); font-family: inherit; font-size: 0.875rem; font-weight: 500; color: var(--weo-text-secondary); background: transparent; border: 1px solid var(--weo-border-subtle); border-radius: var(--weo-radius-md); cursor: pointer; }
+            html.has-phone-bar body { padding-bottom: 76px; }
+            html.has-phone-bar .weo-toc { display: none; }
+            html.has-phone-bar .weo-back-to-top { bottom: calc(76px + 1rem); }
+            .footer-version { text-align: left; margin-bottom: var(--weo-space-md); }
+        }
+        .sheet-back { position: fixed; inset: 0; z-index: 199; background: rgba(15, 23, 42, 0.6); }
+        .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 200; max-height: 85vh; display: flex; flex-direction: column; overflow: hidden; background: var(--weo-surface-raised); border-top: 1px solid var(--weo-border-subtle); border-radius: var(--weo-radius-lg) var(--weo-radius-lg) 0 0; }
+        .sheet-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: var(--weo-space-md) var(--weo-space-md) 0; }
+        .sheet-body:last-child { padding-bottom: max(var(--weo-space-md), env(safe-area-inset-bottom)); }
+        .sheet:focus { outline: none; }
+        .sheet:focus-visible { outline: 2px solid var(--weo-focus-ring); outline-offset: -2px; }
+        .sheet-links { display: grid; }
+        .sheet-links a { display: flex; align-items: center; min-height: 44px; padding: 0 var(--weo-space-sm); font-size: 0.9375rem; border-bottom: 1px solid var(--weo-border-primary); }
+        .sheet-links a:last-child { border-bottom: none; }
+        .sheet-links a.sheet-sub { padding-left: var(--weo-space-lg); font-size: 0.875rem; }
+        @media (max-width: 640px) {
+            .weo-methodology-body .table-scroll table.stack, .weo-methodology-body table.stack tbody, .weo-methodology-body table.stack tr, .weo-methodology-body table.stack td { display: block; }
+            .weo-methodology-body table.stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+            .weo-methodology-body table.stack tr { border: 1px solid var(--weo-border-primary); border-radius: 8px; margin-bottom: 12px; padding: 4px 0; background: var(--weo-surface-raised); }
+            .weo-methodology-body table.stack td { border: 0; padding: 8px 12px; }
+            .weo-methodology-body table.stack tr:nth-child(even) td { background: none; }
+            .weo-methodology-body table.stack td::before { display: block; font-size: 11px; font-weight: 580; text-transform: uppercase; letter-spacing: 0.06em; color: var(--weo-text-tertiary); margin-bottom: 2px; content: attr(data-label); content: attr(data-label) / ""; }
+        }
+        @media print {
+            :root { --weo-surface-base: #FFFFFF; --weo-surface-raised: #FFFFFF; --weo-surface-overlay: #F1F5F9; --weo-surface-alt: #FFFFFF; --weo-border-primary: #CBD5E1; --weo-border-subtle: #94A3B8; --weo-text-primary: #0F172A; --weo-text-secondary: #1E293B; --weo-text-tertiary: #334155; --weo-text-muted: #475569; --weo-accent-hover: #1D4ED8; --weo-accent-teal: #0F766E; --ccr-icon: #1D4ED8; --ccr-icon-off: #64748B; }
+            body { background: #FFFFFF; color: #0F172A; }
+            .container { max-width: none; padding: 0; }
+            .weo-nav, .ccr-filters, .filters-toggle, .legend-phone, .li-chips, .ch-filter-note, .scroll-cue, .link-button, .dl-btn, .weo-back-to-top, #weo-tooltip-overlay, #skip-link, .weo-info-trigger, button:not(.ch-btn):not(.chl-btn):not(.rec-toggle) { display: none !important; }
+            .card, .publication-card--weo, .tile, .rec-card, .trust-item, .li, .sub-block, .coverage { box-shadow: none !important; background: #FFFFFF !important; }
+            .op-wordmark, .chl-name { color: #0F172A; }
+            .table-wrap { overflow: visible; }
+            .record[open] .li-list > li { display: list-item !important; }
+            .rec-entries > .rec-entry[hidden] { display: block !important; }
+            .li, .term, .evidence-list li { break-inside: avoid; }
+        }
+</style>
+    <style>
+        /* The short pages: one column of text, about 75 characters wide */
+        .weo-methodology-body.plain-page { --doc-measure: 37.5rem; max-width: none; }
+        .plain-page > h1:first-child { margin-top: 1rem; }
+        .plain-page h2 { font-size: 1.25rem; margin-top: 2rem; }
+        .plain-page p, .plain-page li { overflow-wrap: break-word; }
+        .plain-page p a, .plain-page li a { text-decoration: underline; text-underline-offset: 2px; }
+        .plain-page .updated { font-size: 0.875rem; color: var(--weo-text-tertiary); }
+        .plain-page .entry { max-width: calc(var(--doc-measure) + 3rem + 2px); margin: 0 0 1.5rem; padding: 1.25rem 1.5rem; background: var(--weo-surface-raised); border: 1px solid var(--weo-border-primary); border-radius: var(--weo-radius-lg); box-shadow: 0 4px 24px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.03); }
+        .plain-page .entry h2:first-child { margin-top: 0; }
+        .plain-page .entry > :last-child { margin-bottom: 0; }
+        .plain-page .page-links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+        .plain-page .page-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0.5rem 1rem; font-size: 0.875rem; font-weight: 580; color: var(--weo-text-primary); text-decoration: none; background: var(--weo-surface-overlay); border: 1px solid var(--weo-border-subtle); border-radius: var(--weo-radius-md); }
+        .plain-page .page-links a:hover { color: var(--weo-text-primary); background: var(--weo-border-subtle); }
+    </style>
+    <noscript><style>@media (max-width: 767px) { .weo-nav { flex-wrap: wrap; } .weo-nav-links { display: flex; position: static; } .weo-nav-toggle { display: none; } }</style></noscript>
+</head>
+<body id="top">
+    <a href="#main-content" class="sr-only" id="skip-link">Skip to main content</a>
+    <div class="container pub-container">
+
         <nav class="weo-nav">
-          <a href="/" class="weo-nav-brand" aria-label="Warmth Engine Observatory">
+          <a href="/" class="weo-nav-brand" aria-label="Warmth Engine">
             <span class="weo-nav-logo"><svg viewBox="52 116 408 280" width="40.8" height="28" fill="currentColor" aria-hidden="true" focusable="false"><rect x="92" y="156" width="328" height="40" rx="20"/><rect x="92" y="236" width="151" height="40" rx="20"/><rect x="92" y="316" width="232" height="40" rx="20"/><circle cx="392" cy="256" r="28"/></svg></span>
-            <span>Warmth Engine Observatory</span>
+            <span>Warmth Engine</span>
           </a>
           <button class="weo-nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
             <span></span>
@@ -712,186 +733,21 @@
             <span></span>
           </button>
           <div class="weo-nav-links" id="navLinks">
-            <a href="/">Map</a>
-            <a href="/atlas.html">Atlas</a>
-            <a href="/events.html">Events</a>
-            <a href="/profiles/">Profiles</a>
-            <a href="/blocs.html">Blocs</a>
-            <a href="/commitments/">Commitments</a>
+            <a href="/commitments/">Compute Commitment Register</a>
             <a href="/methodology.html">Methodology</a>
-            <a href="/research.html" class="active">Research</a>
             <a href="/about.html">About</a>
-            <a href="/support.html">Support</a>
           </div>
         </nav>
 
-        <!-- Header -->
-        <header class="page-header">
-            <h1 class="page-title">Coordination Metrics</h1>
-            <p class="page-subtitle">Quantitative baseline &middot; 28 July 2026 &middot; 192 events / 150 CCs</p>
-        </header>
-
-        <!-- Work-title convention: an un-linked "Towards Coordination Science" is wrapped in
-             <em> (standard work-title italics); where the title is already a hyperlink the link
-             affordance carries it and no <em> is added — the site sets no font-style on links.
-             "the Methodology Manual" is an institutional reference and is never italicised.
-             These <em> spans are the designated placeholder anchors for the D1b self-hosting
-             deep links: swap <em>…</em> for <a href="…"> when the self-hosted edition lands. -->
-        <details class="caveat" open>
-            <summary>Pre-operational baseline &mdash; read first</summary>
-            <p>Pre-operational baseline. The WEO database has not yet reached operational threshold (historic backfill in progress; entry sequence reflects research workflow rather than event occurrence — see the <em>Towards Coordination Science</em> paper). Values are dated observations of the documented connection network as constructed to the stated baseline, not measurements of the coordination landscape. The null-model comparison contextualises the observed value against the corpus's own composition.</p>
-        </details>
-
-        <!-- ============ CSTF ============ -->
-        <div class="section-label">Cross-Sector Transmission</div>
-        <section class="metric-block" id="cstf">
-            <div class="metric-name">Cross-Sector Transmission Frequency</div>
-            <div class="metric-headline">
-                <span class="metric-value" data-hy="cstf-value">0.127</span>
-                <span class="metric-frac" data-hy="cstf-frac">19 of 150 connections cross an industry boundary</span>
-                <span class="band-badge"><span data-hy="band-badge">Lower range (&lt;0.30, provisional band)</span><button type="button" class="weo-info-trigger" aria-label="About provisional bands">?<span class="weo-tooltip"><span class="weo-tooltip-title">Provisional band</span><span class="weo-tooltip-body">Starting bands set in <em>Towards Coordination Science</em> prior to data; reviewed against accumulated observations at operational threshold.</span></span></button></span>
-            </div>
-
-            <div class="null-model">
-                <div>
-                    <div class="null-label">Expected under random tag assignment</div>
-                    <span class="metric-value" data-hy="null-expected">0.766</span>
-                </div>
-                <div>
-                    <div class="null-label">Same-industry enrichment</div>
-                    <!-- The tooltip states the MECHANISM and is deliberately static — the live
-                         figures sit in the elements beside it and hydrate there. A tooltip that
-                         restated the numbers would be a second place for them to go stale. -->
-                    <span class="null-stat"><span data-hy="enrichment">3.7&times; the expected rate</span><button type="button" class="weo-info-trigger" aria-label="How the enrichment figure is derived">?<span class="weo-tooltip"><span class="weo-tooltip-title">Same-industry enrichment</span><span class="weo-tooltip-body">Expected = the same-industry share random label-shuffling would produce given the corpus&rsquo;s own industry mix. Enrichment = observed same-industry share &divide; expected share. Significance: the share of 100,000 random shuffles matching or exceeding the observed value.</span></span></button></span>
-                    <div class="null-detail" data-hy="null-detail">87.3% observed vs 23.4% expected &middot;
-                    <em>p</em> &le; 10<sup>&minus;5</sup>, 100,000-permutation test</div>
-                </div>
-            </div>
-
-            <p class="interpretation">Documented coordination connections overwhelmingly form within
-            industry boundaries <span class="qualifier">in the documented record</span>; the cross-sector
-            share is far below what the corpus&rsquo;s own industry composition would produce at random.</p>
-
-            <p class="fnote">Documentation accessibility is itself sector-asymmetric &mdash; under the
-            coverage-confidence framework<button type="button" class="weo-info-trigger" aria-label="About the coverage-confidence framework">?<span class="weo-tooltip"><span class="weo-tooltip-title">Coverage-confidence framework</span><span class="weo-tooltip-body">WEO grades how documentable each domain is; Security is graded medium/low because classification suppresses public documentation. Domain grades: the Coverage Confidence panel on the <a href="/events.html#cov-panel" target="_blank" rel="noopener">events page</a> &middot; methodological basis: <a href="/research/methodology/manual/#section-4-11" target="_blank" rel="noopener">the Methodology Manual&rsquo;s structural visibility asymmetry provision</a>.</span></span></button>
-            the Security domain is graded medium/low, and is additionally constrained by national security
-            classification across all blocs. A within-industry concentration in the documented record is
-            therefore not, on its own, evidence of a within-industry concentration in the world.
-            Connection discovery itself also begins from events that appear related, and apparent
-            relatedness correlates with shared industry &mdash; so some portion of the same-industry
-            concentration may reflect how connections are found rather than how coordination is structured.
-            Each connection is individually evidence-qualified, so cross-sector counts are conservative
-            floors; the concentration figure describes the documented network as constructed and searched.</p>
-
-            <table class="bands" data-hy="bands">
-                <thead><tr><th>Band</th><th>Range</th><th>Status</th></tr></thead>
-                <tbody>
-                    <tr data-band="upper"><td>Upper</td><td>&gt; 0.60</td><td>&mdash;</td></tr>
-                    <tr data-band="mid"><td>Mid</td><td>0.30 &ndash; 0.60</td><td>&mdash;</td></tr>
-                    <tr data-band="lower" class="current"><td>Lower</td><td>&lt; 0.30</td><td>Observed at this baseline</td></tr>
-                </tbody>
-            </table>
-            <span class="prov-tag">Provisional &mdash; calibration review at operational threshold</span>
-
-            <p class="provenance">Baseline: computed against the 150-CC corpus, 28 July 2026 &middot; methodology: <a href="https://doi.org/10.5281/zenodo.18427584" target="_blank" rel="noopener noreferrer">Towards Coordination Science</a></p>
-            <p class="provenance" data-hy="current-figures">Current figures: computed against the 150-CC corpus as at 28 July 2026 &mdash; recomputed and appended to the observation series at every corpus deployment.</p>
-        </section>
-
-        <!-- ============ MATRIX ============ -->
-        <div class="section-label">Transmission Matrix</div>
-        <section class="metric-block" id="matrix">
-            <div class="metric-name">Cross-Sector Transmission Matrix</div>
-
-            <div class="toggle-group" role="group" aria-label="Matrix view">
-                <button class="toggle-btn" id="btnRaw" type="button" aria-pressed="true" data-label="Raw counts">Raw counts</button>
-                <button class="toggle-btn" id="btnNorm" type="button" aria-pressed="false" data-label="Row-normalised">Row-normalised</button>
-                <button type="button" class="weo-info-trigger" aria-label="About the raw and row-normalised views">?<span class="weo-tooltip"><span class="weo-tooltip-title">Matrix views</span><span class="weo-tooltip-body"><strong>Raw counts:</strong> how many connections link each pair of industries. <strong>Row-normalised:</strong> of all connections involving the row industry, the share going to each column industry &mdash; reveals each industry&rsquo;s pattern regardless of its size.</span></span></button>
-            </div>
-
-            <div class="mx-wrap">
-<table class="mx" id="mx" data-hy="matrix"><thead><tr><th scope="col" class="mx-corner">Industry</th><th scope="col" class="mx-col"><span>Semiconductors</span></th><th scope="col" class="mx-col"><span>Cloud &amp; Data Centres</span></th><th scope="col" class="mx-col"><span>AI Software</span></th><th scope="col" class="mx-col"><span>Defence</span></th><th scope="col" class="mx-col"><span>Energy</span></th><th scope="col" class="mx-col"><span>Financial Services</span></th><th scope="col" class="mx-col"><span>Mining</span></th><th scope="col" class="mx-col mx-empty"><span>Trade &amp; Logistics</span></th><th scope="col" class="mx-col mx-empty"><span>Automotive</span></th><th scope="col" class="mx-col mx-empty"><span>Quantum</span></th><th scope="col" class="mx-col mx-empty"><span>Telecoms</span></th></tr></thead><tbody><tr><th scope="row" class="mx-row">Semiconductors<span class="mx-total">30</span></th><td class="mx-cell b5" data-raw="27" data-norm="90%" data-normbin="5" title="Semiconductors &#8596; Semiconductors: 27">27</td><td class="mx-cell b1" data-raw="1" data-norm="3%" data-normbin="1" title="Semiconductors &#8596; Cloud &amp; Data Centres: 1">1</td><td class="mx-cell b1" data-raw="1" data-norm="3%" data-normbin="1" title="Semiconductors &#8596; AI Software: 1">1</td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Semiconductors &#8596; Defence: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Semiconductors &#8596; Energy: 0"></td><td class="mx-cell b1" data-raw="1" data-norm="3%" data-normbin="1" title="Semiconductors &#8596; Financial Services: 1">1</td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Semiconductors &#8596; Mining: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Semiconductors &#8596; Trade &amp; Logistics: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Semiconductors &#8596; Automotive: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Semiconductors &#8596; Quantum: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Semiconductors &#8596; Telecoms: 0"></td></tr><tr><th scope="row" class="mx-row">Cloud &amp; Data Centres<span class="mx-total">62</span></th><td class="mx-cell b1" data-raw="1" data-norm="2%" data-normbin="1" title="Cloud &amp; Data Centres &#8596; Semiconductors: 1">1</td><td class="mx-cell b5" data-raw="49" data-norm="79%" data-normbin="5" title="Cloud &amp; Data Centres &#8596; Cloud &amp; Data Centres: 49">49</td><td class="mx-cell b3" data-raw="6" data-norm="10%" data-normbin="2" title="Cloud &amp; Data Centres &#8596; AI Software: 6">6</td><td class="mx-cell b2" data-raw="4" data-norm="6%" data-normbin="2" title="Cloud &amp; Data Centres &#8596; Defence: 4">4</td><td class="mx-cell b1" data-raw="1" data-norm="2%" data-normbin="1" title="Cloud &amp; Data Centres &#8596; Energy: 1">1</td><td class="mx-cell b1" data-raw="1" data-norm="2%" data-normbin="1" title="Cloud &amp; Data Centres &#8596; Financial Services: 1">1</td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Cloud &amp; Data Centres &#8596; Mining: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Cloud &amp; Data Centres &#8596; Trade &amp; Logistics: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Cloud &amp; Data Centres &#8596; Automotive: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Cloud &amp; Data Centres &#8596; Quantum: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Cloud &amp; Data Centres &#8596; Telecoms: 0"></td></tr><tr><th scope="row" class="mx-row">AI Software<span class="mx-total">51</span></th><td class="mx-cell b1" data-raw="1" data-norm="2%" data-normbin="1" title="AI Software &#8596; Semiconductors: 1">1</td><td class="mx-cell b3" data-raw="6" data-norm="12%" data-normbin="2" title="AI Software &#8596; Cloud &amp; Data Centres: 6">6</td><td class="mx-cell b5" data-raw="40" data-norm="78%" data-normbin="5" title="AI Software &#8596; AI Software: 40">40</td><td class="mx-cell b2" data-raw="4" data-norm="8%" data-normbin="2" title="AI Software &#8596; Defence: 4">4</td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="AI Software &#8596; Energy: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="AI Software &#8596; Financial Services: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="AI Software &#8596; Mining: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="AI Software &#8596; Trade &amp; Logistics: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="AI Software &#8596; Automotive: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="AI Software &#8596; Quantum: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="AI Software &#8596; Telecoms: 0"></td></tr><tr><th scope="row" class="mx-row">Defence<span class="mx-total">11</span></th><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Defence &#8596; Semiconductors: 0"></td><td class="mx-cell b2" data-raw="4" data-norm="36%" data-normbin="4" title="Defence &#8596; Cloud &amp; Data Centres: 4">4</td><td class="mx-cell b2" data-raw="4" data-norm="36%" data-normbin="4" title="Defence &#8596; AI Software: 4">4</td><td class="mx-cell b2" data-raw="3" data-norm="27%" data-normbin="3" title="Defence &#8596; Defence: 3">3</td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Defence &#8596; Energy: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Defence &#8596; Financial Services: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Defence &#8596; Mining: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Defence &#8596; Trade &amp; Logistics: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Defence &#8596; Automotive: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Defence &#8596; Quantum: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Defence &#8596; Telecoms: 0"></td></tr><tr><th scope="row" class="mx-row">Energy<span class="mx-total">10</span></th><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Energy &#8596; Semiconductors: 0"></td><td class="mx-cell b1" data-raw="1" data-norm="10%" data-normbin="2" title="Energy &#8596; Cloud &amp; Data Centres: 1">1</td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Energy &#8596; AI Software: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Energy &#8596; Defence: 0"></td><td class="mx-cell b3" data-raw="9" data-norm="90%" data-normbin="5" title="Energy &#8596; Energy: 9">9</td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Energy &#8596; Financial Services: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Energy &#8596; Mining: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Energy &#8596; Trade &amp; Logistics: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Energy &#8596; Automotive: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Energy &#8596; Quantum: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Energy &#8596; Telecoms: 0"></td></tr><tr><th scope="row" class="mx-row">Financial Services<span class="mx-total">3</span></th><td class="mx-cell b1" data-raw="1" data-norm="33%" data-normbin="4" title="Financial Services &#8596; Semiconductors: 1">1</td><td class="mx-cell b1" data-raw="1" data-norm="33%" data-normbin="4" title="Financial Services &#8596; Cloud &amp; Data Centres: 1">1</td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Financial Services &#8596; AI Software: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Financial Services &#8596; Defence: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Financial Services &#8596; Energy: 0"></td><td class="mx-cell b1" data-raw="1" data-norm="33%" data-normbin="4" title="Financial Services &#8596; Financial Services: 1">1</td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Financial Services &#8596; Mining: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Financial Services &#8596; Trade &amp; Logistics: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Financial Services &#8596; Automotive: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Financial Services &#8596; Quantum: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Financial Services &#8596; Telecoms: 0"></td></tr><tr><th scope="row" class="mx-row">Mining<span class="mx-total">2</span></th><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Mining &#8596; Semiconductors: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Mining &#8596; Cloud &amp; Data Centres: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Mining &#8596; AI Software: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Mining &#8596; Defence: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Mining &#8596; Energy: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Mining &#8596; Financial Services: 0"></td><td class="mx-cell b1" data-raw="2" data-norm="100%" data-normbin="5" title="Mining &#8596; Mining: 2">2</td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Mining &#8596; Trade &amp; Logistics: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Mining &#8596; Automotive: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Mining &#8596; Quantum: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="0%" data-normbin="0" title="Mining &#8596; Telecoms: 0"></td></tr><tr class="mx-empty-row"><th scope="row" class="mx-row">Trade &amp; Logistics<span class="mx-total">0</span></th><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Trade &amp; Logistics &#8596; Semiconductors: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Trade &amp; Logistics &#8596; Cloud &amp; Data Centres: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Trade &amp; Logistics &#8596; AI Software: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Trade &amp; Logistics &#8596; Defence: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Trade &amp; Logistics &#8596; Energy: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Trade &amp; Logistics &#8596; Financial Services: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Trade &amp; Logistics &#8596; Mining: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Trade &amp; Logistics &#8596; Trade &amp; Logistics: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Trade &amp; Logistics &#8596; Automotive: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Trade &amp; Logistics &#8596; Quantum: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Trade &amp; Logistics &#8596; Telecoms: 0"></td></tr><tr class="mx-empty-row"><th scope="row" class="mx-row">Automotive<span class="mx-total">0</span></th><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Automotive &#8596; Semiconductors: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Automotive &#8596; Cloud &amp; Data Centres: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Automotive &#8596; AI Software: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Automotive &#8596; Defence: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Automotive &#8596; Energy: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Automotive &#8596; Financial Services: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Automotive &#8596; Mining: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Automotive &#8596; Trade &amp; Logistics: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Automotive &#8596; Automotive: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Automotive &#8596; Quantum: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Automotive &#8596; Telecoms: 0"></td></tr><tr class="mx-empty-row"><th scope="row" class="mx-row">Quantum<span class="mx-total">0</span></th><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Quantum &#8596; Semiconductors: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Quantum &#8596; Cloud &amp; Data Centres: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Quantum &#8596; AI Software: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Quantum &#8596; Defence: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Quantum &#8596; Energy: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Quantum &#8596; Financial Services: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Quantum &#8596; Mining: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Quantum &#8596; Trade &amp; Logistics: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Quantum &#8596; Automotive: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Quantum &#8596; Quantum: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Quantum &#8596; Telecoms: 0"></td></tr><tr class="mx-empty-row"><th scope="row" class="mx-row">Telecoms<span class="mx-total">0</span></th><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Telecoms &#8596; Semiconductors: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Telecoms &#8596; Cloud &amp; Data Centres: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Telecoms &#8596; AI Software: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Telecoms &#8596; Defence: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Telecoms &#8596; Energy: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Telecoms &#8596; Financial Services: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Telecoms &#8596; Mining: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Telecoms &#8596; Trade &amp; Logistics: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Telecoms &#8596; Automotive: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Telecoms &#8596; Quantum: 0"></td><td class="mx-cell b0" data-raw="0" data-norm="—" data-normbin="0" title="Telecoms &#8596; Telecoms: 0"></td></tr></tbody></table>
-            </div>
-
-            <div class="legend" id="legend">
-                <span>Scale</span><span class="lg b0">0</span><span class="lg b1">1–2</span><span class="lg b2">3–4</span><span class="lg b3">5–9</span><span class="lg b4">10–24</span><span class="lg b5">25+</span>
-                <span style="color:var(--text-muted)">grouped, not proportional</span><button type="button" class="weo-info-trigger" aria-label="About the colour scale">?<span class="weo-tooltip"><span class="weo-tooltip-title">Scale</span><span class="weo-tooltip-body">Counts are grouped into bands so small cells stay visible next to the largest cell.</span></span></button>
-            </div>
-
-            <p class="fnote" data-hy="counting-note">Most connection types are mutual and are counted once per pair (123 of 150).
-            The 27 connections with a genuine direction are listed separately below, preserving their
-            from&rarr;to arrows.</p>
-
-            <table class="fn" data-hy="directed">
-                <tbody><tr><td>AI Software</td><td class="mx-arrow">&rarr;</td><td>AI Software</td><td class="num">15</td></tr><tr><td>Semiconductors</td><td class="mx-arrow">&rarr;</td><td>Semiconductors</td><td class="num">8</td></tr><tr><td>Cloud &amp; Data Centres</td><td class="mx-arrow">&rarr;</td><td>Cloud &amp; Data Centres</td><td class="num">2</td></tr><tr><td>Mining</td><td class="mx-arrow">&rarr;</td><td>Mining</td><td class="num">1</td></tr><tr><td>Semiconductors</td><td class="mx-arrow">&rarr;</td><td>Financial Services</td><td class="num">1</td></tr></tbody>
-            </table>
-
-            <p class="fnote"><strong>Reporting rule (provisional, from <em>Towards Coordination Science</em>):</strong> cells below 3 are displayed
-            but no finding is built on them &mdash; at counts this small a single correction could erase
-            the cell. Corridor language &mdash; a recurring transmission route between two industries &mdash;
-            is reserved for cells of 5 or more; at this baseline <span data-hy="corridor">exactly one
-            cross-sector corridor qualifies &mdash;
-            AI&nbsp;Software&nbsp;&harr;&nbsp;Cloud&nbsp;&amp;&nbsp;Data&nbsp;Centres, at 6</span>.</p>
-
-            <p class="fnote"><strong>Boundary condition.</strong> The <em>Towards Coordination Science</em> paper
-            recommends at least 150 connections before matrix-level interpretation. <span data-hy="boundary">The
-            corpus sits at exactly 150 &mdash; the recommendation floor is precisely met, not comfortably
-            cleared.</span></p>
-
-            <p class="fnote">All 11 categories render, including the four with no primary-tag incidence
-            (Trade & Logistics, Automotive, Quantum, Telecoms) &mdash; absence is information. Telecoms is never assigned
-            as primary by taxonomy design; its row is structurally empty.</p>
-
-            <p class="caption">Cross-sector transmission matrix, 28 July 2026 &middot; row order fixed to
-            the Methodology Manual&rsquo;s <a href="/research/methodology/manual/#section-7-3">11-category
-            industry taxonomy</a> &middot; row labels carry each industry&rsquo;s total connection incidence.</p>
-            <p class="provenance">Baseline: computed against the 150-CC corpus, 28 July 2026 &middot; methodology: <a href="https://doi.org/10.5281/zenodo.18427584" target="_blank" rel="noopener noreferrer">Towards Coordination Science</a></p>
-            <p class="provenance" data-hy="current-figures">Current figures: computed against the 150-CC corpus as at 28 July 2026 &mdash; recomputed and appended to the observation series at every corpus deployment.</p>
-        </section>
-
-        <!-- ============ SERIES ============ -->
-        <div class="section-label">Observation Series</div>
-        <section class="metric-block" id="series">
-            <div class="metric-name">Dated observations</div>
-            <p class="fnote" style="margin-top:0">Each deploy recomputes these metrics and appends a dated
-            observation. Values are comparable only within a taxonomy epoch: a revision to the industry
-            taxonomy breaks the series, and any trend must be scoped to a single epoch rather than drawn
-            across a break. Successive observations record whether documented coordination remains within
-            industry boundaries or increasingly crosses them as the corpus matures &mdash; the series
-            exists to answer that question, not to presume it.</p>
-
-            <div class="series" id="seriesList">
-                <div class="series-obs">
-                    <div class="series-date">2026-07-28</div>
-                    <div class="series-meta">CSTF 0.1267 &middot; null 0.7662
-                    &middot; 192 events / 150 CCs</div>
-                    <div class="series-epoch">epoch: the Methodology Manual&rsquo;s <a href="/research/methodology/manual/#section-7-3">11-category industry taxonomy</a></div>
-                </div>
-            </div>
-            <p class="caption" data-hy="series-caption">One observation on the series. The change-over-time graph ships when the
-            series carries enough observations to plot; this container and its epoch contract are already
-            in place.</p>
-            <p class="fnote">Machine-readable: <a href="/api/metrics">/api/metrics</a> &middot;
-            <a href="https://warmthengine.com/mcp">MCP</a> tool <code>get_metrics</code> &mdash;
-            the same stored observations, free on both tiers.</p>
-
-            <!-- Epoch break marker — dormant. A taxonomy revision inserts one of these
-                 between the last observation of the old epoch and the first of the new,
-                 after a bridging observation (same connection set, old tags vs new) has
-                 isolated the pure classification effect. -->
-            <template id="epochBreakTemplate">
-                <div class="epoch-break">
-                    <div class="epoch-break-label">Taxonomy revised: 11&rarr;N categories, Manual VX.Y</div>
-                </div>
-            </template>
-        </section>
-
-        <p class="fnote">Methodology:
-        <a href="https://doi.org/10.5281/zenodo.18427584">Towards Coordination Science</a>
-        (DOI 10.5281/zenodo.18427584).</p>
+        <main class="weo-methodology-body plain-page" id="main-content">
+                <h1>This page has closed</h1>
+                <p>The Warmth Engine Observatory, a Warmth Engine project, tracked AI infrastructure coordination dynamics across geopolitical blocs through verified events and the Coordination Connections between them. It was frozen on 30 December 2026, and this page closed on the same day. The Observatory's data is no longer maintained or served, and it is not being released. The Observatory's published methods are free to reuse and build on, with credit, and its papers are listed on About. Warmth Engine's work continues in the Compute Commitment Register, which is on the front page of warmthengine.com.</p>
+                <p class="page-links"><a href="/commitments/">Compute Commitment Register</a> <a href="/about.html">About</a></p>
+        </main>
 
         <footer class="page-footer">
-            <p class="footer-version">Methodology V1.5 &middot; WEO v1.5.0</p>
-            <p class="footer-text">&copy; 2026 Warmth Engine Observatory</p>
+            <p class="footer-version">Methodology V1.1 &middot; Warmth Engine v1.0.0 &middot; Epoch E2</p>
+            <p class="footer-text">&copy; 2026 Warmth Engine</p>
             <p class="footer-links"><a href="/legal.html">Privacy Policy &amp; Terms of Service</a></p>
             <p class="footer-links"><a href="https://warmthengine.com/mcp">MCP reference</a> &middot; <a href="/llms.txt">llms.txt</a></p>
         </footer>
@@ -899,500 +755,21 @@
     </div>
 
     <script>
-    /* =====================================================================
-       LIVE HYDRATION — /api/metrics
-       =====================================================================
-       The baked values in the HTML above are the 28 July 2026 BASELINE and are
-       the permanent static fallback. They are never refreshed by a deploy and
-       there is no deploy step that touches them: if this fetch fails, the page
-       still states a true, dated, citable baseline. On success every figure is
-       replaced by the newest stored observation.
-
-       Nothing is computed from the corpus here. Every number is read from the
-       stored observation that weo_deploy.py appended — the page, /api/metrics
-       and MCP get_metrics are three projections of one store, so they cannot
-       disagree. The only derivations are presentational arithmetic over that
-       observation (percentages, colour bins, band selection, the corridor
-       sentence), each of which is a pure function of the stored cells.
-
-       Interpretive prose is NOT hydrated. Only figures and the sentences that
-       are strict derivations of them (the corridor sentence) change.
-       ===================================================================== */
-    (function() {
-        'use strict';
-
-        // Canonical taxonomy names as stored → the short labels this page displays.
-        // An unmapped future category falls back to its canonical name rather than
-        // rendering blank, so a taxonomy revision degrades visibly, not silently.
-        var LABEL = {
-            'Semiconductors & Equipment': 'Semiconductors',
-            'Cloud, Data Centres & Connectivity Infrastructure': 'Cloud & Data Centres',
-            'AI Software & Platforms': 'AI Software',
-            'Defence & Aerospace': 'Defence',
-            'Energy & Power Infrastructure': 'Energy',
-            'Financial Services & Investment': 'Financial Services',
-            'Mining & Critical Minerals': 'Mining',
-            'Trade & Logistics': 'Trade & Logistics',
-            'Automotive & Manufacturing': 'Automotive',
-            'Quantum Computing Infrastructure': 'Quantum',
-            'Telecoms': 'Telecoms'
-        };
-        var lbl = function(n) { return LABEL[n] || n; };
-
-        // The taxonomy epoch string is an identifier, not a label: comparability
-        // depends on it. The known epoch gets the named, deep-linked form; any
-        // other value renders verbatim, because we cannot know its anchor.
-        var KNOWN_EPOCH = '11-category (Manual V1.5 Ch.7)';
-        var EPOCH_HTML = 'the Methodology Manual’s <a href="/research/methodology/manual/#section-7-3">11-category industry taxonomy</a>';
-
-        var $ = function(k) { return document.querySelector('[data-hy="' + k + '"]'); };
-        var esc = function(s) {
-            return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-        };
-        var pct = function(x) { return (x * 100).toFixed(1) + '%'; };
-
-        function rawBin(v) { return v === 0 ? 0 : v <= 2 ? 1 : v <= 4 ? 2 : v <= 9 ? 3 : v <= 24 ? 4 : 5; }
-        function normBin(p) { return p <= 0 ? 0 : p < 5 ? 1 : p < 15 ? 2 : p < 30 ? 3 : p < 60 ? 4 : 5; }
-
-        // "<=1e-5" → "≤ 10⁻⁵". Anything else renders as stored.
-        function pValue(p) {
-            var m = /^<=1e-(\d+)$/.exec(String(p));
-            return m ? '&le; 10<sup>&minus;' + m[1] + '</sup>' : esc(p);
-        }
-
-        function ccCount(obs) {
-            var m = /(\d+)\s*CCs/.exec(obs.corpus_state || '');
-            if (m) return parseInt(m[1], 10);
-            return obs.cstf_detail ? obs.cstf_detail.denominator : null;
-        }
-
-        function ukDate(iso) {
-            var p = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso));
-            if (!p) return iso;
-            var months = ['January','February','March','April','May','June',
-                          'July','August','September','October','November','December'];
-            return parseInt(p[3], 10) + ' ' + months[parseInt(p[2], 10) - 1] + ' ' + p[1];
-        }
-
-        // ---- CSTF card -------------------------------------------------
-        function hydrateCstf(obs) {
-            var v = obs.value;
-            if (typeof v === 'number') $('cstf-value').textContent = v.toFixed(3);
-
-            var d = obs.cstf_detail;
-            if (d && d.numerator != null && d.denominator != null) {
-                $('cstf-frac').textContent = d.numerator + ' of ' + d.denominator +
-                    ' connections cross an industry boundary';
-            }
-
-            if (typeof obs.null_expected === 'number') {
-                $('null-expected').textContent = obs.null_expected.toFixed(3);
-            }
-
-            var n = obs.null_detail;
-            if (n) {
-                if (typeof n.same_industry_enrichment === 'number') {
-                    $('enrichment').innerHTML = n.same_industry_enrichment.toFixed(1) +
-                        '&times; the expected rate';
-                }
-                var bits = [];
-                if (typeof n.observed_same_industry === 'number' && typeof n.expected_same_industry === 'number') {
-                    bits.push(pct(n.observed_same_industry) + ' observed vs ' +
-                              pct(n.expected_same_industry) + ' expected');
-                }
-                var tail = '<em>p</em> ' + pValue(n.p_value);
-                if (n.iterations) tail += ', ' + Number(n.iterations).toLocaleString('en-GB') + '-permutation test';
-                $('null-detail').innerHTML = bits.length ? bits.join('') + ' &middot;\n' + tail : tail;
-            }
-
-            // Band marker derived from the value against the published ranges —
-            // the table and the badge must agree, so both read this one result.
-            if (typeof v === 'number') {
-                var band = v > 0.60 ? 'upper' : v >= 0.30 ? 'mid' : 'lower';
-                // The badge is tighter-set than the table cell; keep it byte-identical to
-                // the baked fallback so hydrating never nudges the headline layout.
-                var badgeRange = { upper: '&gt;0.60', mid: '0.30&ndash;0.60', lower: '&lt;0.30' }[band];
-                var name = { upper: 'Upper', mid: 'Mid', lower: 'Lower' }[band];
-                var rows = document.querySelectorAll('[data-hy="bands"] tbody tr');
-                Array.prototype.forEach.call(rows, function(tr) {
-                    var isIt = tr.getAttribute('data-band') === band;
-                    tr.classList.toggle('current', isIt);
-                    tr.cells[2].textContent = isIt ? 'Observed at this baseline' : '—';
-                });
-                $('band-badge').innerHTML = name + ' range (' + badgeRange + ', provisional band)';
-            }
-        }
-
-        // ---- Matrix ----------------------------------------------------
-        function hydrateMatrix(obs) {
-            var m = obs.value;
-            if (!m || !Array.isArray(m.row_order) || !Array.isArray(m.cells_combined)) return false;
-
-            var order = m.row_order;
-            var incidence = m.incidence || {};
-            var grid = {};
-            m.cells_combined.forEach(function(c) {
-                var a = c.pair[0], b = c.pair[1];
-                (grid[a] = grid[a] || {})[b] = c.count;
-                (grid[b] = grid[b] || {})[a] = c.count;   // stored once per unordered pair
-            });
-
-            var head = '<thead><tr><th scope="col" class="mx-corner">Industry</th>';
-            order.forEach(function(col) {
-                var empty = !incidence[col];
-                head += '<th scope="col" class="mx-col' + (empty ? ' mx-empty' : '') + '"><span>' +
-                        esc(lbl(col)) + '</span></th>';
-            });
-            head += '</tr></thead>';
-
-            var body = '<tbody>';
-            order.forEach(function(row) {
-                var total = incidence[row] || 0;
-                body += '<tr' + (total ? '' : ' class="mx-empty-row"') + '>' +
-                        '<th scope="row" class="mx-row">' + esc(lbl(row)) +
-                        '<span class="mx-total">' + total + '</span></th>';
-                order.forEach(function(col) {
-                    var raw = (grid[row] && grid[row][col]) || 0;
-                    var p = total ? (raw / total) * 100 : 0;
-                    var normTxt = total ? Math.round(p) + '%' : '—';
-                    body += '<td class="mx-cell b' + rawBin(raw) + '"' +
-                            ' data-raw="' + raw + '"' +
-                            ' data-norm="' + normTxt + '"' +
-                            ' data-normbin="' + (total ? normBin(p) : 0) + '"' +
-                            ' title="' + esc(lbl(row)) + ' ↔ ' + esc(lbl(col)) + ': ' + raw + '">' +
-                            (raw === 0 ? '' : raw) + '</td>';
-                });
-                body += '</tr>';
-            });
-            body += '</tbody>';
-
-            $('matrix').innerHTML = head + body;
-
-            // Directed-cells table
-            var dir = m.cells_directional || [];
-            var rowsHtml = dir.map(function(d) {
-                return '<tr><td>' + esc(lbl(d.from)) + '</td><td class="mx-arrow">&rarr;</td><td>' +
-                       esc(lbl(d.to)) + '</td><td class="num">' + d.count + '</td></tr>';
-            }).join('');
-            $('directed').innerHTML = '<tbody>' + rowsHtml + '</tbody>';
-
-            // Counting note — from the observation's own counting fields.
-            var bt = m.block_totals;
-            if (bt && bt.bidirectional != null && bt.total != null && bt.directional != null) {
-                $('counting-note').innerHTML =
-                    'Most connection types are mutual and are counted once per pair (' +
-                    bt.bidirectional + ' of ' + bt.total + '). The ' + bt.directional +
-                    ' connections with a genuine direction are listed separately below, preserving their from&rarr;to arrows.';
-            }
-
-            // Boundary condition — the second sentence only; the recommendation itself
-            // is a fixed claim from the paper and stays static. Three states, because a
-            // corpus can shrink: CC removals are a normal correction outcome, and a
-            // sub-floor corpus must say so rather than inherit the "exactly 150" text.
-            var floorEl = $('boundary');
-            var n = (bt && bt.total != null) ? bt.total : ccCount(obs);
-            if (floorEl && typeof n === 'number') {
-                if (n === 150) {
-                    floorEl.innerHTML = 'The corpus sits at exactly 150 &mdash; the recommendation floor is ' +
-                                        'precisely met, not comfortably cleared.';
-                } else if (n > 150) {
-                    var over = n - 150;
-                    floorEl.innerHTML = 'The corpus sits at ' + n + ', clearing the 150-connection ' +
-                        'recommendation floor by ' + over + ' connection' + (over === 1 ? '' : 's') + '.';
-                } else {
-                    floorEl.innerHTML = 'The corpus sits at ' + n + ', below the 150-connection ' +
-                        'recommendation floor &mdash; matrix-level interpretation is not yet supported.';
-                }
-            }
-
-            // Corridor sentence — a strict derivation: cross-sector cells of 5+.
-            var corridors = m.cells_combined
-                .filter(function(c) { return c.pair[0] !== c.pair[1] && c.count >= 5; })
-                .sort(function(a, b) { return b.count - a.count; });
-            var nb = function(s) { return esc(lbl(s)).replace(/ /g, '&nbsp;'); };
-            var phrase;
-            if (!corridors.length) {
-                phrase = 'no cross-sector corridor currently qualifies';
-            } else if (corridors.length === 1) {
-                var c0 = corridors[0];
-                phrase = 'exactly one cross-sector corridor qualifies &mdash; ' +
-                         nb(c0.pair[0]) + '&nbsp;&harr;&nbsp;' + nb(c0.pair[1]) + ', at ' + c0.count;
-            } else {
-                phrase = corridors.length + ' cross-sector corridors qualify &mdash; ' +
-                    corridors.map(function(c) {
-                        return nb(c.pair[0]) + '&nbsp;&harr;&nbsp;' + nb(c.pair[1]) + ' at ' + c.count;
-                    }).join('; ');
-            }
-            $('corridor').innerHTML = phrase;
-            return true;
-        }
-
-        // ---- Provenance line 2 + observation series --------------------
-        function hydrateProvenance(obs) {
-            var n = ccCount(obs);
-            var txt = 'Current figures: computed against the ' + (n == null ? '' : n + '-CC ') +
-                      'corpus as at ' + ukDate(obs.baseline_date) +
-                      ' — recomputed and appended to the observation series at every corpus deployment.';
-            Array.prototype.forEach.call(
-                document.querySelectorAll('[data-hy="current-figures"]'),
-                function(el) { el.textContent = txt; }
-            );
-        }
-
-        function hydrateSeries(observations) {
-            if (!observations || !observations.length) return;
-            var list = document.getElementById('seriesList');
-            list.innerHTML = observations.map(function(o) {
-                var epoch = o.taxonomy === KNOWN_EPOCH ? EPOCH_HTML : esc(o.taxonomy || 'unrecorded');
-                var meta = ['CSTF ' + o.value];
-                if (o.null_expected != null) meta.push('null ' + o.null_expected);
-                if (o.corpus_state) meta.push(esc(o.corpus_state));
-                return '<div class="series-obs">' +
-                       '<div class="series-date">' + esc(o.baseline_date) + '</div>' +
-                       '<div class="series-meta">' + meta.join(' &middot; ') + '</div>' +
-                       '<div class="series-epoch">epoch: ' + epoch + '</div>' +
-                       '</div>';
-            }).join('');
-
-            var cap = $('series-caption');
-            if (cap) {
-                cap.textContent = observations.length === 1
-                    ? 'One observation on the series. The change-over-time graph ships when the series carries enough observations to plot; this container and its epoch contract are already in place.'
-                    : observations.length + ' observations on the series. Trends are scoped to a single taxonomy epoch and are never drawn across a break.';
-            }
-        }
-
-        // ---- Boot ------------------------------------------------------
-        // Two requests, not one: the timeline needs the whole CSTF series but not
-        // a full 11x11 matrix per observation, so the history call is narrowed to
-        // cstf. Keeps the payload flat as the series grows.
-        Promise.all([
-            fetch('/api/metrics').then(function(r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
-            fetch('/api/metrics?metric=cstf&history=true').then(function(r) { return r.ok ? r.json() : null; })
-        ]).then(function(res) {
-            var data = res[0], hist = res[1];
-            if (!data || !data.metrics) throw new Error('no metrics');
-
-            var cstf = data.metrics.cstf && data.metrics.cstf.latest;
-            var mx = data.metrics.transmission_matrix && data.metrics.transmission_matrix.latest;
-
-            if (cstf) { hydrateCstf(cstf); hydrateProvenance(cstf); }
-            if (mx) hydrateMatrix(mx);
-
-            var series = hist && hist.metrics && hist.metrics.cstf && hist.metrics.cstf.history;
-            hydrateSeries(series && series.length ? series : (cstf ? [cstf] : null));
-
-            // Repaint honours whichever view is currently selected.
-            if (window.__weoRepaintMatrix) {
-                window.__weoRepaintMatrix(
-                    document.getElementById('btnNorm').getAttribute('aria-pressed') === 'true' ? 'norm' : 'raw'
-                );
-            }
-            document.body.setAttribute('data-metrics-hydrated', 'true');
-        }).catch(function(err) {
-            // Deliberately silent in the UI: the baked 28 July baseline is already
-            // rendered and is a true dated statement, so there is nothing to warn about.
-            document.body.setAttribute('data-metrics-hydrated', 'fallback');
-            if (window.console) console.warn('WEO metrics hydration failed; showing baked baseline.', err);
-        });
-    })();
-    </script>
-
-    <!-- WEO Tooltip Overlay — single fixed host, shared by every trigger on the page. -->
-    <div id="weo-tooltip-overlay">
-      <div class="weo-tooltip-title"></div>
-      <div class="weo-tooltip-body"></div>
-    </div>
-
-    <script>
-    (function() {
-        // Tooltip driver — the events.html pattern, bound to the document rather than
-        // a modal overlay because these triggers live in page flow. Tap toggles,
-        // hover shows on pointer devices, and copy is lifted into a fixed overlay so
-        // .mx-wrap's overflow-x can never clip it.
-        var overlay = document.getElementById('weo-tooltip-overlay');
-        if (!overlay) return;
-        var titleEl = overlay.querySelector('.weo-tooltip-title');
-        var bodyEl = overlay.querySelector('.weo-tooltip-body');
-        var active = null;
-        var justShown = false;
-
-        function place(trigger) {
-            var inline = trigger.querySelector('.weo-tooltip');
-            if (!inline) return;
-            var t = inline.querySelector('.weo-tooltip-title');
-            var b = inline.querySelector('.weo-tooltip-body');
-            titleEl.innerHTML = t ? t.innerHTML : '';
-            bodyEl.innerHTML = b ? b.innerHTML : '';
-
-            overlay.classList.add('visible');           // measure at final size
-            var r = trigger.getBoundingClientRect();
-            var pad = 16;
-            var w = overlay.offsetWidth;
-            var h = overlay.offsetHeight;
-
-            var left = r.left + r.width / 2 - w / 2;
-            if (left < pad) left = pad;
-            if (left + w > window.innerWidth - pad) left = window.innerWidth - w - pad;
-
-            var top = r.bottom + 8;
-            if (top + h > window.innerHeight - pad) {
-                var above = r.top - h - 8;
-                top = above >= pad ? above : Math.max(pad, window.innerHeight - h - pad);
-            }
-            overlay.style.left = left + 'px';
-            overlay.style.top = top + 'px';
-        }
-
-        function show(trigger) {
-            place(trigger);
-            active = trigger;
-            justShown = true;
-            setTimeout(function() { justShown = false; }, 300);
-        }
-        function hide() {
-            overlay.classList.remove('visible');
-            active = null;
-        }
-
-        document.addEventListener('click', function(e) {
-            var trigger = e.target.closest('.weo-info-trigger');
-            if (trigger) {
-                e.preventDefault();
-                e.stopPropagation();
-                if (active === trigger && overlay.classList.contains('visible')) hide();
-                else show(trigger);
-            } else if (!e.target.closest('#weo-tooltip-overlay') && !justShown) {
-                hide();
-            }
-        });
-
-        // iOS: click synthesis can be unreliable on non-interactive ancestors.
-        document.addEventListener('touchend', function(e) {
-            var trigger = e.target.closest('.weo-info-trigger');
-            if (!trigger) return;
-            e.preventDefault();
-            if (active === trigger && overlay.classList.contains('visible')) hide();
-            else show(trigger);
-        }, { passive: false });
-
-        // Pointer devices only — never bind hover on touch, or the tap toggle fights it.
-        if (window.matchMedia('(hover: hover)').matches) {
-            document.addEventListener('mouseover', function(e) {
-                var trigger = e.target.closest('.weo-info-trigger');
-                if (trigger && trigger !== active) show(trigger);
-            });
-            document.addEventListener('mouseout', function(e) {
-                var trigger = e.target.closest('.weo-info-trigger');
-                if (!trigger) return;
-                var to = e.relatedTarget;
-                if (to && (to.closest('.weo-info-trigger') === trigger || to.closest('#weo-tooltip-overlay'))) return;
-                hide();
-            });
-            overlay.addEventListener('mouseleave', hide);
-        }
-
-        document.addEventListener('keydown', function(e) { if (e.key === 'Escape') hide(); });
-        window.addEventListener('scroll', function() { if (!justShown) hide(); }, { passive: true });
-        window.addEventListener('resize', function() { if (active) place(active); });
-        // The matrix scrolls independently of the page.
-        var mxWrap = document.querySelector('.mx-wrap');
-        if (mxWrap) mxWrap.addEventListener('scroll', function() { if (!justShown) hide(); }, { passive: true });
-    })();
-    </script>
-
-    <script>
-      // Navigation toggle for mobile
-      const navToggle = document.getElementById('navToggle');
-      const navLinks = document.getElementById('navLinks');
-
-      if (navToggle && navLinks) {
+    // Navigation toggle (mobile)
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    if (navToggle && navLinks) {
         navToggle.addEventListener('click', function() {
-          navLinks.classList.toggle('open');
-          const isOpen = navLinks.classList.contains('open');
-          navToggle.setAttribute('aria-expanded', isOpen);
+            navLinks.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', navLinks.classList.contains('open'));
         });
-
         document.addEventListener('click', function(e) {
-          if (!navLinks.contains(e.target) && !navToggle.contains(e.target)) {
-            navLinks.classList.remove('open');
-          }
+            if (!navLinks.contains(e.target) && !navToggle.contains(e.target)) {
+                navLinks.classList.remove('open');
+            }
         });
-      }
+    }
     </script>
-
-    <script>
-    (function() {
-        // Matrix view toggle. Both views are pre-rendered into the cells as data
-        // attributes, so the table is complete in the DOM (crawlable) and the toggle is
-        // presentation only — no recomputation, and no dependency on a fetch.
-        var btnRaw = document.getElementById('btnRaw');
-        var btnNorm = document.getElementById('btnNorm');
-        var legend = document.getElementById('legend');
-        // Re-queried on every paint, never cached: hydration replaces the table's
-        // innerHTML, which detaches any node list captured at load.
-        var getCells = function() { return document.querySelectorAll('#mx .mx-cell'); };
-        var LEGEND_RAW = "<span class=\"lg b0\">0</span><span class=\"lg b1\">1\u20132</span><span class=\"lg b2\">3\u20134</span><span class=\"lg b3\">5\u20139</span><span class=\"lg b4\">10\u201324</span><span class=\"lg b5\">25+</span>";
-        var LEGEND_NORM = "<span class=\"lg b0\">0</span><span class=\"lg b1\"><5%</span><span class=\"lg b2\">5\u201315%</span><span class=\"lg b3\">15\u201330%</span><span class=\"lg b4\">30\u201360%</span><span class=\"lg b5\">60%+</span>";
-
-        function paint(mode) {
-            Array.prototype.forEach.call(getCells(), function(td) {
-                var raw = td.getAttribute('data-raw');
-                var bin, text;
-                if (mode === 'norm') {
-                    bin = td.getAttribute('data-normbin');
-                    text = raw === '0' ? '' : td.getAttribute('data-norm');
-                } else {
-                    var v = parseInt(raw, 10);
-                    bin = v === 0 ? 0 : v <= 2 ? 1 : v <= 4 ? 2 : v <= 9 ? 3 : v <= 24 ? 4 : 5;
-                    text = v === 0 ? '' : raw;
-                }
-                td.className = 'mx-cell b' + bin;
-                td.textContent = text;
-            });
-            // Repaint rebuilds the legend, so the scale tooltip trigger is re-emitted
-            // here too — otherwise toggling the view would silently drop it.
-            var tail = '<span style="color:var(--text-muted)">grouped, not proportional</span>'
-                + '<button type="button" class="weo-info-trigger" aria-label="About the colour scale">?'
-                + '<span class="weo-tooltip"><span class="weo-tooltip-title">Scale</span>'
-                + '<span class="weo-tooltip-body">Counts are grouped into bands so small cells stay visible next to the largest cell.</span>'
-                + '</span></button>';
-            legend.innerHTML = '<span>Scale</span>' + (mode === 'norm' ? LEGEND_NORM : LEGEND_RAW) + tail;
-            btnRaw.setAttribute('aria-pressed', mode !== 'norm');
-            btnNorm.setAttribute('aria-pressed', mode === 'norm');
-        }
-
-        btnRaw.addEventListener('click', function() { paint('raw'); });
-        btnNorm.addEventListener('click', function() { paint('norm'); });
-
-        // Hydration rebuilds the table, then calls this to re-apply the active view.
-        window.__weoRepaintMatrix = paint;
-    })();
-    </script>
-
-<button class="weo-back-to-top" id="backToTop" aria-label="Back to top">
-    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
-</button>
-<script>
-(function() {
-    var btn = document.getElementById('backToTop');
-    if (!btn) return;
-    window.addEventListener('scroll', function() {
-        btn.classList.toggle('visible', window.scrollY > 300);
-    }, { passive: true });
-    btn.addEventListener('click', function() {
-        var motion = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
-        window.scrollTo({ top: 0, behavior: motion });
-    });
-})();
-</script>
-<script data-goatcounter="https://warmthengine.goatcounter.com/count"
-        async src="/js/count.js"></script>
-<script>
-(function(){
-  var v = document.querySelector('meta[name="weo-version"]');
-  if (v) console.log('WEO v' + v.getAttribute('content'));
-})();
-</script>
+    <script data-goatcounter="https://warmthengine.goatcounter.com/count" async src="/js/count.js"></script>
 </body>
 </html>
