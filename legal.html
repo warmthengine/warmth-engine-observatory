@@ -2,67 +2,60 @@
 <html lang="en-GB">
 <head>
     <meta charset="UTF-8">
-    <meta name="weo-version" content="1.5.0">
+    <meta name="weo-version" content="1.0.0">
     <link rel="icon" href="/favicon.ico" sizes="32x32">
     <link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="manifest" href="/site.webmanifest">
     <meta name="theme-color" content="#0f172a">
-    <meta property="og:image" content="https://warmthengine.com/og-image.png">
-    <meta property="og:type" content="website">
     <link rel="canonical" href="https://warmthengine.com/legal.html">
     <meta property="og:url" content="https://warmthengine.com/legal.html">
-    <meta property="og:title" content="Privacy Policy & Terms of Service — Warmth Engine Observatory">
-    <meta property="og:description" content="Privacy Policy and Terms of Service for the Warmth Engine Observatory platform.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy &amp; Terms of Service | Warmth Engine</title>
+    <meta name="description" content="How warmthengine.com handles data, and the terms for using the Compute Commitment Register, its data, and its server.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Privacy Policy &amp; Terms of Service | Warmth Engine">
+    <meta property="og:description" content="How warmthengine.com handles data, and the terms for using the Compute Commitment Register, its data, and its server.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://warmthengine.com/social-card.png?v=20261031">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Warmth Engine · Compute Commitment Register">
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Privacy Policy & Terms — Warmth Engine Observatory">
-    <meta name="twitter:description" content="Privacy Policy and Terms of Service for the Warmth Engine Observatory platform.">
-    <meta name="twitter:image" content="https://warmthengine.com/og-image.png">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy & Terms of Service — Warmth Engine Observatory</title>
-    <meta name="description" content="Privacy Policy and Terms of Service for the Warmth Engine Observatory platform.">
-    <meta name="keywords" content="Warmth Engine Observatory, WEO, privacy policy, terms of service, Creative Commons, CC BY 4.0">
-    
-    <!-- Fonts (shared with WEO platform) -->
+    <meta name="twitter:title" content="Privacy Policy &amp; Terms of Service | Warmth Engine">
+    <meta name="twitter:description" content="How warmthengine.com handles data, and the terms for using the Compute Commitment Register, its data, and its server.">
+    <meta name="twitter:image" content="https://warmthengine.com/social-card.png?v=20261031">
+    <meta name="twitter:image:alt" content="Warmth Engine · Compute Commitment Register">
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap" rel="stylesheet">
-    
+
     <style>
-        /* =================================================================
-           LEGAL PAGE — Privacy Policy & Terms of Service
-           Observatory Palette (Slate-Blue) — Platform Documentation
-           
-           Style: Systems Analyst | UK English | Institutional Audience
-           ================================================================= */
-        
         :root {
-            /* Background & Surface — Observatory Palette */
             --weo-surface-base: #0F172A;
             --weo-surface-raised: #1E293B;
             --weo-surface-overlay: #334155;
             --weo-border-primary: #334155;
             --weo-border-subtle: #475569;
-            
-            /* Text Hierarchy */
             --weo-text-primary: #E2E8F0;
             --weo-text-secondary: #CBD5E1;
             --weo-text-tertiary: #94A3B8;
             --weo-text-muted: #94A3B8;
-            
-            /* Accent */
             --weo-accent-primary: #3B82F6;
             --weo-accent-hover: #60A5FA;
-            
-            /* Coordination Connections / Teal Accent */
+            --weo-accent-teal: #2DD4BF;
             --weo-bloc-cross: #2DD4BF;
-            
-            /* Typography */
+            --weo-cross-glow: rgba(45, 212, 191, 0.15);
+            --weo-cross-bg: rgba(45, 212, 191, 0.08);
+            --weo-status-positive: #22C55E;
+            --weo-status-positive-bg: rgba(34, 197, 94, 0.12);
+            --weo-status-negative: #F87171;
             --weo-font-sans: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
             --weo-font-mono: 'Geist Mono', 'Fira Code', 'Consolas', monospace;
-            
-            /* Spacing */
             --weo-space-xs: 0.25rem;
             --weo-space-sm: 0.5rem;
             --weo-space-md: 1rem;
@@ -70,77 +63,33 @@
             --weo-space-xl: 2rem;
             --weo-space-2xl: 3rem;
             --weo-space-3xl: 4rem;
-            
-            /* Border Radius */
             --weo-radius-sm: 4px;
             --weo-radius-md: 8px;
             --weo-radius-lg: 12px;
-            
-            /* ========================================
-               WEO UX REFINEMENTS - Phase 2c Design Tokens
-               ======================================== */
-            /* Timing */
             --weo-duration-instant: 80ms;
             --weo-duration-fast: 150ms;
             --weo-duration-normal: 200ms;
             --weo-duration-slow: 300ms;
-            
-            /* Easing */
             --weo-ease-out: cubic-bezier(0.33, 1, 0.68, 1);
             --weo-ease-in: cubic-bezier(0.32, 0, 0.67, 0);
             --weo-ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
-
-            /* Interactive */
             --weo-hover-overlay: rgba(255, 255, 255, 0.06);
             --weo-focus-ring: #60A5FA;
             --weo-focus-ring-offset: 2px;
         }
-        
-        /* Reset & Base */
-        *, *::before, *::after {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-        
-        /* ========================================
-           WEO UX REFINEMENTS - Focus Ring Styles
-           ======================================== */
-        *:focus {
-            outline: none;
-        }
-        
-        *:focus-visible {
-            outline: 2px solid var(--weo-focus-ring);
-            outline-offset: var(--weo-focus-ring-offset);
-            border-radius: 4px;
-        }
-        
-        button:focus-visible,
-        a:focus-visible {
-            outline: 2px solid var(--weo-focus-ring);
-            outline-offset: 2px;
-        }
-        
-        /* Screen reader only utility */
-        .sr-only {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            padding: 0;
-            margin: -1px;
-            overflow: hidden;
-            clip: rect(0, 0, 0, 0);
-            white-space: nowrap;
-            border: 0;
-        }
-        
-        html {
-            font-size: 16px;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-        }
-        
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        *:focus { outline: none; }
+        *:focus-visible { outline: 2px solid var(--weo-focus-ring); outline-offset: var(--weo-focus-ring-offset); border-radius: 4px; }
+        button:focus-visible, a:focus-visible { outline: 2px solid var(--weo-focus-ring); outline-offset: 2px; }
+
+        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+        button:active, .btn:active { transform: scale(0.97); }
+
+        html { font-size: 16px; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
         body {
             font-family: var(--weo-font-sans);
             background-color: var(--weo-surface-base);
@@ -148,399 +97,634 @@
             line-height: 1.6;
             min-height: 100vh;
         }
-        
-        /* Layout */
+
         .container {
-            max-width: 800px;
+            max-width: 900px;
             margin: 0 auto;
             padding: var(--weo-space-2xl) var(--weo-space-lg);
         }
-        
-        /* ========================================
-           WEO NAVIGATION BAR — Subpages
-           ======================================== */
-        .weo-nav {
-          display: flex;
-          align-items: center;
-          justify-content: space-between;
-          padding: var(--weo-space-md) 0;
-          margin-bottom: var(--weo-space-xl);
-          border-bottom: 1px solid var(--weo-border-primary);
-        }
 
-        .weo-nav-brand {
-          display: flex;
-          align-items: center;
-          gap: var(--weo-space-sm);
-          text-decoration: none;
-          color: var(--weo-text-primary);
-          font-weight: 600;
-          font-size: 0.875rem;
-          transition: color var(--weo-duration-fast) var(--weo-ease-out);
-        }
-
-        .weo-nav-brand:hover {
-          color: #2DD4BF;
-        }
-
-        .weo-nav-logo {
-          height: 28px;
-          display: flex;
-          align-items: center;
-          color: #2DD4BF;
-        }
-        .weo-nav-logo svg { display: block; }
-
-        .weo-nav-links {
-          display: flex;
-          align-items: center;
-          gap: var(--weo-space-xs);
-        }
-
-        .weo-nav-links a {
-          padding: var(--weo-space-xs) var(--weo-space-sm);
-          color: var(--weo-text-tertiary);
-          text-decoration: none;
-          font-size: 0.8125rem;
-          font-weight: 500;
-          border-radius: var(--weo-radius-sm);
-          transition: all var(--weo-duration-fast) var(--weo-ease-out);
-        }
-
-        .weo-nav-links a:hover {
-          color: var(--weo-text-primary);
-          background: rgba(59, 130, 246, 0.1);
-        }
-
-        .weo-nav-links a.active {
-          color: #2DD4BF;
-          background: rgba(45, 212, 191, 0.1);
-        }
-
-        /* Mobile hamburger */
-        .weo-nav-toggle {
-          display: none;
-          width: 32px;
-          height: 32px;
-          background: var(--weo-surface-overlay);
-          border: 1px solid var(--weo-border-primary);
-          border-radius: var(--weo-radius-sm);
-          cursor: pointer;
-          flex-direction: column;
-          align-items: center;
-          justify-content: center;
-          gap: 4px;
-        }
-
-        .weo-nav-toggle span {
-          display: block;
-          width: 16px;
-          height: 2px;
-          background: var(--weo-text-tertiary);
-          border-radius: 1px;
-          transition: all var(--weo-duration-normal) var(--weo-ease-out);
-        }
-
-        .weo-nav-toggle:hover {
-          background: rgba(59, 130, 246, 0.2);
-          border-color: #60A5FA;
-        }
-
-        .weo-nav-toggle:hover span {
-          background: var(--weo-text-primary);
-        }
-
-        @media (max-width: 767px) {
-          .weo-nav {
-            position: relative;
-          }
-          
-          .weo-nav-toggle {
-            display: flex;
-            min-width: 44px;
-            min-height: 44px;
-          }
-
-          .weo-nav-links {
-            position: absolute;
-            top: 100%;
-            left: 0;
-            right: 0;
-            flex-direction: column;
-            align-items: stretch;
-            background: rgba(15, 23, 42, 0.97);
-            border: 1px solid rgba(96, 165, 250, 0.2);
-            border-top: 2px solid rgba(96, 165, 250, 0.8);
-            border-radius: var(--weo-radius-md);
-            padding: var(--weo-space-sm);
-            margin-top: var(--weo-space-sm);
-            opacity: 0;
-            visibility: hidden;
-            transform: translateY(-8px);
-            transition: all var(--weo-duration-normal) var(--weo-ease-out);
-            z-index: 100;
-            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.03);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-          }
-          
-          .weo-nav-links.open {
-            opacity: 1;
-            visibility: visible;
-            transform: translateY(0);
-          }
-          
-          .weo-nav-links a {
-            padding: var(--weo-space-sm) var(--weo-space-md);
-          }
-        }
-        
-        /* Page Header */
-        .page-header {
-            margin-bottom: var(--weo-space-2xl);
-        }
-        
-        .page-title {
-            font-size: 1.75rem;
-            font-weight: 700;
-            color: var(--weo-text-primary);
-            margin-bottom: var(--weo-space-sm);
-        }
-        
-        .page-subtitle {
-            font-size: 0.9375rem;
-            color: var(--weo-text-tertiary);
-        }
-        
-        .last-updated {
-            font-size: 0.75rem;
-            color: var(--weo-text-muted);
-            font-family: var(--weo-font-mono);
-            margin-top: var(--weo-space-sm);
-        }
-        
-        /* Section */
-        .section {
-            margin-bottom: var(--weo-space-2xl);
-        }
-        
-        .section-title {
-            font-family: var(--weo-font-mono, 'Geist Mono', 'Fira Code', 'Consolas', monospace);
-            font-size: 1.125rem;
-            font-weight: 600;
-            color: var(--weo-text-primary);
-            margin-bottom: var(--weo-space-md);
-            padding-bottom: var(--weo-space-sm);
-            border-bottom: 1px solid var(--weo-border-primary);
-        }
-        
-        /* Card */
-        .card {
-            background: var(--weo-surface-raised);
-            border: 1px solid var(--weo-border-primary);
-            border-radius: var(--weo-radius-lg);
-            padding: var(--weo-space-xl);
-            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.03), 0 -4px 16px -4px rgba(96, 165, 250, 0.15);
-        }
-        
-        /* Prose */
-        .prose {
-            font-size: 0.875rem;
-            color: var(--weo-text-secondary);
-            line-height: 1.7;
-        }
-        
-        .prose p {
-            margin-bottom: var(--weo-space-md);
-        }
-        
-        .prose p:last-child {
-            margin-bottom: 0;
-        }
-        
-        .prose h3 {
-            font-size: 0.9375rem;
-            font-weight: 600;
-            color: var(--weo-text-primary);
-            margin-top: var(--weo-space-lg);
-            margin-bottom: var(--weo-space-sm);
-        }
-        
-        .prose h3:first-child {
-            margin-top: 0;
-        }
-        
-        .prose ul {
-            margin-bottom: var(--weo-space-md);
-            padding-left: var(--weo-space-lg);
-        }
-        
-        .prose li {
-            margin-bottom: var(--weo-space-xs);
-        }
-        
-        .prose a {
-            color: var(--weo-accent-primary);
-            text-decoration: none;
-            transition: color var(--weo-duration-fast) var(--weo-ease-out);
-        }
-        
-        .prose a:hover {
-            color: var(--weo-accent-hover);
-        }
-        
-        .prose strong {
-            color: var(--weo-text-primary);
-            font-weight: 600;
-        }
-        
-        /* Contact box */
-        .contact-box {
-            background: var(--weo-surface-base);
-            border-radius: var(--weo-radius-md);
-            padding: var(--weo-space-lg);
-            margin-top: var(--weo-space-lg);
-        }
-        
-        .contact-label {
-            font-family: var(--weo-font-mono);
-            font-size: 0.6875rem;
-            font-weight: 600;
-            color: var(--weo-text-muted);
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            margin-bottom: var(--weo-space-xs);
-        }
-        
-        .contact-email {
-            font-family: var(--weo-font-mono);
-            font-size: 0.875rem;
-            color: var(--weo-accent-primary);
-            text-decoration: none;
-            transition: color var(--weo-duration-fast) var(--weo-ease-out);
-        }
-        
-        .contact-email:hover {
-            color: var(--weo-accent-hover);
-        }
-        
-        /* Footer */
-        .page-footer {
-            margin-top: var(--weo-space-2xl);
-            padding-top: var(--weo-space-lg);
-            border-top: 1px solid var(--weo-border-primary);
-        }
-        
-        .footer-text {
-            font-size: 0.75rem;
-            color: var(--weo-text-muted);
-            line-height: 1.6;
-        }
-        .footer-version { text-align: right; font-family: var(--weo-font-mono, 'Geist Mono', monospace); font-size: 11px; opacity: 0.4; color: var(--weo-text-muted); margin-bottom: 8px; }
-        
-        .footer-text a {
-            color: var(--weo-text-tertiary);
-            text-decoration: none;
-            transition: color var(--weo-duration-fast) var(--weo-ease-out);
-        }
-        
-        .footer-text a:hover {
-            color: var(--weo-accent-primary);
-        }
-        
-        /* Responsive */
-        @media (max-width: 640px) {
-            .container {
-                padding: var(--weo-space-xl) var(--weo-space-md);
-            }
-            
-            .page-title {
-                font-size: 1.5rem;
-            }
-            
-            .card {
-                padding: var(--weo-space-lg);
-            }
-        }
-        
-        /* Signature 3: Data Value Treatment */
-        .weo-value {
-            font-family: var(--weo-font-mono);
-            color: var(--weo-text-primary);
-            font-variant-numeric: tabular-nums;
-            white-space: nowrap;
-        }
-        .weo-value.weo-value--pill {
-            background: var(--weo-surface-overlay, #334155);
-            padding: 0.1em 0.4em;
-            border-radius: var(--weo-radius-sm);
-        }
-        .weo-value--western { color: var(--weo-bloc-western); }
-        .weo-value--eastern { color: var(--weo-bloc-eastern); }
-        .weo-value--cross   { color: var(--weo-bloc-cross); }
-    
-/* Accessibility: Respect reduced motion preference */
-@media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-    }
-}
-
-    /* ==========================================================
-       GEIST DARK-MODE WEIGHT COMPENSATION
-       Variable font weights adjusted for light-on-dark halation.
-       Standard 400 body → 380, standard 600 heading → 580.
-       ========================================================== */
-
-    /* Body text */
-    body { font-weight: 380; }
-    .prose { font-weight: 380; }
-
-    /* Headings and titles */
-    .page-title,
-    .page-subtitle,
-    .section-title { font-weight: 580; }
-
-    /* Badges and labels */
-    .contact-label { font-weight: 580; letter-spacing: 0.04em; }
-
-    /* Monospace data values */
-    .weo-value,
-    .contact-email { font-weight: 480; }
-
-    /* Tabular number alignment for all numeric displays */
-    .weo-value {
-        font-variant-numeric: tabular-nums slashed-zero;
-    }
-
-
-        /* Ten-item nav: the tightened row is the base style above the hamburger
-           breakpoint, at every width. The constraint is the page's content column,
-           not the viewport — measured, the untightened ten-item row is 684px, wider
-           than the nav on several pages whatever the window size. Tightened it is
-           588px. The wordmark hides below 900px, and on the narrow-column pages at
-           every width (see the rule beside this block on those pages). */
+        /* Navigation */
+        .weo-nav { display: flex; align-items: center; justify-content: space-between; padding: var(--weo-space-md) 0; margin-bottom: var(--weo-space-xl); border-bottom: 1px solid var(--weo-border-primary); }
+        .weo-nav-brand { display: flex; align-items: center; gap: var(--weo-space-sm); text-decoration: none; color: var(--weo-text-primary); font-weight: 580; font-size: 0.875rem; transition: color var(--weo-duration-fast) var(--weo-ease-out); }
+        .weo-nav-brand:hover { color: #2DD4BF; text-decoration: none; }
+        .weo-nav-logo { height: 28px; display: flex; align-items: center; color: #2DD4BF; } .weo-nav-logo svg { display: block; }
+        .weo-nav-links { display: flex; align-items: center; gap: var(--weo-space-xs); }
+        .weo-nav-links a { padding: var(--weo-space-xs) var(--weo-space-sm); color: var(--weo-text-tertiary); text-decoration: none; font-size: 0.8125rem; font-weight: 500; border-radius: var(--weo-radius-sm); transition: all var(--weo-duration-fast) var(--weo-ease-out); }
+        .weo-nav-links a:hover { color: var(--weo-text-primary); background: rgba(59, 130, 246, 0.1); }
+        .weo-nav-links a.active { color: #2DD4BF; background: rgba(45, 212, 191, 0.1); }
+        .weo-nav-toggle { display: none; width: 32px; height: 32px; background: var(--weo-surface-overlay); border: 1px solid var(--weo-border-primary); border-radius: var(--weo-radius-sm); cursor: pointer; flex-direction: column; align-items: center; justify-content: center; gap: 4px; }
+        .weo-nav-toggle span { display: block; width: 16px; height: 2px; background: var(--weo-text-tertiary); border-radius: 1px; }
         @media (min-width: 768px) {
             .weo-nav-links { gap: 2px; }
             .weo-nav-links a { padding: 4px 6px; font-size: 0.75rem; }
         }
-        /* Narrow-column page: this nav is 752px, and the brand wordmark (224px) plus
-           the ten-item row (588px) needs 820px. The wordmark therefore hides at every
-           width above the hamburger here, not only below 900px; the WEO logo stays. */
-        @media (min-width: 768px) {
+        @media (min-width: 768px) and (max-width: 899px) {
             .weo-nav-brand > span:not(.weo-nav-logo) { display: none; }
         }
+        @media (max-width: 767px) {
+            .weo-nav { position: relative; }
+            .weo-nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; background: rgba(15, 23, 42, 0.97); border: 1px solid rgba(96, 165, 250, 0.2); border-top: 2px solid rgba(96, 165, 250, 0.8); border-radius: var(--weo-radius-md); padding: var(--weo-space-sm); margin-top: var(--weo-space-sm); z-index: 100; box-shadow: 0 4px 24px rgba(0, 0, 0, 0.5); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+            .weo-nav-links.open { display: flex; }
+            .weo-nav-links a { width: 100%; padding: var(--weo-space-sm) var(--weo-space-md); }
+            .weo-nav-toggle { display: flex; min-width: 44px; min-height: 44px; }
+        }
+
+        /* Footer */
+        footer { margin-top: var(--weo-space-2xl); padding-top: var(--weo-space-lg); border-top: 1px solid var(--weo-border-primary); }
+        .footer-text { font-size: 0.75rem; color: var(--weo-text-muted); line-height: 1.6; }
+        .footer-version { text-align: right; font-family: var(--weo-font-mono); font-size: 11px; color: var(--weo-text-muted); margin-bottom: var(--weo-space-sm); }
+        .footer-links { margin-top: 0.5rem; }
+        .footer-links a { color: var(--weo-text-muted); font-size: 0.75rem; }
+        .footer-links a:hover { color: #3B82F6; }
+
+
+        /* Publication container — wider than regular pages */
+        .pub-container {
+            max-width: 1200px;
+        }
+
+        /* Publication header */
+        .weo-pub-header {
+            margin-bottom: 2rem;
+            padding: 2rem;
+            background: var(--weo-surface-raised);
+            border: 1px solid var(--weo-border-primary);
+            border-radius: var(--weo-radius-lg);
+            box-shadow: 0 4px 24px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.03);
+        }
+
+        .weo-pub-title {
+            font-size: 1.75rem;
+            font-weight: 580;
+            color: var(--weo-text-primary);
+            letter-spacing: -0.02em;
+            margin-bottom: 0.75rem;
+        }
+
+        .weo-pub-meta {
+            font-size: 0.875rem;
+            color: var(--weo-text-tertiary);
+            margin-bottom: 1rem;
+        }
+
+        .meta-sep { margin: 0 0.5rem; color: var(--weo-text-muted); }
+
+        .weo-pub-actions {
+            display: flex;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .weo-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            border-radius: var(--weo-radius-md);
+            font-size: 0.875rem;
+            font-weight: 580;
+            text-decoration: none;
+            transition: all 150ms ease;
+        }
+
+        .weo-btn--primary {
+            background: var(--weo-accent-primary);
+            color: #fff;
+        }
+        .weo-btn--primary:hover { background: var(--weo-accent-hover); }
+
+        .weo-btn--secondary {
+            background: var(--weo-surface-overlay);
+            color: var(--weo-text-primary);
+            border: 1px solid var(--weo-border-primary);
+        }
+        .weo-btn--secondary:hover { background: var(--weo-border-primary); }
+
+        .weo-doi-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: var(--weo-font-mono);
+            font-size: 0.8125rem;
+            background: var(--weo-surface-overlay);
+            padding: 0.25rem 0.75rem;
+            border-radius: var(--weo-radius-sm);
+            margin-bottom: 0.75rem;
+        }
+
+        .doi-label {
+            font-weight: 580;
+            color: var(--weo-text-muted);
+            font-size: 0.6875rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+
+        .weo-doi-badge a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+        .weo-doi-badge a:hover { color: #60a5fa; text-decoration: underline; }
+
+        .doi-note {
+            color: var(--weo-text-muted);
+            font-size: 0.75rem;
+            font-family: var(--weo-font-sans);
+        }
+
+        .weo-version-history {
+            font-size: 0.8125rem;
+            color: var(--weo-text-tertiary);
+        }
+        .version-current { color: var(--weo-text-primary); font-weight: 580; }
+        .version-link { color: #60a5fa; text-decoration: none; }
+        .version-link:hover { color: #60a5fa; text-decoration: underline; }
+
+        /* Two-column layout */
+        .weo-pub-layout {
+            display: flex;
+            gap: 2rem;
+            align-items: flex-start;
+        }
+
+        /* Sticky ToC */
+        .weo-toc {
+            position: sticky;
+            top: 80px;
+            max-height: calc(100vh - 100px);
+            overflow-y: auto;
+            width: 260px;
+            flex-shrink: 0;
+            font-size: 0.8125rem;
+            border-right: 1px solid var(--weo-border-primary);
+            padding-right: 1rem;
+        }
+
+        .toc-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.75rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--weo-border-primary);
+        }
+
+        .toc-title {
+            font-size: 0.6875rem;
+            font-weight: 580;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--weo-text-muted);
+        }
+
+        .toc-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--weo-text-muted);
+            cursor: pointer;
+            font-size: 1rem;
+            padding: 0.25rem;
+        }
+
+        .toc-body {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .toc-body ul {
+            list-style: none;
+            padding-left: 0.75rem;
+            margin: 0;
+        }
+
+        .toc-body a {
+            display: block;
+            color: var(--weo-text-tertiary);
+            text-decoration: none;
+            padding: 0.2rem 0.5rem;
+            border-radius: var(--weo-radius-sm);
+            border-left: 2px solid transparent;
+            margin-bottom: 0.1rem;
+            transition: color 150ms ease, border-color 150ms ease;
+            font-size: 0.8rem;
+            line-height: 1.4;
+        }
+
+        .toc-body a:hover { color: var(--weo-text-primary); }
+
+        .toc-body a.active {
+            color: #60a5fa;
+            border-left: 2px solid #60a5fa;
+            padding-left: 0.5rem;
+        }
+
+        /* Methodology body */
+        .weo-methodology-body {
+            flex: 1;
+            min-width: 0;
+            font-family: var(--weo-font-sans);
+            font-weight: 380;
+            font-size: 1rem;
+            line-height: 1.65;
+            color: var(--weo-text-primary);
+            max-width: 52rem;
+        }
+
+        .weo-methodology-body h1 {
+            font-size: 1.75rem;
+            font-weight: 580;
+            margin-top: 3.5rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--weo-border-primary);
+            color: var(--weo-text-primary);
+            letter-spacing: -0.02em;
+        }
+
+        .weo-methodology-body h2 {
+            font-weight: 580;
+            font-size: 1.5rem;
+            margin-top: 3rem;
+            margin-bottom: 0.75rem;
+            color: var(--weo-text-primary);
+        }
+
+        .weo-methodology-body h3 {
+            font-weight: 560;
+            font-size: 1.25rem;
+            margin-top: 2rem;
+            margin-bottom: 0.5rem;
+            color: var(--weo-text-primary);
+        }
+
+        .weo-methodology-body h4 {
+            font-weight: 540;
+            font-size: 1.1rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--weo-text-secondary);
+        }
+
+        .weo-methodology-body p { margin-bottom: 1rem; }
+
+        .weo-methodology-body ul, .weo-methodology-body ol {
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .weo-methodology-body li { margin-bottom: 0.25rem; }
+
+        .weo-methodology-body strong { font-weight: 580; color: var(--weo-text-primary); }
+
+        .weo-methodology-body em { color: var(--weo-text-secondary); }
+
+        .weo-methodology-body a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+        .weo-methodology-body a:hover { color: #60a5fa; text-decoration: underline; }
+
+        .weo-methodology-body table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 1.5rem 0;
+            font-size: 0.875rem;
+            display: block;
+            overflow-x: auto;
+        }
+
+        .weo-methodology-body th {
+            background: var(--weo-surface-raised);
+            font-weight: 580;
+            text-align: left;
+            padding: 0.75rem;
+            border: 1px solid var(--weo-border-primary);
+        }
+
+        .weo-methodology-body td {
+            padding: 0.75rem;
+            border: 1px solid var(--weo-border-primary);
+            vertical-align: top;
+        }
+
+        .weo-methodology-body tr:nth-child(even) td {
+            background: rgba(255,255,255,0.02);
+        }
+
+        .weo-methodology-body code {
+            font-family: var(--weo-font-mono);
+            font-size: 0.875em;
+            background: rgba(255,255,255,0.06);
+            padding: 0.15em 0.35em;
+            border-radius: 4px;
+        }
+
+        .weo-methodology-body pre {
+            background: var(--weo-surface-raised);
+            border: 1px solid var(--weo-border-primary);
+            border-radius: var(--weo-radius-md);
+            padding: 1rem;
+            overflow-x: auto;
+            margin: 1.5rem 0;
+        }
+
+        .weo-methodology-body pre code {
+            background: none;
+            padding: 0;
+            font-size: 0.875rem;
+        }
+
+        .weo-methodology-body blockquote {
+            border-left: 3px solid var(--weo-border-subtle);
+            padding-left: 1rem;
+            color: var(--weo-text-secondary);
+            margin: 1rem 0;
+        }
+
+        .weo-methodology-body hr {
+            border: none;
+            border-top: 1px solid var(--weo-border-primary);
+            margin: 2rem 0;
+        }
+
+        /* Deep-link highlighting — permanent subtle background */
+        html { scroll-behavior: smooth; }
+        [id] { scroll-margin-top: 5ex; }
+
+        :target {
+            background-color: rgba(96, 165, 250, 0.10);
+            border-radius: 4px;
+            padding: 2px 0;
+        }
+
+        /* Span-based anchors: highlight the next sibling element */
+        span[id^="section-"]:target + h1,
+        span[id^="section-"]:target + h2,
+        span[id^="section-"]:target + h3,
+        span[id^="section-"]:target + h4,
+        span[id^="section-"]:target + p,
+        span[id^="section-"]:target + ul,
+        span[id^="section-"]:target + ol,
+        span[id^="section-"]:target + table,
+        span[id^="section-"]:target + div,
+        span[id^="section-"]:target + blockquote {
+            background-color: rgba(96, 165, 250, 0.10);
+            border-radius: 4px;
+        }
+
+        /* Span anchors inside list items: highlight the parent li */
+        li:has(> span[id^="section-"]:target) {
+            background-color: rgba(96, 165, 250, 0.10);
+            border-radius: 4px;
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .weo-pub-layout { flex-direction: column; }
+            .weo-toc {
+                position: static;
+                width: 100%;
+                max-height: 0;
+                overflow: hidden;
+                border-right: none;
+                border-bottom: 1px solid var(--weo-border-primary);
+                padding-right: 0;
+                padding-bottom: 0;
+                transition: max-height 300ms ease;
+            }
+            .weo-toc.toc-open {
+                max-height: 80vh;
+                overflow-y: auto;
+                padding-bottom: 1rem;
+            }
+            .toc-toggle { display: block; }
+            .weo-methodology-body { max-width: 100%; }
+            .weo-pub-title { font-size: 1.375rem; }
+            .pub-container { max-width: 100%; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+        }
+
+        /* Back to top */
+        .weo-back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 40px;
+            height: 40px;
+            background: var(--weo-surface-raised);
+            border: 1px solid var(--weo-border-primary);
+            border-radius: var(--weo-radius-md);
+            color: #94A3B8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 200ms ease, color 150ms ease, border-color 150ms ease;
+            z-index: 100;
+            touch-action: manipulation;
+        }
+        .weo-back-to-top.visible { opacity: 1; pointer-events: auto; }
+        .weo-back-to-top:hover { color: #60a5fa; border-color: #60a5fa; }
+        @media (max-width: 768px) {
+            .weo-back-to-top { width: 36px; height: 36px; }
+            .weo-back-to-top.visible { opacity: 0.5; }
+        }
+        .weo-mobile-top-link {
+            display: block;
+            text-align: center;
+            padding: 1rem;
+            color: #94A3B8;
+            font-size: 0.875rem;
+            text-decoration: none;
+            border-top: 1px solid var(--weo-border-primary);
+            margin-top: 2rem;
+        }
+
+        .weo-methodology-body a { overflow-wrap: anywhere; }
+        /* The badge carries both DOIs; it wraps rather than widening the page. */
+        .weo-doi-badge { flex-wrap: wrap; max-width: 100%; row-gap: 0.25rem; }
+
+        /* Every table scrolls inside its own container; the page body never does. */
+        .table-scroll {
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            margin: 1.5rem 0;
+            max-width: 100%;
+        }
+        /* Marker spans: an empty span highlights the element after it (rules
+           above) or, at the start of a list item, the item; a span that wraps a
+           sentence run highlights itself, line by line. */
+        .weo-methodology-body span[id^="section-"]:target:not(:empty) {
+            background-color: rgba(96, 165, 250, 0.10);
+            -webkit-box-decoration-break: clone;
+            box-decoration-break: clone;
+            padding: 2px 0;
+            border-radius: 4px;
+        }
+
+        .table-scroll-container { position: relative; margin: 1.5rem 0; }
+        .table-scroll-container > .table-scroll { margin: 0; }
+        .table-scroll-indicator {
+            position: absolute; top: 0; bottom: 0; width: 36px;
+            pointer-events: none; opacity: 0; z-index: 10;
+            display: flex; align-items: center; justify-content: center;
+            transition: opacity var(--weo-duration-slow) var(--weo-ease-out);
+        }
+        .table-scroll-indicator.visible { opacity: 1; }
+        .table-scroll-indicator.left { left: 0; background: linear-gradient(to right, rgba(15, 23, 42, 0.95) 0%, transparent 100%); }
+        .table-scroll-indicator.right { right: 0; background: linear-gradient(to left, rgba(15, 23, 42, 0.95) 0%, transparent 100%); }
+        .table-scroll-chevrons { font-size: 16px; color: rgba(148, 163, 184, 0.9); letter-spacing: -3px; animation: table-scroll-pulse 1.5s ease-in-out infinite; }
+        .table-scroll-indicator.left .table-scroll-chevrons { padding-left: 6px; }
+        .table-scroll-indicator.right .table-scroll-chevrons { padding-right: 6px; }
+        .table-scroll-indicator.left .table-scroll-chevrons::before { content: '‹‹‹'; }
+        .table-scroll-indicator.right .table-scroll-chevrons::before { content: '›››'; }
+        @keyframes table-scroll-pulse { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+
+        .weo-methodology-body .table-scroll table {
+            display: table;
+            margin: 0;
+        }
+        .weo-methodology-body .table-scroll--run table { min-width: 960px; }
+        .weo-methodology-body .table-scroll--run td,
+        .weo-methodology-body .table-scroll--run th { min-width: 7rem; }
+
+        /* "On this page": the list is static HTML, so it works without script.
+           Below 769px the header and toggle stay visible and the list collapses. */
+        .toc-body > ul > li > ul { margin-bottom: 0.25rem; }
+        .toc-body ul ul a { font-size: 0.75rem; }
+        @media (max-width: 768px) {
+            .weo-toc {
+                max-height: none;
+                overflow: visible;
+                padding-bottom: 0.75rem;
+                margin-bottom: 1rem;
+            }
+            .weo-toc .toc-header { margin-bottom: 0; border-bottom: none; }
+            .weo-toc .toc-body { display: none; }
+            .weo-toc.toc-open .toc-body {
+                display: block;
+                max-height: 70vh;
+                overflow-y: auto;
+                padding-top: 0.5rem;
+            }
+            .weo-toc.toc-open { max-height: none; }
+        }
+        a { color: var(--weo-accent-hover); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        /* The skip link shows when it is focused. */
+        #skip-link:focus { position: fixed; top: var(--weo-space-sm); left: var(--weo-space-sm); width: auto; height: auto; margin: 0; padding: var(--weo-space-sm) var(--weo-space-md); clip: auto; overflow: visible; white-space: nowrap; background: var(--weo-surface-raised); color: var(--weo-text-primary); border: 1px solid var(--weo-accent-teal); border-radius: var(--weo-radius-sm); font-size: 0.875rem; z-index: 10001; }
+        body { font-variant-numeric: tabular-nums; }
+        #main-content:target { background-color: transparent; }
+        .weo-methodology-body { --doc-measure: 33rem; }
+        .weo-methodology-body > p, .weo-methodology-body > ul, .weo-methodology-body > ol,
+        .weo-methodology-body > h1, .weo-methodology-body > h2, .weo-methodology-body > h3, .weo-methodology-body > h4,
+        .weo-methodology-body > .hd, .weo-methodology-body > hr, .weo-methodology-body > blockquote { max-width: var(--doc-measure); }
+        .hd { display: flex; align-items: flex-start; gap: 8px; }
+        .weo-methodology-body .hd > h2, .weo-methodology-body .hd > h3, .weo-methodology-body .hd > h4, .weo-methodology-body .hd > p { margin: 0; min-width: 0; }
+        .hd-h2 { margin: 3rem 0 0.75rem; }
+        .hd-h3 { margin: 2rem 0 0.5rem; }
+        .hd-h4 { margin: 1.5rem 0 0.5rem; }
+        .hd-p { margin: 0 0 1rem; }
+        .hd-h2 .addr { margin-top: 6px; }
+        .hd-h3 .addr, .hd-h4 .addr, .hd-p .addr { margin-top: 2px; }
+        .addr { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; flex-shrink: 0; padding: 0; border: 1px solid var(--weo-border-primary); border-radius: 4px; background: transparent; color: var(--weo-text-tertiary); font: 580 13px/1 var(--weo-font-mono); cursor: pointer; }
+        .addr:hover, .addr[aria-expanded="true"] { color: #60a5fa; border-color: #60a5fa; }
+        #panel { position: absolute; z-index: 150; left: 0; top: 0; width: 440px; max-width: calc(100vw - 32px); max-height: 70vh; overflow: auto; background: var(--weo-surface-base); border: 1px solid var(--weo-border-subtle); border-radius: 8px; padding: 12px 16px 16px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6); font-size: 14px; line-height: 1.6; color: var(--weo-text-secondary); }
+        #panel[hidden] { display: none; }
+        #panel a { color: #60a5fa; text-decoration: none; overflow-wrap: anywhere; }
+        #panel a:hover { text-decoration: underline; }
+        .panel-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--weo-border-primary); }
+        .panel-title { font-size: 14px; font-weight: 580; color: var(--weo-text-primary); line-height: 1.4; padding-top: 4px; overflow-wrap: anywhere; }
+        .panel-title a { display: inline-block; min-height: 24px; }
+        .panel-x { width: 32px; height: 32px; flex-shrink: 0; border: 1px solid var(--weo-border-primary); border-radius: 4px; background: transparent; color: var(--weo-text-secondary); font-size: 18px; line-height: 1; cursor: pointer; }
+        .panel-x:hover { color: var(--weo-text-primary); border-color: var(--weo-border-subtle); }
+        #panelBody p { margin-bottom: 8px; }
+        #panelBody ul, #panelBody ol { padding-left: 1.25rem; margin-bottom: 8px; }
+        #panelBody p:last-child { margin-bottom: 0; }
+        #panelBody strong { font-weight: 580; color: var(--weo-text-primary); }
+        .cite-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; align-items: start; padding: 8px 0; border-bottom: 1px solid var(--weo-border-primary); }
+        .cite dt { grid-column: 1 / -1; font: 580 11px var(--weo-font-mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--weo-text-tertiary); }
+        .cite dd { font-size: 13px; color: var(--weo-text-secondary); overflow-wrap: anywhere; min-width: 0; }
+        .cite .mono { font-family: var(--weo-font-mono); font-size: 12px; line-height: 1.7; }
+        .cite-lead { color: var(--weo-text-tertiary); }
+        .cite-btn { font-family: inherit; font-size: 12px; font-weight: 500; color: var(--weo-text-secondary); background: transparent; border: 1px solid var(--weo-border-subtle); border-radius: 4px; min-height: 28px; padding: 4px 12px; cursor: pointer; }
+        .cite-btn:hover { color: var(--weo-text-primary); background: var(--weo-surface-overlay); }
+        .cite-status { font-size: 12px; color: var(--weo-accent-teal); min-height: 1.6em; margin-top: 4px; }
+        .weo-methodology-body .table-scroll[tabindex]:focus-visible { outline: 2px solid var(--weo-focus-ring); outline-offset: 2px; }
+        .phone-bar { display: none; }
+        @media (max-width: 640px) {
+            .phone-bar { display: flex; gap: var(--weo-space-sm); position: fixed; left: 0; right: 0; bottom: 0; z-index: 95; padding: var(--weo-space-sm) var(--weo-space-md) max(var(--weo-space-sm), env(safe-area-inset-bottom)); background: var(--weo-surface-base); border-top: 1px solid var(--weo-border-primary); }
+            .pb-btn { flex: 1 1 0; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: var(--weo-space-sm); font-family: inherit; font-size: 0.875rem; font-weight: 500; color: var(--weo-text-secondary); background: transparent; border: 1px solid var(--weo-border-subtle); border-radius: var(--weo-radius-md); cursor: pointer; }
+            html.has-phone-bar body { padding-bottom: 76px; }
+            html.has-phone-bar .weo-toc { display: none; }
+            html.has-phone-bar .weo-back-to-top { bottom: calc(76px + 1rem); }
+            .footer-version { text-align: left; margin-bottom: var(--weo-space-md); }
+        }
+        .sheet-back { position: fixed; inset: 0; z-index: 199; background: rgba(15, 23, 42, 0.6); }
+        .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 200; max-height: 85vh; display: flex; flex-direction: column; overflow: hidden; background: var(--weo-surface-raised); border-top: 1px solid var(--weo-border-subtle); border-radius: var(--weo-radius-lg) var(--weo-radius-lg) 0 0; }
+        .sheet-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: var(--weo-space-md) var(--weo-space-md) 0; }
+        .sheet-body:last-child { padding-bottom: max(var(--weo-space-md), env(safe-area-inset-bottom)); }
+        .sheet:focus { outline: none; }
+        .sheet:focus-visible { outline: 2px solid var(--weo-focus-ring); outline-offset: -2px; }
+        .sheet-links { display: grid; }
+        .sheet-links a { display: flex; align-items: center; min-height: 44px; padding: 0 var(--weo-space-sm); font-size: 0.9375rem; border-bottom: 1px solid var(--weo-border-primary); }
+        .sheet-links a:last-child { border-bottom: none; }
+        .sheet-links a.sheet-sub { padding-left: var(--weo-space-lg); font-size: 0.875rem; }
+        @media (max-width: 640px) {
+            .weo-methodology-body .table-scroll table.stack, .weo-methodology-body table.stack tbody, .weo-methodology-body table.stack tr, .weo-methodology-body table.stack td { display: block; }
+            .weo-methodology-body table.stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+            .weo-methodology-body table.stack tr { border: 1px solid var(--weo-border-primary); border-radius: 8px; margin-bottom: 12px; padding: 4px 0; background: var(--weo-surface-raised); }
+            .weo-methodology-body table.stack td { border: 0; padding: 8px 12px; }
+            .weo-methodology-body table.stack tr:nth-child(even) td { background: none; }
+            .weo-methodology-body table.stack td::before { display: block; font-size: 11px; font-weight: 580; text-transform: uppercase; letter-spacing: 0.06em; color: var(--weo-text-tertiary); margin-bottom: 2px; content: attr(data-label); content: attr(data-label) / ""; }
+        }
+        @media print {
+            :root { --weo-surface-base: #FFFFFF; --weo-surface-raised: #FFFFFF; --weo-surface-overlay: #F1F5F9; --weo-surface-alt: #FFFFFF; --weo-border-primary: #CBD5E1; --weo-border-subtle: #94A3B8; --weo-text-primary: #0F172A; --weo-text-secondary: #1E293B; --weo-text-tertiary: #334155; --weo-text-muted: #475569; --weo-accent-hover: #1D4ED8; --weo-accent-teal: #0F766E; --ccr-icon: #1D4ED8; --ccr-icon-off: #64748B; }
+            body { background: #FFFFFF; color: #0F172A; }
+            .container { max-width: none; padding: 0; }
+            .weo-nav, .ccr-filters, .filters-toggle, .legend-phone, .li-chips, .ch-filter-note, .scroll-cue, .link-button, .dl-btn, .weo-back-to-top, #weo-tooltip-overlay, #skip-link, .weo-info-trigger, button:not(.ch-btn):not(.chl-btn):not(.rec-toggle) { display: none !important; }
+            .card, .publication-card--weo, .tile, .rec-card, .trust-item, .li, .sub-block, .coverage { box-shadow: none !important; background: #FFFFFF !important; }
+            .op-wordmark, .chl-name { color: #0F172A; }
+            .table-wrap { overflow: visible; }
+            .record[open] .li-list > li { display: list-item !important; }
+            .rec-entries > .rec-entry[hidden] { display: block !important; }
+            .li, .term, .evidence-list li { break-inside: avoid; }
+        }
 </style>
+    <style>
+        /* The short pages: one column of text, about 75 characters wide */
+        .weo-methodology-body.plain-page { --doc-measure: 37.5rem; max-width: none; }
+        .plain-page > h1:first-child { margin-top: 1rem; }
+        .plain-page h2 { font-size: 1.25rem; margin-top: 2rem; }
+        .plain-page p, .plain-page li { overflow-wrap: break-word; }
+        .plain-page p a, .plain-page li a { text-decoration: underline; text-underline-offset: 2px; }
+        .plain-page .updated { font-size: 0.875rem; color: var(--weo-text-tertiary); }
+        .plain-page .entry { max-width: calc(var(--doc-measure) + 3rem + 2px); margin: 0 0 1.5rem; padding: 1.25rem 1.5rem; background: var(--weo-surface-raised); border: 1px solid var(--weo-border-primary); border-radius: var(--weo-radius-lg); box-shadow: 0 4px 24px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.03); }
+        .plain-page .entry h2:first-child { margin-top: 0; }
+        .plain-page .entry > :last-child { margin-bottom: 0; }
+        .plain-page .page-links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+        .plain-page .page-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0.5rem 1rem; font-size: 0.875rem; font-weight: 580; color: var(--weo-text-primary); text-decoration: none; background: var(--weo-surface-overlay); border: 1px solid var(--weo-border-subtle); border-radius: var(--weo-radius-md); }
+        .plain-page .page-links a:hover { color: var(--weo-text-primary); background: var(--weo-border-subtle); }
+    </style>
+    <noscript><style>@media (max-width: 767px) { .weo-nav { flex-wrap: wrap; } .weo-nav-links { display: flex; position: static; } .weo-nav-toggle { display: none; } }</style></noscript>
 </head>
-<body>
+<body id="top">
     <a href="#main-content" class="sr-only" id="skip-link">Skip to main content</a>
-    <div class="container" id="main-content">
+    <div class="container pub-container">
+
         <nav class="weo-nav">
-          <a href="/" class="weo-nav-brand" aria-label="Warmth Engine Observatory">
+          <a href="/" class="weo-nav-brand" aria-label="Warmth Engine">
             <span class="weo-nav-logo"><svg viewBox="52 116 408 280" width="40.8" height="28" fill="currentColor" aria-hidden="true" focusable="false"><rect x="92" y="156" width="328" height="40" rx="20"/><rect x="92" y="236" width="151" height="40" rx="20"/><rect x="92" y="316" width="232" height="40" rx="20"/><circle cx="392" cy="256" r="28"/></svg></span>
-            <span>Warmth Engine Observatory</span>
+            <span>Warmth Engine</span>
           </a>
           <button class="weo-nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
             <span></span>
@@ -548,162 +732,77 @@
             <span></span>
           </button>
           <div class="weo-nav-links" id="navLinks">
-            <a href="/">Map</a>
-            <a href="atlas.html">Atlas</a>
-            <a href="events.html">Events</a>
-            <a href="/profiles/">Profiles</a>
-            <a href="blocs.html">Blocs</a>
-            <a href="/commitments/">Commitments</a>
-            <a href="methodology.html">Methodology</a>
-            <a href="research.html">Research</a>
-            <a href="about.html">About</a>
-            <a href="support.html">Support</a>
+            <a href="/commitments/">Compute Commitment Register</a>
+            <a href="/methodology.html">Methodology</a>
+            <a href="/about.html">About</a>
           </div>
         </nav>
-        
-        <!-- Header -->
-        <header class="page-header">
-            <h1 class="page-title">Privacy Policy & Terms of Service</h1>
-            <p class="page-subtitle">How WEO handles your data and the terms governing platform use</p>
-            <p class="last-updated">Last updated: October 2026</p>
-        </header>
-        
-        <!-- Privacy Policy -->
-        <section class="section">
-            <h2 class="section-title">Privacy Policy</h2>
-            <div class="card">
-                <div class="prose">
-                    <h3>Information We Collect</h3>
-                    <p>The Warmth Engine Observatory collects minimal information necessary to operate the platform:</p>
-                    <ul>
-                        <li><strong>Subscription Reference:</strong> When you subscribe, payment is processed by Stripe through its Managed Payments service, under which Stripe (via Link) acts as merchant of record and seller of record for the transaction. Your customer and billing details are held by Stripe; WEO receives only a subscription reference to issue and manage your access token, and does not store your name, email, or payment details.</li>
-                        <li><strong>Contact Communications:</strong> If you email us, we retain that correspondence to respond to your enquiry.</li>
-                        <li><strong>API and MCP Requests:</strong> When the application programming interface (API) or the Model Context Protocol (MCP) server is called, WEO records the time, the endpoint or tool called, the parameters supplied (each value shortened; parameters that look like credentials are never recorded), the calling client's name and type, the browser or client identifier for some requests, the country of origin, the access tier and whether the call succeeded. These records measure platform use and are not linked to a subscriber. IP addresses are not stored, except for five minutes to limit repeated failed sign-in attempts.</li>
-                    </ul>
-                    
-                    <h3>Information We Do Not Collect</h3>
-                    <ul>
-                        <li>We do not use tracking cookies</li>
-                        <li>We do not sell data, or share it beyond the service providers named below</li>
-                        <li>We do not collect payment card details — Stripe handles all payment processing</li>
-                        <li>We do not use advertising or ad-tracking technologies</li>
-                    </ul>
-                    
-                    <h3>Third-Party Services</h3>
-                    <p><strong>Stripe:</strong> Stripe, as merchant of record, processes payment, calculates and remits applicable sales taxes and VAT, and holds your customer details. Your card statement will show a charge from LINK.COM. WEO receives a subscription reference to fulfil your subscription but does not receive or store payment card details.</p>
-                    <p><strong>GoatCounter:</strong> We use GoatCounter for aggregate, cookieless traffic analytics. The counting script is served from this domain (<code>/js/count.js</code>), not from a third-party CDN. It records page path, page title, the page address's query string, referrer, browser and screen size, and a country-level location; it sets no cookies, assigns no persistent identifier, and does not track visitors across sites or sessions.</p>
-                    <p><strong>Fonts, maps and scripts:</strong> Pages load typefaces from Google Fonts; the map page also loads map scripts from unpkg and map tiles from MapTiler. As with any web request, these services receive your IP address and browser details when a page loads.</p>
-                    <p><strong>Browser storage:</strong> If you enter an access token, it is stored in your browser's <code>localStorage</code> so that you remain signed in between visits. It stays on your device, is sent only to this domain to authenticate API and MCP requests, and is removed when you clear site data.</p>
-                    <p><strong>Resend:</strong> Transactional email (delivery of your access token) is sent via Resend.</p>
-                    <p><strong>Cloudflare:</strong> Cloudflare hosts the API and MCP server and the request records described above. Server error logs are kept by Cloudflare for up to seven days. Cloudflare's privacy policy applies to its services.</p>
-                    
-                    <h3>Data Retention</h3>
-                    <p>Your subscription reference is retained while your subscription is active and for a reasonable period afterward for support purposes. Contact correspondence is retained as needed to provide support. In API and MCP request records, the per-request detail (parameters, client names and browser identifiers) is removed after 13 months; daily totals without that detail are kept. Copies of request records that could not be written normally are deleted after 90 days. You may request deletion of your data by contacting us.</p>
-                    
-                    <h3>Your Rights</h3>
-                    <p>You have the right to request access to, correction of, or deletion of any personal data we hold. Contact us at the email below for any privacy-related requests.</p>
-                </div>
-            </div>
-        </section>
-        
-        <!-- Terms of Service -->
-        <section class="section">
-            <h2 class="section-title">Terms of Service</h2>
-            <div class="card">
-                <div class="prose">
-                    <h3>Acceptance of Terms</h3>
-                    <p>By accessing or using the Warmth Engine Observatory platform, you agree to be bound by these Terms of Service. If you do not agree, please do not use the platform.</p>
-                    
-                    <h3>Platform Description</h3>
-                    <p>WEO is a platform that tracks AI infrastructure coordination dynamics through verified events and the coordination connections between them. The platform provides research and analysis tools for understanding geopolitical AI infrastructure dynamics.</p>
-                    
-                    <h3>Use of Content</h3>
-                    <ul>
-                        <li><strong>Free Tier:</strong> Basic event information and map visualisation are freely accessible.</li>
-                        <li><strong>Analyst Tier:</strong> Full analysis, framework assessments, and detailed source documentation require an active subscription.</li>
-                        <li><strong>Attribution:</strong> If you reference WEO data or analysis in publications or presentations, please cite "Warmth Engine Observatory" with a link to the platform.</li>
-                        <li><strong>No Redistribution:</strong> Analyst-tier content should not be systematically redistributed or republished without permission.</li>
-                        <li><strong>Programmatic Access (API/MCP):</strong> The API and MCP server are provided for individual analytical use, subject to the tier gating where a subscription is required. Automated access must respect that gating; access credentials must not be shared or used to provide access to third parties.</li>
-                        <li><strong>No Bulk Extraction:</strong> Systematic extraction, scraping, or wholesale copying of the event and Coordination Connection corpus — whether via the website, the API, or the MCP server — for the purpose of reconstructing, redistributing, or operating a derivative dataset or service is not permitted.</li>
-                    </ul>
-                    
-                    <h3>Intellectual Property</h3>
-                    <p>WEO's original methodological contributions — including the Coordination Connections taxonomy and the specific integration of analytical frameworks for AI infrastructure coordination — are the intellectual property of Warmth Engine.</p>
-                    <p>WEO adapts established frameworks (Basel Committee G-SIB methodology, Keohane institutional cooperation theory, intelligence community verification standards) with appropriate attribution for the novel domain of AI infrastructure coordination.</p>
-                    <p>The underlying event data is compiled from public sources, which retain their original ownership and licensing.</p>
-                    <p>WEO's published methodology — the Methodology Manual and associated papers — is released under Creative Commons Attribution 4.0 (CC BY 4.0) and may be reused with attribution. This open licence applies to the methodology only. The compiled analyst-tier dataset — the verified event records, Coordination Connections, and Sovereign Capability Profile assessments — is not placed under CC BY 4.0 and remains subject to the Use of Content terms above.</p>
 
-                    <h3>Disclaimer</h3>
-                    <p>WEO provides documentation and analysis of AI infrastructure coordination dynamics. This content is for informational and research purposes only. WEO:</p>
-                    <ul>
-                        <li>Does not provide investment, legal, or policy advice</li>
-                        <li>Does not make predictions about future events</li>
-                        <li>Applies rigorous multi-source verification but cannot guarantee that underlying third-party sources are free from error</li>
-                        <li>Documents patterns rather than making causal claims</li>
-                    </ul>
-                    
-                    <h3>Limitation of Liability</h3>
-                    <p>WEO is provided "as is" without warranties of any kind. We are not liable for any decisions made based on platform content, or for any damages arising from platform use or inability to access the platform.</p>
-                    
-                    <h3>Subscription Terms</h3>
-                    <ul>
-                        <li>Subscriptions are processed through Stripe and are subject to the terms of Stripe and Link.</li>
-                        <li>Access tokens are for individual use and should not be shared</li>
-                        <li>We reserve the right to revoke access for terms violations</li>
-                        <li>Refunds are handled in accordance with Stripe's policies; Stripe may issue refunds within 60 days of purchase in certain cases.</li>
-                    </ul>
-                    
-                    <h3>Modifications</h3>
-                    <p>We may update these terms periodically. Continued use of the platform after changes constitutes acceptance of the modified terms. Significant changes will be noted with an updated "Last updated" date.</p>
-                    
-                    <h3>Governing Law</h3>
-                    <p>These terms are governed by the laws of England and Wales. We encourage resolving any concerns through good-faith communication in the first instance. If formal resolution is required, the courts of England and Wales shall have jurisdiction.</p>
-                </div>
-                
-                <div class="contact-box">
-                    <div class="contact-label">Contact</div>
-                    <a id="weoContactEmail" class="contact-email"></a>
-                    <script>!function(){var a=document.getElementById('weoContactEmail'),u='warm'+'thengine',d='proton'+'.me';a.href='mai'+'lto:'+u+'@'+d;a.textContent=u+'@'+d;}();</script>
-                </div>
-            </div>
-        </section>
-        
-        <!-- Footer -->
+        <main class="weo-methodology-body plain-page" id="main-content">
+                <h1>Privacy Policy &amp; Terms of Service</h1>
+                <p class="updated">Last updated: 30 December 2026</p>
+                <p>This page covers warmthengine.com, where Warmth Engine publishes the Compute Commitment Register. It also covers the register's server, <a href="https://warmthengine.com/mcp">https://warmthengine.com/mcp</a>, and the register's data addresses, <a href="https://warmthengine.com/api/commitments">https://warmthengine.com/api/commitments</a> and <a href="https://warmthengine.com/api/commitments/observations">https://warmthengine.com/api/commitments/observations</a>.</p>
+                <h2>Access</h2>
+                <p>Everything the register publishes is free to read, with no account and no token. Nothing on this site is sold.</p>
+                <h2>Licences and credit</h2>
+                <p>The register's data — its records, line items, figures, and observations, and the downloadable data file — is published under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). The Compute Commitment Register: Methodology is published under the same licence. The words of instruments quoted in the register stay under their owners' terms. Citation and quotation are permitted in every case.</p>
+                <p><em>The Compute Commitment Register: Codebook</em> and the <em>WEO Methodology Manual</em>, Version 1.5, are published under CC BY 4.0 too.</p>
+                <p>To credit the register's data, use the citation line on the register's page. The line carries the date of the current observation.</p>
+                <h2>What Warmth Engine records</h2>
+                <p>When the server or a data address is called, Warmth Engine records the time, the address or tool called, the parameters supplied, the calling client's name and type, the country, and whether the call succeeded. Each parameter's value is shortened, and a value that looks like a credential is never recorded. For some requests, the identifier of the browser or program is recorded too. For a request to a data address, the page that the request came from is recorded. The records measure how the server and the data addresses are used.</p>
+                <p>Warmth Engine's records hold no IP address, with one exception. One page of the site is for Warmth Engine's own use and has a sign-in. After a failed sign-in attempt on that page, the IP address is kept until five minutes after the last failed attempt, to limit repeated attempts, and it is then deleted automatically. A correct sign-in leaves no IP address in the records.</p>
+                <p>If you write to Warmth Engine by email, the correspondence is kept so that it can be answered.</p>
+                <h2>What the site does not do</h2>
+                <p>The site uses no tracking cookies and carries no advertising. Warmth Engine sells no data and shares none beyond the services named on this page.</p>
+                <h2>Services that the site uses</h2>
+                <p>The site counts visits with GoatCounter, in aggregate and without cookies. The counting script is served from this domain. It records the page's path and title, the query string of the page's address, the referrer, the browser and screen size, and a country-level location. It sets no cookies, assigns no persistent identifier, and does not track visitors across sites or sessions.</p>
+                <p>Pages load typefaces from Google Fonts. As with any web request, Google Fonts receives your IP address and browser details when a page loads.</p>
+                <p>Cloudflare delivers the site's pages and hosts the server, the data addresses, and the records of calls. It receives your IP address and browser details with every request. Cloudflare keeps server error logs for up to seven days, and its privacy policy applies to its services.</p>
+                <p>GitHub hosts the site's pages through GitHub Pages. GitHub may also receive your IP address, and <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">its documentation</a> says that it logs visitors' IP addresses for security.</p>
+                <h2>Your browser</h2>
+                <p>The site's public pages keep nothing in your browser, with one exception. If you turn the counting off by adding <code>#toggle-goatcounter</code> to a page's address, the counting script keeps one mark in your browser.</p>
+                <h2>How long records are kept</h2>
+                <p>The detail of each recorded call, including the page that a request came from, is removed after 13 months. Daily totals without that detail are kept. Where a record of a call cannot be written in the usual way, a copy is kept, and it is deleted after 90 days. Correspondence by email is kept for as long as it is needed to answer it.</p>
+                <h2>Your rights</h2>
+                <p>You can ask for access to, correction of, or deletion of any personal data that Warmth Engine holds about you. Write to warmthengine@proton.me.</p>
+                <h2>These terms</h2>
+                <p>By using the site, the register's data, or the server, you accept these terms.</p>
+                <p>Warmth Engine may change these terms. The date at the top of this page shows the latest change, and using the site after that date means accepting the changed terms.</p>
+                <h2>Disclaimer</h2>
+                <p>The register's content is for information and research. Warmth Engine gives no investment, legal, or policy advice, and it makes no predictions. Every verification recorded in the register was performed against its source, but Warmth Engine cannot guarantee that a source is free from error.</p>
+                <h2>Liability</h2>
+                <p>The site, the register, and the server are provided "as is", without warranties of any kind. Warmth Engine is not liable for decisions made on the basis of their content, or for damage that arises from their use or from a failure to reach them.</p>
+                <h2>Governing law</h2>
+                <p>These terms are governed by the laws of England and Wales. Where a concern cannot be settled by correspondence, the courts of England and Wales have jurisdiction.</p>
+                <h2>Contact</h2>
+                <p>Write to warmthengine@proton.me.</p>
+        </main>
+
         <footer class="page-footer">
-            <p class="footer-version">Methodology V1.5 · WEO v1.5.0</p>
-            <p class="footer-text">© 2026 Warmth Engine Observatory</p>
-            <p class="footer-text"><a href="https://warmthengine.com/mcp">MCP reference</a> · <a href="/llms.txt">llms.txt</a></p>
+            <p class="footer-version">Methodology V1.1 &middot; Warmth Engine v1.0.0 &middot; Epoch E2</p>
+            <p class="footer-text">&copy; 2026 Warmth Engine</p>
+            <p class="footer-links"><a href="/legal.html">Privacy Policy &amp; Terms of Service</a></p>
+            <p class="footer-links"><a href="https://warmthengine.com/mcp">MCP reference</a> &middot; <a href="/llms.txt">llms.txt</a></p>
         </footer>
-        
+
     </div>
-    
+
     <script>
-      // Navigation toggle for mobile
-      const navToggle = document.getElementById('navToggle');
-      const navLinks = document.getElementById('navLinks');
-
-      if (navToggle && navLinks) {
+    // Navigation toggle (mobile)
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    if (navToggle && navLinks) {
         navToggle.addEventListener('click', function() {
-          navLinks.classList.toggle('open');
-          const isOpen = navLinks.classList.contains('open');
-          navToggle.setAttribute('aria-expanded', isOpen);
+            navLinks.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', navLinks.classList.contains('open'));
         });
-
-        // Close menu when clicking outside
         document.addEventListener('click', function(e) {
-          if (!navLinks.contains(e.target) && !navToggle.contains(e.target)) {
-            navLinks.classList.remove('open');
-          }
+            if (!navLinks.contains(e.target) && !navToggle.contains(e.target)) {
+                navLinks.classList.remove('open');
+            }
         });
-      }
+    }
     </script>
-<script data-goatcounter="https://warmthengine.goatcounter.com/count"
-        async src="/js/count.js"></script>
-<script>
-(function(){
-  var v = document.querySelector('meta[name="weo-version"]');
-  if (v) console.log('WEO v' + v.getAttribute('content'));
-})();
-</script>
+    <script data-goatcounter="https://warmthengine.goatcounter.com/count" async src="/js/count.js"></script>
 </body>
 </html>

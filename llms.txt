@@ -1,67 +1,39 @@
-# Warmth Engine Observatory
+# Warmth Engine · Compute Commitment Register
 
-> A Coordination Intelligence platform systematically tracking AI infrastructure coordination dynamics across geopolitical blocs through verified events, typed Coordination Connections, and Sovereign Capability Profiles.
+> Verified records of computing capacity committed to societal challenges.
 
-The corpus is built for machine consumers and served via an MCP server (JSON-RPC 2.0) and a REST API. Every classification traces to a published, DOI-registered methodology. Evidence-based classification from primary sources with post-implementation verification — observable facts over inferred meaning.
+The Compute Commitment Register records, for any named actor, publicly documented commitments of computing capacity to a stated societal challenge, and records whether the instrument states that the capacity is for AI. It is published and maintained by Warmth Engine.
 
-## What WEO tracks
+Each record rests on one instrument, such as a budget line, an award list, or a filing, and states what that instrument commits. The register holds the instrument for every commitment it records. Each record is counted once under every challenge it names.
 
-Events are classified through a five-stage pipeline by three orthogonal systems — Event Type (Coordination, Infrastructure, Policy, Corporate), Tier (Cross-Bloc, Between-Bloc, Intra-Bloc), and Domain (Energy/Infrastructure, Security, Technology, Trade) — with two analytical enrichment layers: Industry Tags and Environmental Nexus Tags. The Warmth Engine Ratio (WER) measures the balance between documented environmental resource demand (ENT-1) and documented environmental governance (ENT-5) across applicable events.
+The figures describe compute commitments Warmth Engine has located and verified against the register's evidence standard, not the population of commitments that exist. Counts are floors. Coverage expands as instruments are found. A record's presence carries no information about its scale beyond its band; declared quantities are shown as published and are never compared or summed. The challenge list is a dated observation of the lists of the institutions that pass the qualifying definition and changes only at an epoch boundary.
 
-Coordination Connections across seven defined types — including policy cascades, parallel policies, and funding flows — map documented relationships between events at three confidence levels (CC-V Verified, CC-E Established, CC-A Analytical).
+Every published figure is a dated observation. An epoch is the period during which the Challenge List Reference is unchanged: its rules, its institutions, and its table of candidates. Figures are comparable only within an epoch.
 
-Sovereign Capability Profiles assess state actors across seven AI infrastructure dimensions through a three-gate designation framework producing four designations: Principal AI Actor (PAA), AI Infrastructure Keystone (AIK), Advanced Capability State (ACS), and Participant.
+Everything the register publishes is free to read, with no account and no token.
 
-The Compute Commitment Register records, for any named actor, publicly documented commitments of computing capacity to societal challenges — one record per instrument, quantities as declared and never summed — assigned to the Challenge List Reference, a fixed, epoch-stamped list derived by a threshold rule over the challenge lists of qualifying institutions. Events whose own source is a register record carry a Challenge Attribution.
+The register's data — its records, line items, figures, and observations, and the downloadable data file — is published under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). The Compute Commitment Register: Methodology is published under the same licence. The words of instruments quoted in the register stay under their owners' terms. Citation and quotation are permitted in every case.
 
-## Currency
+The register's page shows the current citation line for the data. Every reply of the tool `get_commitments` carries the current line too, in its `citation` part.
 
-WEO is a verified, dated record, not a live feed. Events enter after a six-month verification lag from implementation — 60 days for verified product releases (models, platforms and equivalent software products meeting the reduced-lag conditions). For product releases, implementation is general availability; preview, waitlist and beta phases are not implementation. Each event's `date` is its implementation date, and its `versionDate` the date of its current version. The Bloc Membership Register and the Sovereign Capability Profiles are published as dated, versioned snapshots, and the Compute Commitment Register as dated observations.
+The Warmth Engine Observatory, a Warmth Engine project, tracked AI infrastructure coordination dynamics across geopolitical blocs through verified events and the Coordination Connections between them. It was frozen on 30 December 2026. The Observatory's data is no longer served. The Observatory's papers are listed on [About](https://warmthengine.com/about.html).
 
 ## Machine access
 
-- [MCP server](https://warmthengine.com/mcp): 18 read-only tools over the corpus — events, Coordination Connections (CCs), Sovereign Capability Profile (SCP) actors, coordination topology, methodology lookup, and Contribution Architecture lookup. JSON-RPC 2.0 over streamable-HTTP. A human-readable tool reference (descriptions + input schemas) is served at the same URL when fetched with Accept: text/html.
-- [Compute Commitment Register](https://warmthengine.com/commitments/): verified computing capacity commitments to societal challenges, with the Challenge List Reference and dated observations. Same values via /api/commitments and /api/commitments/observations.
-- [REST API](https://warmthengine.com/api/events): read-only JSON over the corpus. Key endpoints: /api/events, /api/connections, /api/actors, /api/scp, /api/topology, /api/threads, /api/blocs, /api/metrics, /api/commitments, /api/health.
-- Full-tier access: send an access token as an `Authorization: Bearer weo_...` header on the MCP or REST endpoints; tokens are obtained by subscription — see /support.
+- [MCP server](https://warmthengine.com/mcp): the tool `get_commitments` returns the register. Its views are `table`, `actors`, `records`, and `challenges`, and `record_id` returns one record in full. JSON-RPC 2.0 over streamable-HTTP.
+- [Register data](https://warmthengine.com/api/commitments): the register's data, with the same values as the register's page.
+- [Observation log](https://warmthengine.com/api/commitments/observations): the observation log, which holds every dated observation.
+- [The register's page](https://warmthengine.com/commitments/): the register for readers, with links to the downloadable data file (CSV), its companion file, and the Challenge List Reference's file.
 
-## Data tiers
+## Documents
 
-Free (unauthenticated): the full shape of the corpus — every event's classification, description, investment picture, and Environmental Nexus Tags; every Coordination Connection's structural record; the complete coordination topology with traversal; capability signatures and event-to-dimension capability links; every actor's designation and seven-dimension heatmap; Infrastructure Threads; the Bloc Membership Register; and methodology resolution.
-
-Analyst (authenticated): adds the evidence layer — source URLs with archival snapshots, tier rationales, bloc analyses, significance framework assessments (Basel-5, Keohane, PISA-5, Route-Based), full SCP dimensional analyses (constraint, qualification, sources), CC evidence panels with criteria assessments, and version history.
-
-Free-tier responses on gated endpoints include a `full_tier` metadata block naming the withheld fields and the unlock path.
-
-Sample records return every field on both tiers as worked examples: events 01, 04, 06, 14, 22, 91; actor US (United States).
-
-Subscribe at [/support](https://warmthengine.com/support.html) (US$25/month). Institutional access by enquiry: warmthengine@proton.me.
-
-## Getting started
-
-Three guided-journey prompts (`journey_coordination` / `journey_material` / `journey_stack`) and the `weo://journeys` resource provide worked starting calls across the coordination, material, and capability layers. Use `get_methodology` to resolve any vocabulary the tools return, and `get_contribution` for contributor-programme terms.
-
-## Methodology (peer-citable, Zenodo)
-
-- [WEO Methodology Manual](https://doi.org/10.5281/zenodo.18427565)
-- [WEO Methodology Rationale](https://doi.org/10.5281/zenodo.18427582)
-- [Towards Coordination Science (TCS)](https://doi.org/10.5281/zenodo.18427584)
-- [Tier-Crossing Dynamics (TCD)](https://doi.org/10.5281/zenodo.18427586)
-- [WEO Contribution Architecture](https://doi.org/10.5281/zenodo.21495917)
-- [The Compute Commitment Register](https://doi.org/10.5281/zenodo.22785950): method, Challenge List Reference and pilot observations (Methodology Working Note)
-- [Contribution Architecture — self-hosted edition](https://warmthengine.com/research/contribution-architecture/): the CA paper with section anchors; vocabulary resolves via the get_contribution MCP tool.
-- [The Compute Commitment Register — self-hosted edition](https://warmthengine.com/research/compute-commitment-register/): the note with section anchors.
-- [Errata & Corrigenda](https://warmthengine.com/research/methodology/errata/): public correction record for the methodology publications; machine-readable mirror at errata.json
-- [Coordination Metrics — baseline results](https://warmthengine.com/research/metrics/): dated observations of the TCS §III metrics (Cross-Sector Transmission Frequency with its permutation null model; the cross-sector transmission matrix). Pre-operational — observations of the documented record, not measurements of the coordination landscape. Same values via /api/metrics and the get_metrics MCP tool — one stored observation series behind all three surfaces.
+- [The Compute Commitment Register: Methodology, Version 1.1](https://warmthengine.com/commitments/methodology/v1.1/): the register's method. DOI: https://doi.org/10.5281/zenodo.25174397
+- [The Compute Commitment Register: Codebook](https://warmthengine.com/commitments/codebook/v1.1/): five rules of the vocabulary layer and ten rules of the expert side, stated in full.
+- [Challenge List Reference](https://warmthengine.com/commitments/): the fixed-order list of societal challenges to which records are assigned. The register's page shows the current edition and links its file.
+- [WEO Methodology Manual, Version 1.5](https://warmthengine.com/research/methodology/manual/): written for the Warmth Engine Observatory, which is frozen, and listed because the register's Methodology uses three of the Manual's sections. DOI: https://doi.org/10.5281/zenodo.21278280
 
 ## Site
 
-- [Atlas](https://warmthengine.com/atlas.html): network, timeline, and connectedness views of the coordination corpus with guided journeys across coordination, material, and stack substrates
-- [Events](https://warmthengine.com/events.html): verified event database with classification, enrichment layers, and Coordination Connection links
-- [Profiles](https://warmthengine.com/profiles/): Sovereign Capability Profile assessments with dimension scoring and Dimension Watch
-- [Bloc register](https://warmthengine.com/blocs.html): geopolitical bloc classifications underpinning the tier system
-- [Commitments](https://warmthengine.com/commitments/): Compute Commitment Register — verified computing capacity commitments to societal challenges, by challenge and by committing organisation
-- [Research](https://warmthengine.com/research.html): independent theoretical research, methodology extensions, and the platform Contribution Architecture (Open Access, Zenodo)
-- [Methodology](https://warmthengine.com/methodology.html): five-stage pipeline overview with Manual and Rationale access
-- [Support](https://warmthengine.com/support.html): access tiers and pricing
-- [warmthengine.com](https://warmthengine.com): main site
+- [Methodology](https://warmthengine.com/methodology.html): the list of the documents that state the register's method and its rules.
+- [About](https://warmthengine.com/about.html): who keeps the register, how it is made, what stays fixed, corrections, and the earlier work.
+- [Privacy Policy & Terms of Service](https://warmthengine.com/legal.html): what is recorded when the server or a data address is called, and the terms.

@@ -2,15 +2,21 @@
 <html lang="en-GB">
 <head>
     <meta charset="UTF-8">
-    <meta name="weo-version" content="1.5.0">
+    <meta name="weo-version" content="1.0.0">
     <link rel="icon" href="/favicon.ico" sizes="32x32">
     <link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="manifest" href="/site.webmanifest">
     <meta name="theme-color" content="#0f172a">
-    <meta property="og:image" content="https://warmthengine.com/og-image.png">
+    <meta property="og:image" content="https://warmthengine.com/social-card.png?v=20261031">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Warmth Engine · Compute Commitment Register">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://warmthengine.com/social-card.png?v=20261031">
+    <meta name="twitter:image:alt" content="Warmth Engine · Compute Commitment Register">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Page Not Found — Warmth Engine Observatory</title>
+    <title>Page not found | Warmth Engine</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap" rel="stylesheet">
@@ -99,13 +105,13 @@
             color: var(--weo-surface-base);
         }
         
-        .observatory-badge {
+        .site-badge {
             margin-top: 3rem;
             padding-top: 2rem;
             border-top: 1px solid rgba(255, 255, 255, 0.1);
         }
         
-        .observatory-badge span {
+        .site-badge span {
             font-family: 'Geist Mono', 'Fira Code', 'Consolas', monospace;
             font-size: 0.875rem;
             color: var(--weo-text-secondary);
@@ -116,7 +122,6 @@
             margin-top: 1rem;
             font-size: 0.75rem;
             color: var(--weo-text-secondary);
-            opacity: 0.6;
         }
 
         /* ==========================================================
@@ -147,25 +152,16 @@
 <body>
     <div class="container" id="main-content">
         <div class="error-code">404</div>
-        <h1 class="error-title">Page Not Found</h1>
-        <p class="error-message">
-            The page you're looking for doesn't exist or has been moved. 
-            Return to the Observatory to continue exploring AI infrastructure coordination dynamics.
-        </p>
-        <a href="/" class="home-link">Return to Observatory</a>
-        <div class="observatory-badge">
-            <span>WARMTH ENGINE OBSERVATORY</span>
-            <p style="text-align:center;font-family:ui-monospace,'SF Mono','Consolas',monospace;font-size:11px;opacity:0.4;color:#94A3B8;margin-top:12px;margin-bottom:12px;">Methodology V1.5 · WEO v1.5.0</p>
-            <p class="copyright">© 2026 Warmth Engine Observatory</p>
+        <h1 class="error-title">Page not found</h1>
+        <p class="error-message">There is no page at this address. The Compute Commitment Register is on the front page.</p>
+        <a href="/" class="home-link">Go to the front page</a>
+        <div class="site-badge">
+            <span>WARMTH ENGINE</span>
+            <p style="text-align:center;font-family:ui-monospace,'SF Mono','Consolas',monospace;font-size:11px;color:#94A3B8;margin-top:12px;margin-bottom:12px;">Methodology V1.1 &middot; Warmth Engine v1.0.0 &middot; Epoch E2</p>
+            <p class="copyright">&copy; 2026 Warmth Engine</p>
         </div>
     </div>
 <script data-goatcounter="https://warmthengine.goatcounter.com/count"
         async src="/js/count.js"></script>
-<script>
-(function(){
-  var v = document.querySelector('meta[name="weo-version"]');
-  if (v) console.log('WEO v' + v.getAttribute('content'));
-})();
-</script>
 </body>
 </html>
