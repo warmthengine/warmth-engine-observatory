@@ -30,6 +30,7 @@ The licence's full text is at https://creativecommons.org/licenses/by/4.0/legalc
 | *The Compute Commitment Register: Methodology*, Version 1.1 | CC BY 4.0 |
 | Compute Commitment Register — Challenge List Reference | CC BY 4.0 |
 | *The Compute Commitment Register: Codebook* | CC BY 4.0 |
+| *How commitments are recorded* | CC BY 4.0 |
 | The published papers of the Warmth Engine Observatory, which are listed on [About](https://warmthengine.com/about.html) | CC BY 4.0 |
 
 The Warmth Engine Observatory was frozen on 30 December 2026, and its data is no longer served. No licence is offered for that data.
@@ -45,6 +46,8 @@ The Warmth Engine Observatory was frozen on 30 December 2026, and its data is no
 **The Challenge List Reference.** Give Warmth Engine as the author, then the title and the edition that the file prints, then warmthengine.com/commitments/.
 
 **The codebook.** Warmth Engine (2026). *The Compute Commitment Register: Codebook*. https://warmthengine.com/commitments/codebook/v1.1/
+
+**The guide.** Warmth Engine (2027). *How commitments are recorded*. https://warmthengine.com/commitments/guide/
 
 **The Manual.** Warmth Engine (2026). *WEO Methodology Manual*, Version 1.5. Zenodo. https://doi.org/10.5281/zenodo.21278280
 

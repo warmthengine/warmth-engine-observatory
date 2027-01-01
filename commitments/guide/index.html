@@ -1,0 +1,1546 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <!-- How commitments are recorded: a guide to the Compute Commitment Register (January 2027). -->
+    <meta charset="UTF-8">
+    <meta name="weo-version" content="1.0.0">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="canonical" href="https://warmthengine.com/commitments/guide/">
+    <meta property="og:url" content="https://warmthengine.com/commitments/guide/">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How commitments are recorded: a guide to the Compute Commitment Register | Warmth Engine</title>
+    <meta name="description" content="This guide explains in plain terms how the Compute Commitment Register records commitments of computing capacity to societal challenges, and what a published commitment must show.">
+    <meta name="keywords" content="compute commitments; compute allocation; societal challenges; challenge taxonomy; institutional risk lists; evidence standard; register methodology; AI for good; public research computing">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="How commitments are recorded: a guide to the Compute Commitment Register | Warmth Engine">
+    <meta property="og:description" content="This guide explains in plain terms how the Compute Commitment Register records commitments of computing capacity to societal challenges, and what a published commitment must show.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://warmthengine.com/social-card.png?v=20261031">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Warmth Engine · Compute Commitment Register">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How commitments are recorded: a guide to the Compute Commitment Register | Warmth Engine">
+    <meta name="twitter:description" content="This guide explains in plain terms how the Compute Commitment Register records commitments of computing capacity to societal challenges, and what a published commitment must show.">
+    <meta name="twitter:image" content="https://warmthengine.com/social-card.png?v=20261031">
+    <meta name="twitter:image:alt" content="Warmth Engine · Compute Commitment Register">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "name": "How commitments are recorded",
+      "headline": "How commitments are recorded",
+      "description": "This guide explains in plain terms how the Compute Commitment Register records commitments of computing capacity to societal challenges, and what a published commitment must show.",
+      "url": "https://warmthengine.com/commitments/guide/",
+      "datePublished": "2027-01",
+      "inLanguage": "en-GB",
+      "author": {
+        "@type": "Organization",
+        "name": "Warmth Engine",
+        "url": "https://warmthengine.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Warmth Engine",
+        "url": "https://warmthengine.com"
+      },
+      "citation": {
+        "@type": "ScholarlyArticle",
+        "name": "The Compute Commitment Register: Methodology",
+        "version": "1.1",
+        "url": "https://doi.org/10.5281/zenodo.25174397"
+      },
+      "isAccessibleForFree": true,
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Warmth Engine",
+        "url": "https://warmthengine.com"
+      }
+    }
+    </script>
+
+    <style>
+        :root {
+            --weo-surface-base: #0F172A;
+            --weo-surface-raised: #1E293B;
+            --weo-surface-overlay: #334155;
+            --weo-border-primary: #334155;
+            --weo-border-subtle: #475569;
+            --weo-text-primary: #E2E8F0;
+            --weo-text-secondary: #CBD5E1;
+            --weo-text-tertiary: #94A3B8;
+            --weo-text-muted: #94A3B8;
+            --weo-accent-primary: #3B82F6;
+            --weo-accent-hover: #60A5FA;
+            --weo-accent-teal: #2DD4BF;
+            --weo-bloc-cross: #2DD4BF;
+            --weo-cross-glow: rgba(45, 212, 191, 0.15);
+            --weo-cross-bg: rgba(45, 212, 191, 0.08);
+            --weo-status-positive: #22C55E;
+            --weo-status-positive-bg: rgba(34, 197, 94, 0.12);
+            --weo-status-negative: #F87171;
+            --weo-font-sans: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            --weo-font-mono: 'Geist Mono', 'Fira Code', 'Consolas', monospace;
+            --weo-space-xs: 0.25rem;
+            --weo-space-sm: 0.5rem;
+            --weo-space-md: 1rem;
+            --weo-space-lg: 1.5rem;
+            --weo-space-xl: 2rem;
+            --weo-space-2xl: 3rem;
+            --weo-space-3xl: 4rem;
+            --weo-radius-sm: 4px;
+            --weo-radius-md: 8px;
+            --weo-radius-lg: 12px;
+            --weo-duration-instant: 80ms;
+            --weo-duration-fast: 150ms;
+            --weo-duration-normal: 200ms;
+            --weo-duration-slow: 300ms;
+            --weo-ease-out: cubic-bezier(0.33, 1, 0.68, 1);
+            --weo-ease-in: cubic-bezier(0.32, 0, 0.67, 0);
+            --weo-ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+            --weo-hover-overlay: rgba(255, 255, 255, 0.06);
+            --weo-focus-ring: #60A5FA;
+            --weo-focus-ring-offset: 2px;
+        }
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        *:focus { outline: none; }
+        *:focus-visible { outline: 2px solid var(--weo-focus-ring); outline-offset: var(--weo-focus-ring-offset); border-radius: 4px; }
+        button:focus-visible, a:focus-visible { outline: 2px solid var(--weo-focus-ring); outline-offset: 2px; }
+
+        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+        button:active, .btn:active { transform: scale(0.97); }
+
+        html { font-size: 16px; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+        body {
+            font-family: var(--weo-font-sans);
+            background-color: var(--weo-surface-base);
+            color: var(--weo-text-primary);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: var(--weo-space-2xl) var(--weo-space-lg);
+        }
+
+        /* Navigation */
+        .weo-nav { display: flex; align-items: center; justify-content: space-between; padding: var(--weo-space-md) 0; margin-bottom: var(--weo-space-xl); border-bottom: 1px solid var(--weo-border-primary); }
+        .weo-nav-brand { display: flex; align-items: center; gap: var(--weo-space-sm); text-decoration: none; color: var(--weo-text-primary); font-weight: 580; font-size: 0.875rem; transition: color var(--weo-duration-fast) var(--weo-ease-out); }
+        .weo-nav-brand:hover { color: #2DD4BF; text-decoration: none; }
+        .weo-nav-logo { height: 28px; display: flex; align-items: center; color: #2DD4BF; } .weo-nav-logo svg { display: block; }
+        .weo-nav-links { display: flex; align-items: center; gap: var(--weo-space-xs); }
+        .weo-nav-links a { padding: var(--weo-space-xs) var(--weo-space-sm); color: var(--weo-text-tertiary); text-decoration: none; font-size: 0.8125rem; font-weight: 500; border-radius: var(--weo-radius-sm); transition: all var(--weo-duration-fast) var(--weo-ease-out); }
+        .weo-nav-links a:hover { color: var(--weo-text-primary); background: rgba(59, 130, 246, 0.1); }
+        .weo-nav-links a.active { color: #2DD4BF; background: rgba(45, 212, 191, 0.1); }
+        .weo-nav-toggle { display: none; width: 32px; height: 32px; background: var(--weo-surface-overlay); border: 1px solid var(--weo-border-primary); border-radius: var(--weo-radius-sm); cursor: pointer; flex-direction: column; align-items: center; justify-content: center; gap: 4px; }
+        .weo-nav-toggle span { display: block; width: 16px; height: 2px; background: var(--weo-text-tertiary); border-radius: 1px; }
+        @media (min-width: 768px) {
+            .weo-nav-links { gap: 2px; }
+            .weo-nav-links a { padding: 4px 6px; font-size: 0.75rem; }
+        }
+        @media (min-width: 768px) and (max-width: 899px) {
+            .weo-nav-brand > span:not(.weo-nav-logo) { display: none; }
+        }
+        @media (max-width: 767px) {
+            .weo-nav { position: relative; }
+            .weo-nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; background: rgba(15, 23, 42, 0.97); border: 1px solid rgba(96, 165, 250, 0.2); border-top: 2px solid rgba(96, 165, 250, 0.8); border-radius: var(--weo-radius-md); padding: var(--weo-space-sm); margin-top: var(--weo-space-sm); z-index: 100; box-shadow: 0 4px 24px rgba(0, 0, 0, 0.5); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+            .weo-nav-links.open { display: flex; }
+            .weo-nav-links a { width: 100%; padding: var(--weo-space-sm) var(--weo-space-md); }
+            .weo-nav-toggle { display: flex; min-width: 44px; min-height: 44px; }
+        }
+
+        /* Footer */
+        footer { margin-top: var(--weo-space-2xl); padding-top: var(--weo-space-lg); border-top: 1px solid var(--weo-border-primary); }
+        .footer-text { font-size: 0.75rem; color: var(--weo-text-muted); line-height: 1.6; }
+        .footer-version { text-align: right; font-family: var(--weo-font-mono); font-size: 11px; color: var(--weo-text-muted); margin-bottom: var(--weo-space-sm); }
+        .footer-links { margin-top: 0.5rem; }
+        .footer-links a { color: var(--weo-text-muted); font-size: 0.75rem; }
+        .footer-links a:hover { color: #3B82F6; }
+
+
+        /* Publication container — wider than regular pages */
+        .pub-container {
+            max-width: 1200px;
+        }
+
+        /* Publication header */
+        .weo-pub-header {
+            margin-bottom: 2rem;
+            padding: 2rem;
+            background: var(--weo-surface-raised);
+            border: 1px solid var(--weo-border-primary);
+            border-radius: var(--weo-radius-lg);
+            box-shadow: 0 4px 24px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.03);
+        }
+
+        .weo-pub-title {
+            font-size: 1.75rem;
+            font-weight: 580;
+            color: var(--weo-text-primary);
+            letter-spacing: -0.02em;
+            margin-bottom: 0.75rem;
+        }
+
+        .weo-pub-meta {
+            font-size: 0.875rem;
+            color: var(--weo-text-tertiary);
+            margin-bottom: 1rem;
+        }
+
+        .meta-sep { margin: 0 0.5rem; color: var(--weo-text-muted); }
+
+        .weo-pub-actions {
+            display: flex;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .weo-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            border-radius: var(--weo-radius-md);
+            font-size: 0.875rem;
+            font-weight: 580;
+            text-decoration: none;
+            transition: all 150ms ease;
+        }
+
+        .weo-btn--primary {
+            background: var(--weo-accent-primary);
+            color: #fff;
+        }
+        .weo-btn--primary:hover { background: var(--weo-accent-hover); }
+
+        .weo-btn--secondary {
+            background: var(--weo-surface-overlay);
+            color: var(--weo-text-primary);
+            border: 1px solid var(--weo-border-primary);
+        }
+        .weo-btn--secondary:hover { background: var(--weo-border-primary); }
+
+        .weo-doi-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: var(--weo-font-mono);
+            font-size: 0.8125rem;
+            background: var(--weo-surface-overlay);
+            padding: 0.25rem 0.75rem;
+            border-radius: var(--weo-radius-sm);
+            margin-bottom: 0.75rem;
+        }
+
+        .doi-label {
+            font-weight: 580;
+            color: var(--weo-text-muted);
+            font-size: 0.6875rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+
+        .weo-doi-badge a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+        .weo-doi-badge a:hover { color: #60a5fa; text-decoration: underline; }
+
+        .doi-note {
+            color: var(--weo-text-muted);
+            font-size: 0.75rem;
+            font-family: var(--weo-font-sans);
+        }
+
+        .weo-version-history {
+            font-size: 0.8125rem;
+            color: var(--weo-text-tertiary);
+        }
+        .version-current { color: var(--weo-text-primary); font-weight: 580; }
+        .version-link { color: #60a5fa; text-decoration: none; }
+        .version-link:hover { color: #60a5fa; text-decoration: underline; }
+
+        /* Two-column layout */
+        .weo-pub-layout {
+            display: flex;
+            gap: 2rem;
+            align-items: flex-start;
+        }
+
+        /* Sticky ToC */
+        .weo-toc {
+            position: sticky;
+            top: 80px;
+            max-height: calc(100vh - 100px);
+            overflow-y: auto;
+            width: 260px;
+            flex-shrink: 0;
+            font-size: 0.8125rem;
+            border-right: 1px solid var(--weo-border-primary);
+            padding-right: 1rem;
+        }
+
+        .toc-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.75rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--weo-border-primary);
+        }
+
+        .toc-title {
+            font-size: 0.6875rem;
+            font-weight: 580;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--weo-text-muted);
+        }
+
+        .toc-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--weo-text-muted);
+            cursor: pointer;
+            font-size: 1rem;
+            padding: 0.25rem;
+        }
+
+        .toc-body {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .toc-body ul {
+            list-style: none;
+            padding-left: 0.75rem;
+            margin: 0;
+        }
+
+        .toc-body a {
+            display: block;
+            color: var(--weo-text-tertiary);
+            text-decoration: none;
+            padding: 0.2rem 0.5rem;
+            border-radius: var(--weo-radius-sm);
+            border-left: 2px solid transparent;
+            margin-bottom: 0.1rem;
+            transition: color 150ms ease, border-color 150ms ease;
+            font-size: 0.8rem;
+            line-height: 1.4;
+        }
+
+        .toc-body a:hover { color: var(--weo-text-primary); }
+
+        .toc-body a.active {
+            color: #60a5fa;
+            border-left: 2px solid #60a5fa;
+            padding-left: 0.5rem;
+        }
+
+        /* Methodology body */
+        .weo-methodology-body {
+            flex: 1;
+            min-width: 0;
+            font-family: var(--weo-font-sans);
+            font-weight: 380;
+            font-size: 1rem;
+            line-height: 1.65;
+            color: var(--weo-text-primary);
+            max-width: 52rem;
+        }
+
+        .weo-methodology-body h1 {
+            font-size: 1.75rem;
+            font-weight: 580;
+            margin-top: 3.5rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--weo-border-primary);
+            color: var(--weo-text-primary);
+            letter-spacing: -0.02em;
+        }
+
+        .weo-methodology-body h2 {
+            font-weight: 580;
+            font-size: 1.5rem;
+            margin-top: 3rem;
+            margin-bottom: 0.75rem;
+            color: var(--weo-text-primary);
+        }
+
+        .weo-methodology-body h3 {
+            font-weight: 560;
+            font-size: 1.25rem;
+            margin-top: 2rem;
+            margin-bottom: 0.5rem;
+            color: var(--weo-text-primary);
+        }
+
+        .weo-methodology-body h4 {
+            font-weight: 540;
+            font-size: 1.1rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--weo-text-secondary);
+        }
+
+        .weo-methodology-body p { margin-bottom: 1rem; }
+
+        .weo-methodology-body ul, .weo-methodology-body ol {
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .weo-methodology-body li { margin-bottom: 0.25rem; }
+
+        .weo-methodology-body strong { font-weight: 580; color: var(--weo-text-primary); }
+
+        .weo-methodology-body em { color: var(--weo-text-secondary); }
+
+        .weo-methodology-body a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+        .weo-methodology-body a:hover { color: #60a5fa; text-decoration: underline; }
+
+        .weo-methodology-body table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 1.5rem 0;
+            font-size: 0.875rem;
+            display: block;
+            overflow-x: auto;
+        }
+
+        .weo-methodology-body th {
+            background: var(--weo-surface-raised);
+            font-weight: 580;
+            text-align: left;
+            padding: 0.75rem;
+            border: 1px solid var(--weo-border-primary);
+        }
+
+        .weo-methodology-body td {
+            padding: 0.75rem;
+            border: 1px solid var(--weo-border-primary);
+            vertical-align: top;
+        }
+
+        .weo-methodology-body tr:nth-child(even) td {
+            background: rgba(255,255,255,0.02);
+        }
+
+        .weo-methodology-body code {
+            font-family: var(--weo-font-mono);
+            font-size: 0.875em;
+            background: rgba(255,255,255,0.06);
+            padding: 0.15em 0.35em;
+            border-radius: 4px;
+        }
+
+        .weo-methodology-body pre {
+            background: var(--weo-surface-raised);
+            border: 1px solid var(--weo-border-primary);
+            border-radius: var(--weo-radius-md);
+            padding: 1rem;
+            overflow-x: auto;
+            margin: 1.5rem 0;
+        }
+
+        .weo-methodology-body pre code {
+            background: none;
+            padding: 0;
+            font-size: 0.875rem;
+        }
+
+        .weo-methodology-body blockquote {
+            border-left: 3px solid var(--weo-border-subtle);
+            padding-left: 1rem;
+            color: var(--weo-text-secondary);
+            margin: 1rem 0;
+        }
+
+        .weo-methodology-body hr {
+            border: none;
+            border-top: 1px solid var(--weo-border-primary);
+            margin: 2rem 0;
+        }
+
+        /* Deep-link highlighting — permanent subtle background */
+        html { scroll-behavior: smooth; }
+        [id] { scroll-margin-top: 5ex; }
+
+        :target {
+            background-color: rgba(96, 165, 250, 0.10);
+            border-radius: 4px;
+            padding: 2px 0;
+        }
+
+        /* Span-based anchors: highlight the next sibling element */
+        span[id^="section-"]:target + h1,
+        span[id^="section-"]:target + h2,
+        span[id^="section-"]:target + h3,
+        span[id^="section-"]:target + h4,
+        span[id^="section-"]:target + p,
+        span[id^="section-"]:target + ul,
+        span[id^="section-"]:target + ol,
+        span[id^="section-"]:target + table,
+        span[id^="section-"]:target + div,
+        span[id^="section-"]:target + blockquote {
+            background-color: rgba(96, 165, 250, 0.10);
+            border-radius: 4px;
+        }
+
+        /* Span anchors inside list items: highlight the parent li */
+        li:has(> span[id^="section-"]:target) {
+            background-color: rgba(96, 165, 250, 0.10);
+            border-radius: 4px;
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .weo-pub-layout { flex-direction: column; }
+            .weo-toc {
+                position: static;
+                width: 100%;
+                max-height: 0;
+                overflow: hidden;
+                border-right: none;
+                border-bottom: 1px solid var(--weo-border-primary);
+                padding-right: 0;
+                padding-bottom: 0;
+                transition: max-height 300ms ease;
+            }
+            .weo-toc.toc-open {
+                max-height: 80vh;
+                overflow-y: auto;
+                padding-bottom: 1rem;
+            }
+            .toc-toggle { display: block; }
+            .weo-methodology-body { max-width: 100%; }
+            .weo-pub-title { font-size: 1.375rem; }
+            .pub-container { max-width: 100%; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+        }
+
+        /* Back to top */
+        .weo-back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 40px;
+            height: 40px;
+            background: var(--weo-surface-raised);
+            border: 1px solid var(--weo-border-primary);
+            border-radius: var(--weo-radius-md);
+            color: #94A3B8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 200ms ease, color 150ms ease, border-color 150ms ease;
+            z-index: 100;
+            touch-action: manipulation;
+        }
+        .weo-back-to-top.visible { opacity: 1; pointer-events: auto; }
+        .weo-back-to-top:hover { color: #60a5fa; border-color: #60a5fa; }
+        @media (max-width: 768px) {
+            .weo-back-to-top { width: 36px; height: 36px; }
+            .weo-back-to-top.visible { opacity: 0.5; }
+        }
+        .weo-mobile-top-link {
+            display: block;
+            text-align: center;
+            padding: 1rem;
+            color: #94A3B8;
+            font-size: 0.875rem;
+            text-decoration: none;
+            border-top: 1px solid var(--weo-border-primary);
+            margin-top: 2rem;
+        }
+
+        .weo-methodology-body a { overflow-wrap: anywhere; }
+        /* The badge carries both DOIs; it wraps rather than widening the page. */
+        .weo-doi-badge { flex-wrap: wrap; max-width: 100%; row-gap: 0.25rem; }
+
+        /* Every table scrolls inside its own container; the page body never does. */
+        .table-scroll {
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            margin: 1.5rem 0;
+            max-width: 100%;
+        }
+        /* Marker spans: an empty span highlights the element after it (rules
+           above) or, at the start of a list item, the item; a span that wraps a
+           sentence run highlights itself, line by line. */
+        .weo-methodology-body span[id^="section-"]:target:not(:empty) {
+            background-color: rgba(96, 165, 250, 0.10);
+            -webkit-box-decoration-break: clone;
+            box-decoration-break: clone;
+            padding: 2px 0;
+            border-radius: 4px;
+        }
+
+        .table-scroll-container { position: relative; margin: 1.5rem 0; }
+        .table-scroll-container > .table-scroll { margin: 0; }
+        .table-scroll-indicator {
+            position: absolute; top: 0; bottom: 0; width: 36px;
+            pointer-events: none; opacity: 0; z-index: 10;
+            display: flex; align-items: center; justify-content: center;
+            transition: opacity var(--weo-duration-slow) var(--weo-ease-out);
+        }
+        .table-scroll-indicator.visible { opacity: 1; }
+        .table-scroll-indicator.left { left: 0; background: linear-gradient(to right, rgba(15, 23, 42, 0.95) 0%, transparent 100%); }
+        .table-scroll-indicator.right { right: 0; background: linear-gradient(to left, rgba(15, 23, 42, 0.95) 0%, transparent 100%); }
+        .table-scroll-chevrons { font-size: 16px; color: rgba(148, 163, 184, 0.9); letter-spacing: -3px; animation: table-scroll-pulse 1.5s ease-in-out infinite; }
+        .table-scroll-indicator.left .table-scroll-chevrons { padding-left: 6px; }
+        .table-scroll-indicator.right .table-scroll-chevrons { padding-right: 6px; }
+        .table-scroll-indicator.left .table-scroll-chevrons::before { content: '‹‹‹'; }
+        .table-scroll-indicator.right .table-scroll-chevrons::before { content: '›››'; }
+        @keyframes table-scroll-pulse { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+
+        .weo-methodology-body .table-scroll table {
+            display: table;
+            margin: 0;
+        }
+        .weo-methodology-body .table-scroll--run table { min-width: 960px; }
+        .weo-methodology-body .table-scroll--run td,
+        .weo-methodology-body .table-scroll--run th { min-width: 7rem; }
+
+        /* "On this page": the list is static HTML, so it works without script.
+           Below 769px the header and toggle stay visible and the list collapses. */
+        .toc-body > ul > li > ul { margin-bottom: 0.25rem; }
+        .toc-body ul ul a { font-size: 0.75rem; }
+        @media (max-width: 768px) {
+            .weo-toc {
+                max-height: none;
+                overflow: visible;
+                padding-bottom: 0.75rem;
+                margin-bottom: 1rem;
+            }
+            .weo-toc .toc-header { margin-bottom: 0; border-bottom: none; }
+            .weo-toc .toc-body { display: none; }
+            .weo-toc.toc-open .toc-body {
+                display: block;
+                max-height: 70vh;
+                overflow-y: auto;
+                padding-top: 0.5rem;
+            }
+            .weo-toc.toc-open { max-height: none; }
+        }
+        a { color: var(--weo-accent-hover); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        /* The skip link shows when it is focused. */
+        #skip-link:focus { position: fixed; top: var(--weo-space-sm); left: var(--weo-space-sm); width: auto; height: auto; margin: 0; padding: var(--weo-space-sm) var(--weo-space-md); clip: auto; overflow: visible; white-space: nowrap; background: var(--weo-surface-raised); color: var(--weo-text-primary); border: 1px solid var(--weo-accent-teal); border-radius: var(--weo-radius-sm); font-size: 0.875rem; z-index: 10001; }
+        body { font-variant-numeric: tabular-nums; }
+        #main-content:target { background-color: transparent; }
+        .weo-methodology-body { --doc-measure: 33rem; }
+        .weo-methodology-body > p, .weo-methodology-body > ul, .weo-methodology-body > ol,
+        .weo-methodology-body > h1, .weo-methodology-body > h2, .weo-methodology-body > h3, .weo-methodology-body > h4,
+        .weo-methodology-body > .hd, .weo-methodology-body > hr, .weo-methodology-body > blockquote { max-width: var(--doc-measure); }
+        .hd { display: flex; align-items: flex-start; gap: 8px; }
+        .weo-methodology-body .hd > h2, .weo-methodology-body .hd > h3, .weo-methodology-body .hd > h4, .weo-methodology-body .hd > p { margin: 0; min-width: 0; }
+        .hd-h2 { margin: 3rem 0 0.75rem; }
+        .hd-h3 { margin: 2rem 0 0.5rem; }
+        .hd-h4 { margin: 1.5rem 0 0.5rem; }
+        .hd-p { margin: 0 0 1rem; }
+        .hd-h2 .addr { margin-top: 6px; }
+        .hd-h3 .addr, .hd-h4 .addr, .hd-p .addr { margin-top: 2px; }
+        .addr { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; flex-shrink: 0; padding: 0; border: 1px solid var(--weo-border-primary); border-radius: 4px; background: transparent; color: var(--weo-text-tertiary); font: 580 13px/1 var(--weo-font-mono); cursor: pointer; }
+        .addr:hover, .addr[aria-expanded="true"] { color: #60a5fa; border-color: #60a5fa; }
+        #panel { position: absolute; z-index: 150; left: 0; top: 0; width: 440px; max-width: calc(100vw - 32px); max-height: 70vh; overflow: auto; background: var(--weo-surface-base); border: 1px solid var(--weo-border-subtle); border-radius: 8px; padding: 12px 16px 16px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6); font-size: 14px; line-height: 1.6; color: var(--weo-text-secondary); }
+        #panel[hidden] { display: none; }
+        #panel a { color: #60a5fa; text-decoration: none; overflow-wrap: anywhere; }
+        #panel a:hover { text-decoration: underline; }
+        .panel-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--weo-border-primary); }
+        .panel-title { font-size: 14px; font-weight: 580; color: var(--weo-text-primary); line-height: 1.4; padding-top: 4px; overflow-wrap: anywhere; }
+        .panel-title a { display: inline-block; min-height: 24px; }
+        .panel-x { width: 32px; height: 32px; flex-shrink: 0; border: 1px solid var(--weo-border-primary); border-radius: 4px; background: transparent; color: var(--weo-text-secondary); font-size: 18px; line-height: 1; cursor: pointer; }
+        .panel-x:hover { color: var(--weo-text-primary); border-color: var(--weo-border-subtle); }
+        #panelBody p { margin-bottom: 8px; }
+        #panelBody ul, #panelBody ol { padding-left: 1.25rem; margin-bottom: 8px; }
+        #panelBody p:last-child { margin-bottom: 0; }
+        #panelBody strong { font-weight: 580; color: var(--weo-text-primary); }
+        .cite-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; align-items: start; padding: 8px 0; border-bottom: 1px solid var(--weo-border-primary); }
+        .cite dt { grid-column: 1 / -1; font: 580 11px var(--weo-font-mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--weo-text-tertiary); }
+        .cite dd { font-size: 13px; color: var(--weo-text-secondary); overflow-wrap: anywhere; min-width: 0; }
+        .cite .mono { font-family: var(--weo-font-mono); font-size: 12px; line-height: 1.7; }
+        .cite-lead { color: var(--weo-text-tertiary); }
+        .cite-btn { font-family: inherit; font-size: 12px; font-weight: 500; color: var(--weo-text-secondary); background: transparent; border: 1px solid var(--weo-border-subtle); border-radius: 4px; min-height: 28px; padding: 4px 12px; cursor: pointer; }
+        .cite-btn:hover { color: var(--weo-text-primary); background: var(--weo-surface-overlay); }
+        .cite-status { font-size: 12px; color: var(--weo-accent-teal); min-height: 1.6em; margin-top: 4px; }
+        .weo-methodology-body .table-scroll[tabindex]:focus-visible { outline: 2px solid var(--weo-focus-ring); outline-offset: 2px; }
+        .phone-bar { display: none; }
+        @media (max-width: 640px) {
+            .phone-bar { display: flex; gap: var(--weo-space-sm); position: fixed; left: 0; right: 0; bottom: 0; z-index: 95; padding: var(--weo-space-sm) var(--weo-space-md) max(var(--weo-space-sm), env(safe-area-inset-bottom)); background: var(--weo-surface-base); border-top: 1px solid var(--weo-border-primary); }
+            .pb-btn { flex: 1 1 0; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: var(--weo-space-sm); font-family: inherit; font-size: 0.875rem; font-weight: 500; color: var(--weo-text-secondary); background: transparent; border: 1px solid var(--weo-border-subtle); border-radius: var(--weo-radius-md); cursor: pointer; }
+            html.has-phone-bar body { padding-bottom: 76px; }
+            html.has-phone-bar .weo-toc { display: none; }
+            html.has-phone-bar .weo-back-to-top { bottom: calc(76px + 1rem); }
+            .footer-version { text-align: left; margin-bottom: var(--weo-space-md); }
+        }
+        .sheet-back { position: fixed; inset: 0; z-index: 199; background: rgba(15, 23, 42, 0.6); }
+        .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 200; max-height: 85vh; display: flex; flex-direction: column; overflow: hidden; background: var(--weo-surface-raised); border-top: 1px solid var(--weo-border-subtle); border-radius: var(--weo-radius-lg) var(--weo-radius-lg) 0 0; }
+        .sheet-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: var(--weo-space-md) var(--weo-space-md) 0; }
+        .sheet-body:last-child { padding-bottom: max(var(--weo-space-md), env(safe-area-inset-bottom)); }
+        .sheet:focus { outline: none; }
+        .sheet:focus-visible { outline: 2px solid var(--weo-focus-ring); outline-offset: -2px; }
+        .sheet-links { display: grid; }
+        .sheet-links a { display: flex; align-items: center; min-height: 44px; padding: 0 var(--weo-space-sm); font-size: 0.9375rem; border-bottom: 1px solid var(--weo-border-primary); }
+        .sheet-links a:last-child { border-bottom: none; }
+        .sheet-links a.sheet-sub { padding-left: var(--weo-space-lg); font-size: 0.875rem; }
+        @media (max-width: 640px) {
+            .weo-methodology-body .table-scroll table.stack, .weo-methodology-body table.stack tbody, .weo-methodology-body table.stack tr, .weo-methodology-body table.stack td { display: block; }
+            .weo-methodology-body table.stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+            .weo-methodology-body table.stack tr { border: 1px solid var(--weo-border-primary); border-radius: 8px; margin-bottom: 12px; padding: 4px 0; background: var(--weo-surface-raised); }
+            .weo-methodology-body table.stack td { border: 0; padding: 8px 12px; }
+            .weo-methodology-body table.stack tr:nth-child(even) td { background: none; }
+            .weo-methodology-body table.stack td::before { display: block; font-size: 11px; font-weight: 580; text-transform: uppercase; letter-spacing: 0.06em; color: var(--weo-text-tertiary); margin-bottom: 2px; content: attr(data-label); content: attr(data-label) / ""; }
+        }
+        @media print {
+            :root { --weo-surface-base: #FFFFFF; --weo-surface-raised: #FFFFFF; --weo-surface-overlay: #F1F5F9; --weo-surface-alt: #FFFFFF; --weo-border-primary: #CBD5E1; --weo-border-subtle: #94A3B8; --weo-text-primary: #0F172A; --weo-text-secondary: #1E293B; --weo-text-tertiary: #334155; --weo-text-muted: #475569; --weo-accent-hover: #1D4ED8; --weo-accent-teal: #0F766E; --ccr-icon: #1D4ED8; --ccr-icon-off: #64748B; }
+            body { background: #FFFFFF; color: #0F172A; }
+            .container { max-width: none; padding: 0; }
+            .weo-nav, .ccr-filters, .filters-toggle, .legend-phone, .li-chips, .ch-filter-note, .scroll-cue, .link-button, .dl-btn, .weo-back-to-top, #weo-tooltip-overlay, #skip-link, .weo-info-trigger, button:not(.ch-btn):not(.chl-btn):not(.rec-toggle) { display: none !important; }
+            .card, .publication-card--weo, .tile, .rec-card, .trust-item, .li, .sub-block, .coverage { box-shadow: none !important; background: #FFFFFF !important; }
+            .op-wordmark, .chl-name { color: #0F172A; }
+            .table-wrap { overflow: visible; }
+            .record[open] .li-list > li { display: list-item !important; }
+            .rec-entries > .rec-entry[hidden] { display: block !important; }
+            .li, .term, .evidence-list li { break-inside: avoid; }
+            .evidence-links .archive a::after, .li-archive a::after { content: " " attr(href); overflow-wrap: anywhere; }
+        }
+</style>
+</head>
+<body id="top">
+    <a href="#main-content" class="sr-only" id="skip-link">Skip to main content</a>
+    <div class="container pub-container">
+
+        <nav class="weo-nav">
+          <a href="/" class="weo-nav-brand" aria-label="Warmth Engine">
+            <span class="weo-nav-logo"><svg viewBox="52 116 408 280" width="40.8" height="28" fill="currentColor" aria-hidden="true" focusable="false"><rect x="92" y="156" width="328" height="40" rx="20"/><rect x="92" y="236" width="151" height="40" rx="20"/><rect x="92" y="316" width="232" height="40" rx="20"/><circle cx="392" cy="256" r="28"/></svg></span>
+            <span>Warmth Engine</span>
+          </a>
+          <button class="weo-nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <div class="weo-nav-links" id="navLinks">
+            <a href="/commitments/">Compute Commitment Register</a>
+            <a href="/methodology.html" class="active">Methodology</a>
+            <a href="/about.html">About</a>
+          </div>
+        </nav>
+
+        <header class="weo-pub-header">
+            <div class="weo-pub-meta">
+                <span>Warmth Engine</span>
+                <span class="meta-sep">·</span>
+                <span>January 2027</span>
+            </div>
+        </header>
+
+        <div class="weo-pub-layout">
+            <nav class="weo-toc" aria-label="On this page" id="weo-toc">
+                <div class="toc-header">
+                    <span class="toc-title">On this page</span>
+                    <button class="toc-toggle" id="tocToggle" aria-label="Toggle the list of sections" aria-expanded="false" aria-controls="tocBody">&#9776;</button>
+                </div>
+                <div class="toc-body" id="tocBody">
+<ul>
+<li><a href="#how-commitments-are-recorded" data-id="how-commitments-are-recorded">How commitments are recorded</a></li>
+<li><a href="#understanding-the-register" data-id="understanding-the-register">Understanding the register</a>
+<ul>
+<li><a href="#what-a-record-is" data-id="what-a-record-is">What a record is</a></li>
+<li><a href="#what-enters-the-register" data-id="what-enters-the-register">What enters the register</a></li>
+<li><a href="#how-instruments-become-records" data-id="how-instruments-become-records">How instruments become records</a></li>
+<li><a href="#how-a-record-is-assigned-to-a-challenge" data-id="how-a-record-is-assigned-to-a-challenge">How a record is assigned to a challenge</a></li>
+<li><a href="#what-the-counts-mean" data-id="what-the-counts-mean">What the counts mean</a></li>
+</ul></li>
+<li><a href="#for-organisations-that-commit-computing-capacity" data-id="for-organisations-that-commit-computing-capacity">For organisations that commit computing capacity</a>
+<ul>
+<li><a href="#what-a-published-commitment-must-show" data-id="what-a-published-commitment-must-show">What a published commitment must show</a></li>
+<li><a href="#details-that-the-register-records-where-an-instrument-states-them" data-id="details-that-the-register-records-where-an-instrument-states-them">Details that the register records where an instrument states them</a></li>
+<li><a href="#how-to-notify-the-register-of-a-published-commitment" data-id="how-to-notify-the-register-of-a-published-commitment">How to notify the register of a published commitment</a></li>
+<li><a href="#how-a-purpose-is-treated" data-id="how-a-purpose-is-treated">How a purpose is treated</a></li>
+<li><a href="#how-to-ask-for-a-correction" data-id="how-to-ask-for-a-correction">How to ask for a correction</a></li>
+<li><a href="#when-a-record-is-removed" data-id="when-a-record-is-removed">When a record is removed</a></li>
+</ul></li>
+<li><a href="#where-the-rules-are-stated" data-id="where-the-rules-are-stated">Where the rules are stated</a></li>
+</ul>
+                </div>
+            </nav>
+
+            <main class="weo-methodology-body" id="main-content">
+<h1 id="how-commitments-are-recorded">How commitments are recorded</h1>
+<p>The Compute Commitment Register records publicly documented commitments of computing capacity, each to a stated societal challenge. Computing capacity is also called compute. A societal challenge is a hazard, condition, or deprivation named on the published challenge list of an institution whose list the register uses. The register records a commitment for any named actor, such as a government or a company, from the published document in which the commitment is made. That document is called an instrument, and each record is verified against it.</p>
+<p>This guide explains the register's method in plain terms. The rules are stated in <a href="https://warmthengine.com/commitments/methodology/v1.1/" target="_blank" rel="noopener">The Compute Commitment Register: Methodology</a>, Version 1.1, and in <a href="https://warmthengine.com/commitments/codebook/v1.1/" target="_blank" rel="noopener">The Compute Commitment Register: Codebook</a>. Where this guide and the Methodology differ, the Methodology governs. Where this guide and the Codebook differ, the Codebook governs.</p>
+<p>This guide describes the register in the period called Epoch E2. During an epoch, the register's list of challenges, and the order of the list, are fixed.</p>
+<p>The guide has two parts:</p>
+<ul>
+<li><strong>Understanding the register</strong> explains what a record is, what enters the register, how instruments become records, how a record is assigned to a challenge, and what the counts mean.</li>
+<li><strong>For organisations that commit computing capacity</strong> sets out what a published commitment must show, which details the register records, how to notify the register of a published commitment, how a stated purpose is treated, how to ask for a correction, and when a record is removed.</li>
+</ul>
+<p>Warmth Engine publishes the register's records, its counts, and its list of challenges on <a href="https://warmthengine.com/commitments/" target="_blank" rel="noopener">the register's page</a>.</p>
+<hr>
+<h2 id="understanding-the-register">Understanding the register</h2>
+<h3 id="what-a-record-is">What a record is</h3>
+<p>A record is the register's entry for one publicly documented instrument, or for one round of a programme's awards, in which a named actor commits computing capacity to a stated purpose. An instrument is the published document or listing, of one or many pages, that a record rests on. A budget line and a filing are examples. A round is one set of a programme's awards, labelled by the programme itself.</p>
+<p>An instrument may state several purposes, and at least one of them must name a candidate challenge as the problem the compute is directed at. A candidate challenge, or candidate, is any challenge on the list of at least one of the institutions whose lists the register uses. The register publishes a candidate in its list of challenges where more than half of those institutions name it, which is the register's threshold. Such a candidate is a published challenge, and any other candidate is below the threshold.</p>
+<p>The register admits any actor, including governments, agencies, supranational bodies, public research or computing centres, corporations, and foundations. Admission is decided by what the instrument states. It does not depend on the actor's type or on how the actor is run, and an actor run by automated and AI systems is admitted on the same terms. A named actor must still make the commitment, in an instrument that passes both entry gates, which means that it is of a kind that the register admits and it states how much is committed.</p>
+<p>The table sets out what a record shows.</p>
+<div class="table-scroll-container">
+<div class="table-scroll-indicator left" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll-indicator right" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll">
+<table>
+<thead>
+<tr>
+<th>What a record shows</th>
+<th>How it is set</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The actor of record</td>
+<td>The actor that makes the commitment, normally the instrument's author</td>
+</tr>
+<tr>
+<td>The instrument class</td>
+<td>The kind of document in which the commitment is made. It is one of the ten classes listed under "<a href="#section-ten-classes">The ten classes</a>", under "<a href="#what-a-published-commitment-must-show">What a published commitment must show</a>"</td>
+</tr>
+<tr>
+<td>The evidence addresses</td>
+<td>The web address of each document that the register holds as evidence for the record, with its access date. The register archives a copy of each document. Where the register publishes the copy's address, the record links to the copy</td>
+</tr>
+<tr>
+<td>The commitment passage and the purpose wording</td>
+<td>Copied exactly as they appear in the register's archived copy of the instrument. Where the original is not English, an English translation, marked as a translation, stands beside it</td>
+</tr>
+<tr>
+<td>The declared quantity</td>
+<td>Stored exactly as declared, with its unit. It is never converted into another unit, scaled to a common measure, or summed with other records</td>
+</tr>
+<tr>
+<td>Status</td>
+<td>Committed or Allocated. Status is Committed where the register holds only the commitment instrument. It is Allocated where the register also holds delivery evidence, which is a document evidencing award, disbursement, or use</td>
+</tr>
+<tr>
+<td>AI compute</td>
+<td>The value is <em>stated</em> where the instrument states that the capacity is for AI, whether in the programme's name, its mandate, or the commitment's wording. Where the instrument does not state it, the value is <em>not stated</em>. The value is read from the instrument and set once for the whole record</td>
+</tr>
+<tr>
+<td>Band</td>
+<td>The form of the commitment, as one of four bands. A is a grant or credit programme that the actor awards to applicants it selects. B is a dedicated allocation or capacity reservation on a named system, including credits or capacity reserved for allocation by a public programme. C is infrastructure of one state, or of several states together. D is supply by a company or a philanthropic body outside any public programme</td>
+</tr>
+<tr>
+<td>Participants</td>
+<td>The parties that the instrument names as author, funder, operator, contributor, host, or co-signatory, other than the actor of record. They are transcribed from the instrument and never inferred</td>
+</tr>
+<tr>
+<td>Dates</td>
+<td>The instrument's own time-frame wording, copied exactly. A start or end date is recorded beside it only where the instrument states one</td>
+</tr>
+<tr>
+<td>Line items</td>
+<td>One entry within the record that states a purpose, such as one award, under one candidate that the register assigns the purpose to. A purpose assigned to two candidates has two line items. A record with several line items is still one record</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p><strong>One published record.</strong> The next table shows record CCR-0002 in the order of the table above. The record's instrument is <em>AIRR advanced supercomputers for the UK</em>, dated 17 July 2025. The record was entered in the register on 8 September 2026 and verified on 9 September 2026. It is shown as it stood on 30 December 2026. In the Dates row, a dash means that no date is recorded.</p>
+<div class="table-scroll-container">
+<div class="table-scroll-indicator left" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll-indicator right" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll">
+<table>
+<thead>
+<tr>
+<th>What a record shows</th>
+<th>Record CCR-0002</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The actor of record</td>
+<td>Department for Science, Innovation and Technology (United Kingdom)</td>
+</tr>
+<tr>
+<td>The instrument class</td>
+<td>Allocation call with awards pending</td>
+</tr>
+<tr>
+<td>The evidence addresses</td>
+<td>Commitment: <a href="https://www.gov.uk/government/publications/ai-research-resource/airr-advanced-supercomputers-for-the-uk" target="_blank" rel="noopener">https://www.gov.uk/government/publications/ai-research-resource/airr-advanced-supercomputers-for-the-uk</a>, accessed 29 April 2026. Archived copy: <a href="https://web.archive.org/web/20260429163331/https://www.gov.uk/government/publications/ai-research-resource/airr-advanced-supercomputers-for-the-uk" target="_blank" rel="noopener">https://web.archive.org/web/20260429163331/https://www.gov.uk/government/publications/ai-research-resource/airr-advanced-supercomputers-for-the-uk</a></td>
+</tr>
+<tr>
+<td>The commitment passage</td>
+<td>Rapid Access Open to UK-registered micro, small and medium organisations, this route supports early-stage development of AI products prior to market launch … Resources available: Up to 20,000 GPU hours on AIRR services, to be used within 3 months of project start. … Gateway … Resources available: Up to 10,000 GPU hours on AIRR services, to be used within 3 months of project start. … Innovator … Between 50,000 and 150,000 GPU hours on AIRR services, to be used within six months of project start.</td>
+</tr>
+<tr>
+<td>The purpose wording</td>
+<td>foster collaboration across various growth sectors such as healthcare and clean energy</td>
+</tr>
+<tr>
+<td>The declared quantity</td>
+<td>Up to 20,000 GPU hours (Rapid Access); Up to 10,000 GPU hours (Gateway); Between 50,000 and 150,000 GPU hours (Innovator)</td>
+</tr>
+<tr>
+<td>Status</td>
+<td>Committed</td>
+</tr>
+<tr>
+<td>AI compute</td>
+<td>stated</td>
+</tr>
+<tr>
+<td>Band</td>
+<td>B</td>
+</tr>
+<tr>
+<td>Participants</td>
+<td>UK Research and Innovation (administering body); University of Bristol (operator, Isambard-AI); University of Cambridge with Intel and Dell (operator, Dawn); Hewlett Packard Enterprise (supplier)</td>
+</tr>
+<tr>
+<td>Dates</td>
+<td>Time frame: 3 months of project start (Rapid Access, Gateway); six months of project start (Innovator). Period start: —. Period end: —</td>
+</tr>
+<tr>
+<td>Line items</td>
+<td>2 line items, set out in the table that follows</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="table-scroll-container">
+<div class="table-scroll-indicator left" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll-indicator right" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll">
+<table class="stack" role="table">
+<thead role="rowgroup">
+<tr role="row">
+<th role="columnheader">Line item</th>
+<th role="columnheader">Candidate</th>
+<th role="columnheader">Purpose, as printed</th>
+<th role="columnheader">Quantity, as stated</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell" data-label="Line item">1</td>
+<td role="cell" data-label="Candidate">Decline in health and well-being</td>
+<td role="cell" data-label="Purpose, as printed">foster collaboration across various growth sectors such as healthcare and clean energy</td>
+<td role="cell" data-label="Quantity, as stated">Up to 20,000 GPU hours (Rapid Access); Up to 10,000 GPU hours (Gateway); Between 50,000 and 150,000 GPU hours (Innovator)</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Line item">2</td>
+<td role="cell" data-label="Candidate">Energy supply, below the threshold</td>
+<td role="cell" data-label="Purpose, as printed">foster collaboration across various growth sectors such as healthcare and clean energy</td>
+<td role="cell" data-label="Quantity, as stated">Up to 20,000 GPU hours (Rapid Access); Up to 10,000 GPU hours (Gateway); Between 50,000 and 150,000 GPU hours (Innovator)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>The register assigns the record's one purpose to two candidates, so the record has two line items. The first candidate, Decline in health and well-being, is a published challenge. The second candidate, Energy supply, is below the threshold.</p>
+<h3 id="what-enters-the-register">What enters the register</h3>
+<p><strong>The evidence standard.</strong> Every document that the register holds as evidence must sit on a web domain of the body that issued it, or in an official repository, such as a legislative portal or an exchange filing system. Reproductions, news coverage, and aggregators may locate a document, but they never serve as evidence.</p>
+<p><strong>The period covered.</strong> The register covers the period from 1 January 2022, and a round or an instrument dated earlier does not enter.</p>
+<p><strong>The instrument-class gate.</strong> The commitment must be made in an instrument of one of the ten classes listed under "<a href="#section-ten-classes">The ten classes</a>", under "<a href="#what-a-published-commitment-must-show">What a published commitment must show</a>". The class list is closed, so a press release, a blog, or a news article does not qualify.</p>
+<p><strong>The quantified-in-instrument gate.</strong> The instrument must state, in its own text, how much is committed. The figure may be given in hours on a system, in money, in a measure of computing capacity such as petaflops, or as a duration, and a figure of any size qualifies. Whatever its unit, the figure must measure compute. A sum that covers several things qualifies only where the actor states, in another document on its own domain, that the sum or a named part of it is compute.</p>
+<p>The three passages marked "Illustration" in this guide are invented cases.</p>
+<blockquote>
+<p><strong>Illustration.</strong> A ministry's budget gives one sum for a national AI programme. The programme has several parts, and the budget gives no separate figure for compute. The sum does not pass the quantified-in-instrument gate on its own. On its own domain, the ministry also publishes a programme document that identifies the compute part of the sum. With that second document, the sum passes this gate.</p>
+</blockquote>
+<p><strong>How to check a record.</strong> A reader can compare the commitment passage and the purpose wording in a record with the archived copy of the instrument, where the record links to one.</p>
+<p>The Methodology's section "<a href="https://warmthengine.com/commitments/methodology/v1.1/#section-iii" target="_blank" rel="noopener">Evidence Standard and Entry Gates</a>" states the rules of entry in full.</p>
+<h3 id="how-instruments-become-records">How instruments become records</h3>
+<p><strong>One record per instrument.</strong> A programme with several instruments has several records. A later instrument that restates an existing commitment, with no new quantity, scope, or period, is not a new record. A later instrument that changes the quantity, scope, or period is a new record.</p>
+<blockquote>
+<p><strong>Illustration.</strong> In a filing with its securities regulator, a company commits a stated number of hours on a system to a stated purpose. The company's next filing repeats the commitment with the same quantity, scope, and period. That filing is not a new record, and it is attached to the existing record. A third filing states a larger quantity. The third filing is a new record.</p>
+</blockquote>
+<p><strong>Rounds.</strong> A round is whatever a programme's actor itself labels as one set of awards. For a programme that labels its awards in rounds, each round is one record. A programme that publishes its awards as one list, updated over time, and labels no rounds is one record.</p>
+<blockquote>
+<p><strong>Illustration.</strong> One programme announces its awards in sets and labels each set with its call cut-off date. Each labelled set is a round, and each round is one record. A second programme keeps a single list of awards and adds to it over time, with no round labels. The second programme is one record, however many awards the list holds.</p>
+</blockquote>
+<p>The Methodology's section "<a href="https://warmthengine.com/commitments/methodology/v1.1/#section-iv" target="_blank" rel="noopener">Record Rules</a>" states the rules for records in full.</p>
+<h3 id="how-a-record-is-assigned-to-a-challenge">How a record is assigned to a challenge</h3>
+<p><strong>Where the challenges come from.</strong> The register's list of challenges is called the Challenge List Reference. It lists the published challenges, and its full table holds every candidate. The Reference is derived from the published challenge lists of institutions whose lists meet the conditions that the Methodology sets. For Epoch E2, the lists of five institutions meet them: the World Economic Forum, the Munich Security Conference, the United Nations, the European Commission Joint Research Centre, and the Global Challenges Foundation. A candidate is published as a challenge where at least three of the five institutions name it.</p>
+<p><strong>The test of a purpose.</strong> Where a list of awards states a purpose for each award, the register tests each purpose by itself. A purpose is assigned to a candidate only where its own wording names that candidate as the problem the compute is directed at. The wording is tested against a definition that one of the five institutions publishes for the candidate on its own list. A purpose becomes a line item only where it is assigned to a candidate, and an instrument with no line item is not a record.</p>
+<p>A purpose that says the compute is for a sector is treated as naming the candidate that corresponds to that sector, however generally the sector is stated. A purpose that names an AI capability, method, benchmark, or course, and names a sector only as a field of application, is assigned to no candidate. The record shown under "<a href="#what-a-record-is">What a record is</a>" gives one published purpose, with the candidates that it is assigned to.</p>
+<p>The Methodology gives this example of a purpose that names a challenge and is not assigned to it. A passage says that tropical forests "face significant threats from deforestation, habitat fragmentation, and climate change", and that "achieving species-level identification remains a major hurdle". The work is on identifying species, and climate change is named only as a driver, so the purpose is not assigned to Climate change.</p>
+<p>The Methodology's sections "<a href="https://warmthengine.com/commitments/methodology/v1.1/#section-v" target="_blank" rel="noopener">The Challenge List Reference</a>" and "<a href="https://warmthengine.com/commitments/methodology/v1.1/#section-vi" target="_blank" rel="noopener">Assignment</a>" state the rules of assignment in full. The Methodology and the Codebook also state rules that this guide leaves out.</p>
+<h3 id="what-the-counts-mean">What the counts mean</h3>
+<p>The register counts records. It shows that a named actor has publicly documented a commitment of computing capacity to a challenge, and on what evidence. It does not measure how much compute has gone to any challenge or how much of it has been delivered.</p>
+<p><strong>The challenge table.</strong> For each published challenge, the register publishes three counts: actors, records, and line items. A record is counted under each challenge that one of its purposes is assigned to. Its actor of record is counted once under that challenge, however many records the actor has there.</p>
+<p>Three cases are counted outside the challenge table: records with purposes assigned only to candidates below the threshold, purposes assigned to no candidate, and purpose fields that are empty.</p>
+<p><strong>Coverage.</strong> The figures describe the commitments that Warmth Engine has located and verified, and not all the commitments that exist. Every count is therefore a lower limit, or floor. The records and counts are published as dated observations, and counts are comparable only within one epoch.</p>
+<p><strong>Limits to keep in mind.</strong> Three of the limits that the Methodology lists follow:</p>
+<ul>
+<li>Counts of records reflect how often an actor publishes a decision, not how much it commits.</li>
+<li>Assignment depends on the purpose text each actor publishes. An actor that publishes only the titles of its awards will have its purposes assigned to fewer challenges than one that also publishes summaries. An actor that states its purpose as national capability, industry development, or access to compute will have it assigned to fewer challenges than one that names the problem the compute is directed at.</li>
+<li>For Epoch E2, four European-authored lists and the list of the United Nations meet the Methodology's conditions for a challenge list, and no Asian, African, or Latin American list does.</li>
+</ul>
+<p>The Methodology's sections "<a href="https://warmthengine.com/commitments/methodology/v1.1/#section-vii" target="_blank" rel="noopener">Measure</a>" and "<a href="https://warmthengine.com/commitments/methodology/v1.1/#section-x" target="_blank" rel="noopener">Limits</a>" state the counts and the limits in full.</p>
+<hr>
+<h2 id="for-organisations-that-commit-computing-capacity">For organisations that commit computing capacity</h2>
+<p>This part sets out what the register reads in an instrument, which is the published document in which a commitment is made. Three points hold throughout:</p>
+<ul>
+<li>The rules are the same for every actor.</li>
+<li>The register records what an instrument says, in the instrument's own words.</li>
+<li>Publishing a commitment does not mean that it will be entered, because every instrument is assessed under the Methodology's rules.</li>
+</ul>
+<h3 id="what-a-published-commitment-must-show">What a published commitment must show</h3>
+<span id="section-ten-classes"></span>
+<p><strong>The ten classes.</strong> The commitment must be made in an instrument of one of ten classes:</p>
+<ol type="1">
+<li>budget line or appropriation;</li>
+<li>allocation call with published awards;</li>
+<li>allocation call with awards pending;</li>
+<li>allocation or utilisation report;</li>
+<li>regulatory, exchange, or statutory filing;</li>
+<li>assured or audited sustainability or impact report;</li>
+<li>parliamentary or legislative record;</li>
+<li>grant or credit programme with a published list of recipients or of contributors;</li>
+<li>executive order; and</li>
+<li>public procurement notice.</li>
+</ol>
+<p>An instrument's type is decided by what the instrument is, whatever it is called.</p>
+<p>The table sets out what the register looks for in a published commitment.</p>
+<div class="table-scroll-container">
+<div class="table-scroll-indicator left" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll-indicator right" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll">
+<table>
+<thead>
+<tr>
+<th>What the register looks for</th>
+<th>The condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The kind of document</td>
+<td>An instrument of one of the ten classes. The following do not qualify: press releases, blogs, keynotes, interviews, news articles (including state media reprinted on a government portal), institutional web pages, strategies and declarations without a funded instrument, unfunded memoranda, supplier marketing, and third-party monitors, such as trackers kept by an outside body</td>
+</tr>
+<tr>
+<td>Where the document is published</td>
+<td>On a web domain of the body that issued it, or in an official repository such as a legislative portal, an exchange filing system, or an institutional archive</td>
+</tr>
+<tr>
+<td>Who commits</td>
+<td>A named actor makes the commitment</td>
+</tr>
+<tr>
+<td>What is committed</td>
+<td>Computing capacity, measured as the instrument states it. Electrical megawatts and storage capacity are among the things that do not qualify</td>
+</tr>
+<tr>
+<td>How much is committed</td>
+<td>The instrument states the quantity in its own text. The figure must measure compute, and a figure of any size qualifies. A sum that covers several things, only part of which is compute, qualifies only where the actor states, in another document on its own domain, that the sum or a named part of it is compute</td>
+</tr>
+<tr>
+<td>The purpose</td>
+<td>The instrument states the purpose that the capacity is committed to. At least one stated purpose must name one of the register's candidate challenges as the problem the compute is directed at</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>The condition on where the document is published is the register's evidence standard. The conditions on who commits, on what is committed, and on the purpose make up its match test. The conditions on the kind of document and on how much is committed are its two entry gates.</p>
+<p>Where an actor gives each of its awards a web page of its own, the register reads each award from that page. A page on the actor's own domain that states the award, the capacity, and the period is evidence. A page that lacks any of the three is treated as an institutional web page, and is not evidence.</p>
+<h3 id="details-that-the-register-records-where-an-instrument-states-them">Details that the register records where an instrument states them</h3>
+<p>The table sets out what the register reads from an instrument, with what follows from each.</p>
+<div class="table-scroll-container">
+<div class="table-scroll-indicator left" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll-indicator right" aria-hidden="true"><span class="table-scroll-chevrons"></span></div>
+<div class="table-scroll">
+<table>
+<thead>
+<tr>
+<th>What the register reads</th>
+<th>What follows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Time-frame wording and dates</td>
+<td>The wording is stored exactly as the instrument gives it. A start or end date is recorded only where the instrument states one. A phrase such as "by 2030" is kept as wording and is not converted to a date</td>
+</tr>
+<tr>
+<td>Round labels</td>
+<td>Each labelled round is one record. A list that is updated over time, with no round labels, is one record</td>
+</tr>
+<tr>
+<td>An award with no round label, where the actor labels rounds</td>
+<td>The award is excluded. The exclusion is noted with the award's address, and the award is assessed again each 1 October</td>
+</tr>
+<tr>
+<td>A statement that the capacity is for AI</td>
+<td>The record carries <em>AI compute: stated</em></td>
+</tr>
+<tr>
+<td>The parties named as author, funder, operator, contributor, host, or co-signatory</td>
+<td>Each of these parties is recorded as a participant, except the actor that makes the commitment, which is the actor of record. Participants are transcribed from the instrument and never inferred</td>
+</tr>
+<tr>
+<td>A document evidencing award, disbursement, or use</td>
+<td>The document is held as delivery evidence, and the record's status is Allocated. The document must sit on a web domain of the body that issued it, or in an official repository</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>The register covers the period from 1 January 2022. A round must be dated on or after that day by its own label, and any other instrument by its own date.</p>
+<h3 id="how-to-notify-the-register-of-a-published-commitment">How to notify the register of a published commitment</h3>
+<ol type="1">
+<li>The organisation publishes its commitment as an official document that meets the conditions under "<a href="#what-a-published-commitment-must-show">What a published commitment must show</a>", on its own domain or in an official repository.</li>
+<li>The organisation sends the document's web address by email to <a href="mailto:warmthengine@proton.me">warmthengine@proton.me</a>.</li>
+</ol>
+<p>These two steps are all that is needed, and the register has no submission form.</p>
+<p>The register assesses the document as it assesses any instrument it finds, and it enters a document that passes that assessment.</p>
+<h3 id="how-a-purpose-is-treated">How a purpose is treated</h3>
+<p>The register copies the purpose wording exactly, and tests each purpose under the rules in "<a href="#how-a-record-is-assigned-to-a-challenge">How a record is assigned to a challenge</a>". A purpose may be assigned to a published challenge, which has a row in the register's challenge table, or to a candidate below the threshold, which has no row. A purpose assigned to no candidate does not become a line item, and an instrument with no line item is not a record. Such a purpose is counted outside the challenge table. Each 1 October, it is tested again against the definitions in a new edition of the register's list of challenges.</p>
+<h3 id="how-to-ask-for-a-correction">How to ask for a correction</h3>
+<p>An actor of record asks for a correction by email to <a href="mailto:warmthengine@proton.me">warmthengine@proton.me</a>. The email names the record and gives the evidence for the correction. The request is then handled as follows:</p>
+<ol type="1">
+<li>The request is assessed under the register's rules, which the Methodology and the Codebook state.</li>
+<li>Each request is answered, with the reason where it is refused.</li>
+<li>An accepted correction is recorded with its date in the record's change log.</li>
+</ol>
+<p>A correction appears in the next dated observation, which is the next dated publication of the register's records and counts. No published observation is rewritten.</p>
+<h3 id="when-a-record-is-removed">When a record is removed</h3>
+<p>A record is removed only when its instrument is shown to be withdrawn or misattributed, or to fail the match test or an entry gate on re-examination. Removed records are kept in the register's archive. An instrument whose record was removed can enter again only as a new record.</p>
+<hr>
+<h2 id="where-the-rules-are-stated">Where the rules are stated</h2>
+<ul>
+<li><em>The Compute Commitment Register: Methodology</em>, Version 1.1: <a href="https://warmthengine.com/commitments/methodology/v1.1/" target="_blank" rel="noopener">https://warmthengine.com/commitments/methodology/v1.1/</a>; DOI <a href="https://doi.org/10.5281/zenodo.25174397" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.25174397</a></li>
+<li><em>The Compute Commitment Register: Codebook</em>, published with the register: <a href="https://warmthengine.com/commitments/codebook/v1.1/" target="_blank" rel="noopener">https://warmthengine.com/commitments/codebook/v1.1/</a></li>
+<li>The register's page: <a href="https://warmthengine.com/commitments/" target="_blank" rel="noopener">https://warmthengine.com/commitments/</a></li>
+</ul>
+<p><strong>Licence.</strong> The register's data is published under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). The Methodology and this guide are published under the same licence. The words of instruments quoted in the register and in this guide stay under their owners' terms. Citation and quotation are permitted in every case.</p>
+            </main>
+        </div>
+
+        <footer class="page-footer">
+            <p class="footer-version">Methodology V1.1 &middot; Warmth Engine v1.0.0 &middot; Epoch E2</p>
+            <p class="footer-text">&copy; 2026 Warmth Engine</p>
+            <p class="footer-links"><a href="/legal.html">Privacy Policy &amp; Terms of Service</a></p>
+            <p class="footer-links"><a href="https://warmthengine.com/mcp">MCP reference</a> &middot; <a href="/llms.txt">llms.txt</a></p>
+        </footer>
+
+    </div>
+
+    <script>
+
+    // Navigation toggle (mobile)
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    if (navToggle && navLinks) {
+        navToggle.addEventListener('click', function() {
+            navLinks.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', navLinks.classList.contains('open'));
+        });
+        document.addEventListener('click', function(e) {
+            if (!navLinks.contains(e.target) && !navToggle.contains(e.target)) {
+                navLinks.classList.remove('open');
+            }
+        });
+    }
+
+    // "On this page" scroll tracking (desktop). The list itself is static HTML.
+    if (window.innerWidth > 768 && 'IntersectionObserver' in window) {
+        (function() {
+            const tocBody = document.getElementById('tocBody');
+            const body = document.getElementById('main-content');
+            if (!tocBody || !body) return;
+            const targets = body.querySelectorAll('h1[id], h2[id], h3[id], h4[id], p[id]');
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (!entry.isIntersecting) return;
+                    const link = tocBody.querySelector('a[data-id="' + entry.target.id + '"]');
+                    if (!link) return;
+                    tocBody.querySelectorAll('a.active').forEach(function(el) { el.classList.remove('active'); });
+                    link.classList.add('active');
+                    var toc = document.getElementById('weo-toc'), lr = link.getBoundingClientRect(), tr = toc.getBoundingClientRect();
+                    if (lr.top < tr.top || lr.bottom > tr.bottom) toc.scrollTo({ top: toc.scrollTop + lr.top - tr.top - tr.height / 3, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+                });
+            }, { rootMargin: '-10% 0px -80% 0px' });
+            targets.forEach(function(t) { observer.observe(t); });
+        })();
+    }
+
+    (function() {
+        document.querySelectorAll('.table-scroll-container').forEach(function(box) {
+            const sc = box.querySelector('.table-scroll');
+            const left = box.querySelector('.table-scroll-indicator.left');
+            const right = box.querySelector('.table-scroll-indicator.right');
+            if (!sc || !left || !right) return;
+            const update = function() {
+                const max = sc.scrollWidth - sc.clientWidth;
+                left.classList.toggle('visible', sc.scrollLeft > 10);
+                right.classList.toggle('visible', max > 10 && sc.scrollLeft < max - 10);
+            };
+            sc.addEventListener('scroll', update, { passive: true });
+            window.addEventListener('resize', update);
+            setTimeout(update, 150);
+        });
+    })();
+
+    // Mobile "On this page" toggle; choosing a section closes the list.
+    const tocToggle = document.getElementById('tocToggle');
+    const tocEl = document.getElementById('weo-toc');
+    if (tocToggle && tocEl) {
+        tocToggle.addEventListener('click', function() {
+            tocEl.classList.toggle('toc-open');
+            tocToggle.setAttribute('aria-expanded', tocEl.classList.contains('toc-open'));
+        });
+        tocEl.addEventListener('click', function(e) {
+            if (e.target.closest('a') && window.innerWidth <= 768) {
+                tocEl.classList.remove('toc-open');
+                tocToggle.setAttribute('aria-expanded', 'false');
+            }
+        });
+    }
+
+    </script>
+    <button class="weo-back-to-top" id="backToTop" aria-label="Back to top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+    <script>
+    (function() {
+        var btn = document.getElementById('backToTop');
+        if (!btn) return;
+        window.addEventListener('scroll', function() {
+            btn.classList.toggle('visible', window.scrollY > 500);
+        }, { passive: true });
+        btn.addEventListener('click', function() {
+            var motion = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+            window.scrollTo({ top: 0, behavior: motion });
+        });
+    })();
+    </script>
+    <script>
+    (function() {
+        'use strict';
+        var BASE = "warmthengine.com/commitments/guide/", TITLE = "How commitments are recorded", VERSION = "January 2027", DOI = "", SKIP = [], XREF = false;
+        function $(id) { return document.getElementById(id); }
+        function all(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+        function esc(s) { return String(s).replace(/[&<>"']/g, function(c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+        var doc = $('main-content');
+        if (!doc) return;
+
+        function addrBtn(id, name) {
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'addr';
+            b.textContent = '#';
+            b.setAttribute('data-id', id);
+            b.setAttribute('data-name', name);
+            b.setAttribute('aria-label', 'Cite and reuse ' + name);
+            b.setAttribute('aria-haspopup', 'dialog');
+            b.setAttribute('aria-expanded', 'false');
+            return b;
+        }
+        all('h2[id], h3[id], h4[id], p[id]', doc).forEach(function(h) {
+            if (SKIP.indexOf(h.id) >= 0 || h.parentNode !== doc) return;
+            var wrap = document.createElement('div');
+            wrap.className = 'hd hd-' + h.tagName.toLowerCase();
+            h.parentNode.insertBefore(wrap, h);
+            wrap.appendChild(h);
+            wrap.appendChild(addrBtn(h.id, h.textContent.trim()));
+        });
+
+        var named = all('h1[id], h2[id], h3[id], h4[id], p[id]', doc);
+        function labelFor(el) {
+            var lab = null;
+            named.forEach(function(h) { if (h.compareDocumentPosition(el) & 4) lab = h.id; });
+            return lab;
+        }
+        function frames() {
+            all('.table-scroll', doc).forEach(function(w) {
+                if (w.scrollWidth > w.clientWidth + 1) {
+                    w.tabIndex = 0;
+                    w.setAttribute('role', 'region');
+                    var lab = labelFor(w);
+                    if (lab) w.setAttribute('aria-labelledby', lab);
+                } else {
+                    w.removeAttribute('tabindex');
+                    w.removeAttribute('role');
+                    w.removeAttribute('aria-labelledby');
+                }
+            });
+        }
+        frames();
+
+        if (XREF) all('a[href^="#section-"]', doc).forEach(function(a) {
+            if (/^§/.test(a.textContent)) a.classList.add('xref');
+        });
+
+        var panel = document.createElement('div');
+        panel.id = 'panel';
+        panel.setAttribute('role', 'dialog');
+        panel.setAttribute('aria-modal', 'false');
+        panel.setAttribute('aria-labelledby', 'panelTitle');
+        panel.tabIndex = -1;
+        panel.hidden = true;
+        panel.innerHTML = '<div class="panel-head"><p class="panel-title" id="panelTitle"></p><button type="button" class="panel-x" id="panelClose" aria-label="Close">&times;</button></div><div id="panelBody"></div>';
+        document.body.appendChild(panel);
+        var pTitle = $('panelTitle'), pBody = $('panelBody'), trig = null;
+        function place() {
+            var r = trig.getBoundingClientRect(), w = panel.offsetWidth, h = panel.offsetHeight, pad = 16;
+            var left = Math.max(pad, Math.min(r.left, window.innerWidth - w - pad));
+            var top = r.bottom + 6;
+            if (top + h > window.innerHeight - pad && r.top - h - 6 >= pad) top = r.top - h - 6;
+            panel.style.left = (left + window.pageXOffset) + 'px';
+            panel.style.top = (top + window.pageYOffset) + 'px';
+        }
+        function closePanel(refocus) {
+            if (!trig) return;
+            var t = trig;
+            trig = null;
+            panel.hidden = true;
+            if (t.hasAttribute('aria-expanded')) t.setAttribute('aria-expanded', 'false');
+            if (refocus && document.contains(t)) t.focus({ preventScroll: true });
+        }
+        function openPanel(t, byKey) {
+            trig = t;
+            panel.hidden = false;
+            panel.scrollTop = 0;
+            place();
+            if (t.hasAttribute('aria-expanded')) t.setAttribute('aria-expanded', 'true');
+            if (byKey) panel.focus({ preventScroll: true });
+        }
+        function fillAddress(b) {
+            var id = b.getAttribute('data-id'), name = b.getAttribute('data-name');
+            var address = BASE + '#' + id;
+            var cite = 'Warmth Engine, ' + TITLE + ', ' + VERSION + ', ' + name + ', ' + address + (DOI ? ', https://doi.org/' + DOI : '') + '.';
+            pTitle.textContent = name;
+            pBody.innerHTML = '<dl class="cite">' +
+                '<div class="cite-row"><dt>Address</dt><dd class="mono" id="cAddr">https://' + esc(address) + '</dd><dd><button type="button" class="cite-btn" data-copy="cAddr" aria-label="Copy the address">Copy</button></dd></div>' +
+                '<div class="cite-row"><dt>Citation</dt><dd><span class="cite-lead">Cite this section as:</span> <span id="cText">' + esc(cite) + '</span></dd><dd><button type="button" class="cite-btn" data-copy="cText" aria-label="Copy the citation">Copy</button></dd></div>' +
+                '</dl><p class="cite-status" id="cStatus" role="status"></p>';
+        }
+        function clean(el) {
+            var c = el.cloneNode(true);
+            all('.addr', c).forEach(function(x) { x.parentNode.removeChild(x); });
+            all('[id]', c).forEach(function(x) { x.removeAttribute('id'); });
+            c.removeAttribute('id');
+            return c;
+        }
+        function nextBlock(el) {
+            var n = el.nextElementSibling;
+            while (n && n.tagName === 'SPAN') n = n.nextElementSibling;
+            return n;
+        }
+        function fillPreview(target) {
+            var go = document.createElement('a');
+            go.setAttribute('href', '#' + target.id);
+            go.textContent = target.textContent.trim();
+            pTitle.textContent = '';
+            pTitle.appendChild(go);
+            pBody.innerHTML = '';
+            var first = nextBlock(target.closest('.hd') || target);
+            if (!first || !/^(P|UL|OL)$/.test(first.tagName)) return;
+            var c = clean(first);
+            pBody.appendChild(c);
+            if (/:$/.test(c.textContent.trim())) {
+                var list = nextBlock(first);
+                if (list && /^(UL|OL)$/.test(list.tagName)) pBody.appendChild(clean(list));
+            }
+        }
+        function copy(text, done) {
+            function fallback() {
+                try {
+                    var t = document.createElement('textarea');
+                    t.value = text; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.top = '0'; t.style.opacity = '0';
+                    panel.appendChild(t); t.select();
+                    var ok = document.execCommand('copy');
+                    panel.removeChild(t);
+                    if (ok) done();
+                } catch (e) { return; }
+            }
+            if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, fallback);
+            else fallback();
+        }
+
+        var PHONE = window.matchMedia ? window.matchMedia('(max-width: 640px)') : null;
+        var pbar = null, sheet = null, sheetBack = null, sheetFrom = null;
+        function buildPhoneBar() {
+            if (pbar) return;
+            pbar = document.createElement('div');
+            pbar.className = 'phone-bar';
+            pbar.innerHTML = '<button type="button" class="pb-btn" id="pbContents" aria-haspopup="dialog" aria-expanded="false">On this page</button>';
+            document.body.appendChild(pbar);
+            document.documentElement.classList.add('has-phone-bar');
+            pbar.addEventListener('click', function(e) {
+                var b = e.target.closest('.pb-btn');
+                if (b) openSheet(b);
+            });
+            if (PHONE && PHONE.addEventListener) PHONE.addEventListener('change', function() { if (!PHONE.matches) closeSheet(false); });
+        }
+        function setInert(on) {
+            Array.prototype.forEach.call(document.body.children, function(el) {
+                if (el === sheet || el === sheetBack || el.tagName === 'SCRIPT') return;
+                if (on) el.setAttribute('inert', ''); else el.removeAttribute('inert');
+            });
+        }
+        function openSheet(from) {
+            closeSheet(false);
+            closePanel(false);
+            sheet = document.createElement('div');
+            sheet.className = 'sheet';
+            sheet.setAttribute('role', 'dialog');
+            sheet.setAttribute('aria-modal', 'true');
+            sheet.setAttribute('aria-label', 'On this page');
+            sheet.tabIndex = -1;
+            sheetBack = document.createElement('div');
+            sheetBack.className = 'sheet-back';
+            var body = document.createElement('div');
+            body.className = 'sheet-body';
+            sheet.appendChild(body);
+            var nav = document.createElement('nav');
+            nav.className = 'sheet-links';
+            nav.setAttribute('aria-label', 'On this page');
+            nav.innerHTML = all('#tocBody a').map(function(a) {
+                return '<a href="' + esc(a.getAttribute('href')) + '"' + (a.closest('ul ul') ? ' class="sheet-sub"' : '') + '>' + esc(a.textContent) + '</a>';
+            }).join('');
+            body.appendChild(nav);
+            document.body.appendChild(sheetBack);
+            document.body.appendChild(sheet);
+            sheetFrom = from;
+            from.setAttribute('aria-expanded', 'true');
+            setInert(true);
+            sheet.focus({ preventScroll: true });
+        }
+        function closeSheet(refocus) {
+            if (!sheet) return;
+            setInert(false);
+            sheet.parentNode.removeChild(sheet);
+            sheetBack.parentNode.removeChild(sheetBack);
+            sheet = null; sheetBack = null;
+            var from = sheetFrom;
+            sheetFrom = null;
+            if (from) { from.setAttribute('aria-expanded', 'false'); if (refocus) from.focus({ preventScroll: true }); }
+        }
+
+        document.addEventListener('click', function(e) {
+            if (sheet) {
+                if (e.target === sheetBack) { closeSheet(true); return; }
+                var s = e.target.closest('.sheet-links a');
+                if (s) {
+                    e.preventDefault();
+                    var to = s.getAttribute('href');
+                    closeSheet(false);
+                    location.hash = to;
+                    var t = $(to.slice(1));
+                    if (t) t.scrollIntoView({ behavior: 'instant', block: 'start' });
+                }
+                return;
+            }
+            var b = e.target.closest('button.addr');
+            if (b) {
+                if (trig === b) { closePanel(false); return; }
+                closePanel(false);
+                fillAddress(b);
+                openPanel(b, e.detail === 0);
+                return;
+            }
+            if (e.target.closest('#panelClose')) { closePanel(true); return; }
+            var cp = e.target.closest('[data-copy]');
+            if (cp) {
+                var status = $('cStatus');
+                status.textContent = '';
+                copy($(cp.getAttribute('data-copy')).textContent, function() {
+                    cp.focus();
+                    setTimeout(function() { status.textContent = 'Copied.'; }, 30);
+                });
+                return;
+            }
+            var a = e.target.closest('a.xref');
+            if (a && !a.closest('#panel') && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                var target = $(a.getAttribute('href').slice(1));
+                if (target && /^H[234]$/.test(target.tagName)) {
+                    e.preventDefault();
+                    if (trig === a) { closePanel(false); return; }
+                    closePanel(false);
+                    fillPreview(target);
+                    openPanel(a, e.detail === 0);
+                    return;
+                }
+            }
+            if (trig && (!e.target.closest('#panel') || e.target.closest('#panel a[href^="#"]'))) closePanel(false);
+        });
+        document.addEventListener('focusin', function(e) {
+            if (trig && !panel.contains(e.target) && e.target !== trig) closePanel(false);
+        });
+        document.addEventListener('keydown', function(e) {
+            if (sheet) {
+                if (e.key === 'Escape') { closeSheet(true); return; }
+                if (e.key !== 'Tab') return;
+                var f = Array.prototype.filter.call(sheet.querySelectorAll('button, a[href]'), function(x) { return x.offsetParent !== null; });
+                if (!f.length) return;
+                if (e.shiftKey && (document.activeElement === f[0] || document.activeElement === sheet)) { e.preventDefault(); f[f.length - 1].focus(); }
+                else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
+                return;
+            }
+            if (trig) {
+                if (e.key === 'Escape') { e.preventDefault(); closePanel(true); return; }
+                if (e.key === 'Tab' && panel.contains(document.activeElement)) {
+                    var g = all('a[href], button', panel), cur = document.activeElement;
+                    var leaving = e.shiftKey ? (cur === panel || cur === g[0]) : (cur === g[g.length - 1]);
+                    if (leaving) { e.preventDefault(); closePanel(true); }
+                }
+            }
+        });
+        window.addEventListener('resize', function() { if (trig) place(); frames(); });
+        buildPhoneBar();
+        var moved = false;
+        ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function(t) {
+            window.addEventListener(t, function() { moved = true; }, { passive: true, once: true });
+        });
+        function land() {
+            if (moved || !location.hash) return;
+            var t = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+            if (t) t.scrollIntoView({ behavior: 'instant', block: 'start' });
+        }
+        window.addEventListener('load', function() {
+            frames();
+            land();
+            if (document.fonts) document.fonts.ready.then(function() { frames(); land(); });
+        });
+    })();
+    </script>
+    <script data-goatcounter="https://warmthengine.goatcounter.com/count" async src="/js/count.js"></script>
+</body>
+</html>
