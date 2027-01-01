@@ -41,6 +41,7 @@ Everything the register publishes is free to read, with no account and no token.
 |---|---|
 | *The Compute Commitment Register: Methodology*, Version 1.1. The register's method | [Page](https://warmthengine.com/commitments/methodology/v1.1/) · [DOI 10.5281/zenodo.25174397](https://doi.org/10.5281/zenodo.25174397) |
 | *The Compute Commitment Register: Codebook*. Five rules of the vocabulary layer and ten rules of the expert side, stated in full | [Page](https://warmthengine.com/commitments/codebook/v1.1/) |
+| *How commitments are recorded*. The register's method, explained in plain terms | [Page](https://warmthengine.com/commitments/guide/) |
 | Challenge List Reference. The fixed-order list of societal challenges to which records are assigned. The register's page shows the current edition and links its file | [The register's page](https://warmthengine.com/commitments/) |
 | *WEO Methodology Manual*, Version 1.5. Written for the Warmth Engine Observatory, which is frozen, and listed because the register's Methodology uses three of the Manual's sections | [Page](https://warmthengine.com/research/methodology/manual/) · [DOI 10.5281/zenodo.21278280](https://doi.org/10.5281/zenodo.21278280) |
 
