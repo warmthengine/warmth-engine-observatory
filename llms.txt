@@ -14,13 +14,13 @@ Everything the register publishes is free to read, with no account and no token.
 
 The register's data — its records, line items, figures, and observations, and the downloadable data file — is published under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). The Compute Commitment Register: Methodology is published under the same licence. The words of instruments quoted in the register stay under their owners' terms. Citation and quotation are permitted in every case.
 
-The register's page shows the current citation line for the data. Every reply of the tool `get_commitments` carries the current line too, in its `citation` part.
+The register's page shows the current citation line for the data. Each reply of the MCP server's tools that holds a figure or a record carries the current line too, in its `cite` part.
 
 The Warmth Engine Observatory, a Warmth Engine project, tracked AI infrastructure coordination dynamics across geopolitical blocs through verified events and the Coordination Connections between them. It was frozen on 30 December 2026. The Observatory's data is no longer served. The Observatory's papers are listed on [About](https://warmthengine.com/about.html).
 
 ## Machine access
 
-- [MCP server](https://warmthengine.com/mcp): the tool `get_commitments` returns the register. Its views are `table`, `actors`, `records`, and `challenges`, and `record_id` returns one record in full. JSON-RPC 2.0 over streamable-HTTP.
+- [MCP server](https://warmthengine.com/mcp): JSON-RPC 2.0 over streamable-HTTP. These are the server's tools. `get_register_overview` gives the figures and what has changed. `search_commitments` finds records, and `get_commitment` returns records in full with their evidence. `search_line_items` finds single awards inside records. `get_challenge_list` gives the challenges and the institutions that name them. `get_expert_side` gives the issues that one expert institution names within a challenge, with the line items matched against them. `get_methodology` explains the register's terms, fields, and rules in their published words.
 - [Register data](https://warmthengine.com/api/commitments): the register's data, with the same values as the register's page.
 - [Observation log](https://warmthengine.com/api/commitments/observations): the observation log, which holds every dated observation.
 - [The register's page](https://warmthengine.com/commitments/): the register for readers, with links to the downloadable data file (CSV), its companion file, and the Challenge List Reference's file.

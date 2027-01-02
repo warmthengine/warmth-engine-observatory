@@ -28,7 +28,7 @@ Every published figure is a dated observation. An epoch is the period during whi
 
 Everything the register publishes is free to read, with no account and no token.
 
-- The MCP server is at https://warmthengine.com/mcp (JSON-RPC 2.0 over streamable-HTTP). Its tool, `get_commitments`, returns the register. The views are `table`, `actors`, `records`, and `challenges`, and `record_id` returns one record in full.
+- The MCP server is at https://warmthengine.com/mcp (JSON-RPC 2.0 over streamable-HTTP). These are the server's tools. `get_register_overview` gives the figures and what has changed. `search_commitments` finds records, and `get_commitment` returns records in full with their evidence. `search_line_items` finds single awards inside records. `get_challenge_list` gives the challenges and the institutions that name them. `get_expert_side` gives the issues that one expert institution names within a challenge, with the line items matched against them. `get_methodology` explains the register's terms, fields, and rules in their published words.
 - The register's data is at https://warmthengine.com/api/commitments, with the same values as the register's page.
 - The observation log, which holds every dated observation, is at https://warmthengine.com/api/commitments/observations.
 - The downloadable data file (CSV), its companion file, and the Challenge List Reference's file are linked from [the register's page](https://warmthengine.com/commitments/).
